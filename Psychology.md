@@ -23,3 +23,9 @@ Inductive
 Dialectic  
 Scientific method: hypothesis, test
 
+# Beliefs
+Life is a game.  Life is a struggle.
+
+# Consciousness model
+Voice dialog, multiple personality, Dream
+
