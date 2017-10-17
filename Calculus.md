@@ -13,10 +13,10 @@ Differentiation is the reverse of integration.
 If an integral function is known, it's differential equation can be derived.  
 And vice-versa, if a differential function is known, it's integral function can be found.
 
-| verb           | noun          |
-|---             |---            |
-| Differentiate  | Differential  |
-| Integrate      | Integral      |
+| verb           | noun          | synonum    | graph              | measure        | symbol|
+|---             |---            |---         |---                 | ---            |---    |
+| Differentiate  | Differential  | Difference | slope of the curve | rate of change | dx/dy |
+| Integrate      | Integral      | Summation  | area under a curve | total change   | ∫     |
 
 ## Differential Calculus
 The study of the definition, properties, and applications of the derivative of a function. 
