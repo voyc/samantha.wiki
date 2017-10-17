@@ -10,3 +10,13 @@ Jung
 [[Maslow's Heirarchy of Needs]] : https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs  
 [[Hawkins's Level of Consciousness]] a list of feeling states on logarithmic scale from 0 to 1000. http://lab.hagstrand.com/consciousness_levels/hawkins.html
 
+
+# Motivation
+Pleasure and Pain  
+Desire and Fear  
+Maslow’s Hierarchy, meeting needs, an unmet need is a pain.
+
+
+
+
+
