@@ -11,10 +11,13 @@ Jung
 [[Hawkins's Level of Consciousness]] a list of feeling states on logarithmic scale from 0 to 1000. http://lab.hagstrand.com/consciousness_levels/hawkins.html
 
 
+
 # Motivation
 Pleasure and Pain  
 Desire and Fear  
-Maslow’s Hierarchy, meeting needs, an unmet need is a pain.
+Maslow’s Hierarchy, meeting needs, an unmet need is a pain.  
+When a need falls below zero pain increases, the organism is increasingly desperate to fill the need, more focus and energy spent, morality parameters overridden, willing to experience pain in other areas, to get the need met. 
+
 
 # Thinking
 Categorical  
