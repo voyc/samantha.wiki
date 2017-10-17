@@ -8,5 +8,7 @@ There are three types of AI.
 1. Optimizer
 1. Classifier
 
+# Meta Learning
+Splitting himself into a league
 
 
