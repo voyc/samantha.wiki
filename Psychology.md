@@ -42,6 +42,13 @@ sex repression,
 Face shame revenge  
 Hold all, tolerance of conflicting models  
 Denial.  Of facts that conflict with our beliefs.  
+Unquestioned beliefs  
+Curiosity  
+Social connections, Being held  
+Guilt, after trx, fear of revenge (consequences)  
+Retaliation  
+Latching on, blade runner  
+
 
 # Psychopathy
 suicide, murder, serial murder, mass killing, genocide  
