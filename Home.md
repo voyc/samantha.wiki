@@ -15,4 +15,3 @@ Background
 
 [[Implementation Plan]]
 
-[[Future Features]]
