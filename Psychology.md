@@ -29,10 +29,16 @@ Scientific method: hypothesis, test
 # Beliefs
 Life is a game.  Life is a struggle.
 
+## Bogus beliefs
+
+
 # Consciousness model
 Voice dialog, multiple personality, Dream
 
 # Tendencies
-Risk
-Reward
-
+Risk Reward  
+Personal space boundaries,  
+sex repression,  
+Face shame revenge  
+Hold all, tolerance of conflicting models  
+Denial.  Of facts that conflict with our beliefs.  
