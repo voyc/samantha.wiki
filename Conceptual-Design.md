@@ -1,3 +1,7 @@
+Thinking, perception, action.  
+Perception, thinking, action.  Repeating in a loop.
+Perceive, think, act.  Repeat.
+
 Most AI algorithms are available online as services, like Google Cloud Platform (GCP), for example.
 
 Samantha will be given access to all of these services, and will know how to select algorithms and test them with her own data.
