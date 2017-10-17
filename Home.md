@@ -6,6 +6,8 @@ Samantha is an AI that includes psychology and philosophy.
 
 [[AI Background]]
 
+[[Psychology Background]]
+
 [[Conceptual Design]]
 
 [[Detail Design]]
