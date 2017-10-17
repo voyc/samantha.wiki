@@ -8,7 +8,10 @@ There are three types of AI.
 1. Optimizer
 1. Classifier
 
-# Applications of AGI
+# AGI
+Is AGI self-aware by definition?
+
+## Applications of AGI
 Grow corn, on mars  
 Protect humanity  
 Maximize good for humanity  
