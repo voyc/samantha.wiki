@@ -36,7 +36,7 @@ https://www.youtube.com/watch?v=jGJdd0kzZDM
 
 
 
-
+![animated tangent along a curved line](https://upload.wikimedia.org/wikipedia/commons/2/2d/Tangent_function_animation.gif)
 
 
 Limit - 
