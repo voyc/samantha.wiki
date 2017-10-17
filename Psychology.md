@@ -16,7 +16,7 @@ Jung
 Pleasure and Pain  
 Desire and Fear  
 Maslow’s Hierarchy, meeting needs, an unmet need is a pain.  
-When a need falls below zero pain increases, the organism is increasingly desperate to fill the need, more focus and energy spent, morality parameters overridden, willing to experience pain in other areas, to get the need met. 
+When a need falls below zero pain increases, the organism is increasingly desperate to fill the need, more focus and energy spent, morality parameters overridden, willing to experience pain in other areas, to get the need met.  Sacrifice.
 
 
 # Thinking
