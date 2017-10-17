@@ -18,22 +18,14 @@ And vice-versa, if a differential function is known, it's integral function can 
 | Differentiate  | Differential  |
 | Integrate      | Integral      |
 
-Differentiate
-Integrate
+## Differential Calculus
+The study of the definition, properties, and applications of the derivative of a function. 
 
-Differential
-Integral
-
-Differentiate - to find the derivative of a function
-Differentiation - the process of finding the derivative of a function
-
-Differential
-Derive
-
-
-Derivative - in geometry, the slope of the tangent line of the function at the point of tangency
-
-Differential equations are equations involving derivatives.
+Derivative - in geometry, the slope of the tangent line of the function at the point of tangency.  
+Derive - to find the derivative function.  
+to derive (geometry) == to differentiate (calculus) == to find the derivative
+Derivation (geometry == Differentiation (calculus) == the process of finding the derivative
+Differential equations are equations involving derivatives.  
 
 Here is an animation of the tangent line along a curved line.
 https://www.youtube.com/watch?v=jGJdd0kzZDM
@@ -53,9 +45,6 @@ Application
 Optimizer
 An optimal solution is desired
 Problem can be mathematically modeled
-
-## Differential Calculus
-The study of the definition, properties, and applications of the derivative of a function. 
 
 
 
