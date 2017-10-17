@@ -16,7 +16,10 @@ Pleasure and Pain
 Desire and Fear  
 Maslow’s Hierarchy, meeting needs, an unmet need is a pain.
 
-
-
-
+# Thinking
+Categorical  
+Deductive  
+Inductive  
+Dialectic  
+Scientific method: hypothesis, test
 
