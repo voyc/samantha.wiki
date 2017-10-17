@@ -21,6 +21,10 @@ And vice-versa, if a differential function is known, it's integral function can 
 ## Differential Calculus
 The study of the definition, properties, and applications of the derivative of a function. 
 
+Derive is the geometry term.  
+Differentiate is the calculus term.  
+They mean the same thing.
+
 Derivative - in geometry, the slope of the tangent line of the function at the point of tangency.  
 Derive - to find the derivative function.  
 to derive (geometry) == to differentiate (calculus) == to find the derivative
@@ -35,7 +39,7 @@ https://www.youtube.com/watch?v=jGJdd0kzZDM
 
 
 
-Limit
+Limit - 
 
 Infinitesimal - an infinitely small number, often represented by dx and dy. dx/dy is their ratio.
 
