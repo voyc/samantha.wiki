@@ -42,3 +42,10 @@ sex repression,
 Face shame revenge  
 Hold all, tolerance of conflicting models  
 Denial.  Of facts that conflict with our beliefs.  
+
+# Psychopathy
+suicide, murder, serial murder, mass killing, genocide  
+Torture, crime, theft,  
+war  
+For fun or profit  
+
