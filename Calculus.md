@@ -13,11 +13,10 @@ Differentiation is the reverse of integration.
 If an integral function is known, it's differential equation can be derived.  
 And vice-versa, if a differential function is known, it's integral function can be found.
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| verb           | noun          |
+|---             |---            |
+| Differentiate  | Differential  |
+| Integrate      | Integral      |
 
 Differentiate
 Integrate
@@ -30,6 +29,8 @@ Differentiation - the process of finding the derivative of a function
 
 Differential
 Derive
+
+
 Derivative - in geometry, the slope of the tangent line of the function at the point of tangency
 
 Differential equations are equations involving derivatives.
@@ -53,7 +54,10 @@ Optimizer
 An optimal solution is desired
 Problem can be mathematically modeled
 
-Differential calculus -  the study of the definition, properties, and applications of the derivative of a function. 
+## Differential Calculus
+The study of the definition, properties, and applications of the derivative of a function. 
+
+
 
 f is the original function, and f-prime is its derivative.
 if f(x) = x2 is the squaring function, 
