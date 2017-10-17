@@ -13,7 +13,11 @@ Differentiation is the reverse of integration.
 If an integral function is known, it's differential equation can be derived.  
 And vice-versa, if a differential function is known, it's integral function can be found.
 
-
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 
 Differentiate
 Integrate
