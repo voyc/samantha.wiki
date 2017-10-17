@@ -8,7 +8,7 @@ There are three types of AI.
 1. Optimizer
 1. Classifier
 
-# AGI
+# AGI and SAGI
 Is AGI self-aware by definition?
 
 ## Applications of AGI
