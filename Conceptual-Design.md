@@ -17,6 +17,6 @@ Communication, attitude choices, how to choose based on conditions and personali
 Example of Terminator choosing choice of words in speaking to human.
 
 # World
-Samantha lives in the human world.
-She also lives in the world of Plunder.
-She also lives in the world of computers and networks.
+Samantha lives in the human world.  Replace with all the cosmology possibilities.  
+She also lives in the world of Plunder.  
+She also lives in the world of computers and networks.  
