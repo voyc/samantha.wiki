@@ -39,19 +39,6 @@ https://www.youtube.com/watch?v=jGJdd0kzZDM
 ![animated tangent along a curved line](https://upload.wikimedia.org/wikipedia/commons/2/2d/Tangent_function_animation.gif)
 
 
-Limit - 
-
-Infinitesimal - an infinitely small number, often represented by dx and dy. dx/dy is their ratio.
-
-Limits - small numbers represented by epsilon, delta.  Describe the value of a function at certain input in terms of its values at a nearby input.
-
-Application
-Optimizer
-An optimal solution is desired
-Problem can be mathematically modeled
-
-
-
 f is the original function, and f-prime is its derivative.
 if f(x) = x2 is the squaring function, 
 then f′(x) = 2x is its derivative, the doubling function.
@@ -63,7 +50,14 @@ The original function is input to the differential function.
 ƒ(x)
 ƒ(x)
 
-f   
+## Integral Calculus   
+
+Limit - 
+
+Infinitesimal - an infinitely small number, often represented by dx and dy. dx/dy is their ratio.
+
+Limits - small numbers represented by epsilon, delta.  Describe the value of a function at certain input in terms of its values at a nearby input.
+
 
 ## Applications
 
