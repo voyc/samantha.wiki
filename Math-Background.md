@@ -1,1 +1,7 @@
-[[Calculus]]
+
+geometry: the study of shape and 
+algebra: the study of generalizations of arithmetic operations
+[[Calculus]]: the mathematical study of continuous change
+differential calculus: rates of change and slopes of curves
+integral calculus: accumulation of quantities and the areas under and between curves
+
