@@ -65,3 +65,22 @@ The original function is input to the differential function.
 
 f   
 
+## Applications
+
+Calculus is an optimizer.
+
+Calculus is used wherever a problem can be mathematically modeled and an optimal solution is desired. 
+
+Newton's second law of motion, Maxwell's theory of electromagnetism, and Einstein's theory of general relativity are expressed in the language of differential calculus. 
+
+It allows one to go from (non-constant) rates of change to the total change or vice versa, and many times in studying a problem we know one and are trying to find the other.
+
+Calculus is used with linear algebra to find the "best fit" linear approximation for a set of points in a domain. 
+
+It can be used in probability theory to determine the probability of a continuous random variable from an assumed density function. 
+
+In analytic geometry, the study of graphs of functions, calculus is used to find high points and low points (maxima and minima), slope, concavity and inflection points.
+
+Discrete Green's Theorem, which gives the relationship between a double integral of a function around a simple closed rectangular curve C and a linear combination of the antiderivative's values at corner points along the edge of the curve, allows fast calculation of sums of values in rectangular domains. For example, it can be used to efficiently calculate sums of rectangular domains in images, in order to rapidly extract features and detect object; another algorithm that could be used is the summed area table.
+
+In economics, calculus allows for the determination of maximal profit by providing a way to easily calculate both marginal cost and marginal revenue.
