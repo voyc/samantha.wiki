@@ -8,6 +8,13 @@ There are three types of AI.
 1. Optimizer
 1. Classifier
 
+# Applications of AGI
+Grow corn, on mars  
+Protect humanity  
+Maximize good for humanity  
+
+
+
 # Meta Learning
 Splitting himself into a league
 
