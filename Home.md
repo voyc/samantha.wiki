@@ -4,9 +4,10 @@ Samantha is an AI that includes psychology and philosophy.
 
 [[Requirements]]
 
-[[AI Background]]
-
-[[Psychology Background]]
+[[Background]]
+* [[AI]]
+* [[Psychology]]
+* [[Philosophy]]
 
 [[Conceptual Design]]
 
