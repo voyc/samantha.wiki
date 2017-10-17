@@ -1,6 +1,7 @@
 Here is the state of things in AI development as of October 2017.
 
-<http://neuralnetworksanddeeplearning.com>. 
+<https://youtu.be/IHZwWFHWa-w>  
+<http://neuralnetworksanddeeplearning.com>  
 
 [[Math]] Background
 
