@@ -20,3 +20,8 @@ Example of Terminator choosing choice of words in speaking to human.
 Samantha lives in the human world.  Replace with all the cosmology possibilities.  
 She also lives in the world of Plunder.  
 She also lives in the world of computers and networks.  
+
+# Locomotion
+Start on foot or land based
+Add water, then air, based on what - energy spent in tech development.
+
