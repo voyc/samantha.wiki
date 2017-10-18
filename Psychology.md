@@ -1,14 +1,26 @@
-# Psychological Models
-Models of personality.  
+
 Who am I?  
 The unexamined life.  
-Freud  
-Jung  
 
-[[Transactional Analysis]].  Every interaction between humans is in fact a transaction, where goods and services pass between the parties.  
-[[Non-Violent Communication]] (NVC).  Lists of feelings and needs, and the recommendation that accurately communicating feelings and needs can results in greater happiness and harmony.  http://hagstrand.com/nvc/
-[[Maslow's Heirarchy of Needs]] : https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs  
-[[Hawkins's Level of Consciousness]] a list of feeling states on logarithmic scale from 0 to 1000. http://lab.hagstrand.com/consciousness_levels/hawkins.html
+# Psychological Models
+The following models of personality have been put forward.
+
+* 700 BCE: Buddha  
+* 1885: Sigmund Freud.  ego, id, super-ego; libido, death drive, neurotic guilt, psychoanalysis  
+* 1912: Carl Jung.  Individuation. synchronicity, archetypal phenomena, the collective unconscious, the psychological complex, and extraversion and introversion  
+* 1950: Maslow: [[Heirarchy of Needs]] : https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs  
+* 1958 Berne: [[Transactional Analysis]].  Every interaction between humans is in fact a transaction, where goods and services pass between the parties.  
+* 1960: Marshall Rosenberg: [[Nonviolent Communication]] (NVC).  Lists of feelings and needs, and the recommendation that accurately communicating feelings and needs can results in greater happiness and harmony.  http://hagstrand.com/nvc/
+* 1994: Richard Hawkins: [[Map of Consciousness]] a list of feeling states on logarithmic scale from 0 to 1000. http://lab.hagstrand.com/consciousness_levels/hawkins.html
+
+## Models with Tests
+
+* Keirsey
+* 16PF
+* Runner
+* SOI
+* EJI
+
 
 
 
