@@ -14,6 +14,12 @@ The following models of personality have been put forward.
 * 1994: Richard Hawkins: [[Map of Consciousness]] a list of feeling states on logarithmic scale from 0 to 1000. http://lab.hagstrand.com/consciousness_levels/hawkins.html
 * 1998: Hal Stone: Voice Dialog.  The psyche is made up of multiple selves.  Voice Dialog is a therapeutic technique of identifying the selves and communicating with each one.
 
+The human is a programmed device.
+
+Feelings = Emotions and intuitions  
+personality traits
+
+
 ## Models with Tests
 Psychometric testing expresses an individual's personality as a list of traits and a numeric value for each trait.
 
