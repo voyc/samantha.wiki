@@ -30,7 +30,9 @@ ant colony optimization ACO
 ...While most people are focusing on different evolutionary optimization algorithms when using deep learning (eg, REINFORCE, HYPERNEAT, NEAT, and so on), ant colony optimization is an interesting side-channel: you get a bunch of agents - 'ants' - to go and explore the problem space and, much like their real world insect counterparts, lay down synthetic pheromones for their other ant chums to follow when they find something that approximates to 'food'.
 https://arxiv.org/abs/1710.03753  
 
-
+a new multi-agent competitive environment, RoboSumo,   
+"simulated environment"  
+https://arxiv.org/abs/1710.03641  
 
 # great thoughts
 math  
