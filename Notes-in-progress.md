@@ -35,3 +35,12 @@ https://arxiv.org/abs/1710.03753
 # great thoughts
 math  
 matrix math  
+
+UI  
+chatbot  
+pokerface  
+nlp  
+body language, facial expressions  
+polyglot, translation  
+brain implants  
+
