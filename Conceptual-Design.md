@@ -10,6 +10,34 @@ Using Plunder as an environment.
 Samantha knows how to clone herself into multiple entities and set them into a time-space environment and let them develop for several centuries, then pull that data back into herself.
 Create a bunch of ai's in plunder and let them interact and evolve
 
+Method  
+Reverse Engineer Humanity  
+Add Psychology and Philosophy to AI  
+
+
+# What makes a human?
+* Empath vs psychopath  
+* Procreation and death, life-cycle  
+* Emotions  
+* Feelings  
+* Oneness, oceanic feeling  
+* Connectedness  
+* Locomotion  
+* Sentience  
+* Consciousness  
+* Social skills - interacting with humans  
+* Social skills - interacting with AIs  
+* philosophy  
+* Beliefs  
+* Vulnerability, Self-healing, regeneration  
+* Dominant subordinate  
+* Motivation  
+* Rest: Torpor, Narcosis, Shut down inputs  
+* Sleep dreaming  
+* Eating Elinination  
+* Public private  
+* Forgetting, like elimination  
+
 
 # Transactional Effectiveness
 Natural language processing replaced with attitudes.
