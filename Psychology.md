@@ -64,7 +64,7 @@ Latching on, blade runner
 
 # Psychopathy
 suicide, murder, serial murder, mass killing, genocide  
-Torture, crime, theft,  
+lying, Torture, crime, theft,  
 war  
 For fun or profit  
 
