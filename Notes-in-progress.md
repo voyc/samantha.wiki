@@ -97,4 +97,5 @@ Facebook photo with others
 Avatar  
 Identity  
 
-
+differences in human and ai  
+hormones  chemistry  
