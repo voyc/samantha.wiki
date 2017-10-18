@@ -14,13 +14,15 @@ The following models of personality have been put forward.
 * 1994: Richard Hawkins: [[Map of Consciousness]] a list of feeling states on logarithmic scale from 0 to 1000. http://lab.hagstrand.com/consciousness_levels/hawkins.html
 
 ## Models with Tests
+Psychometric testing expresses an individual's personality as a list of traits and a numeric value for each trait.
 
 * Keirsey
 * 16PF
 * Runner
 * SOI
 * EJI
-
+* IQ
+* Big Five Personality Traits  
 
 
 
