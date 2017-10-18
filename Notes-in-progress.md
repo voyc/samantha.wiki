@@ -46,3 +46,14 @@ body language, facial expressions
 polyglot, translation  
 brain implants  
 
+Liebniz  
+Introduced elongated s symbol, from the word sum, now the integral symbol, realizing  that the area under the curve us a summation, whereas the tangent of the curve is a difference.  
+
+Niels bohr, goes beyond Newton in subparticle and interplanetary physics.  
+
+The mentally disturbed do not employ the Principle of Scientific Parsimony: the most simple theory to explain a given set of facts. They shoot for the baroque.  
+
+Conversations with oneself  
+
+transactional analysis  
+also differs from Freudian analysis in explaining that an individual's final emotional state is the result of inner dialogue between different parts of the psyche, as opposed to the Freudian hypothesis that imagery is the overriding determinant of inner emotional state. (For example, depression may be due to ongoing critical verbal messages from the inner Parent to the inner Child.) Berne believed that it is relatively easy to identify these inner dialogues and that the ability to do so is parentally suppressed in early childhood.[6]  
