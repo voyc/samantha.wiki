@@ -25,7 +25,8 @@ Psychometric testing expresses an individual's personality as a list of traits a
 * IQ
 * Big Five Personality Traits  
 
-
+# Disorders
+Therapies
 
 # Motivation
 Pleasure and Pain  
