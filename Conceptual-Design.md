@@ -13,6 +13,9 @@ Create a bunch of ai's in plunder and let them interact and evolve
 Method  
 Reverse Engineer Humanity  
 Add Psychology and Philosophy to AI  
+Reverse Engineering Myself (and all Humanity)  
+Human Intelligence  
+Artificial Intelligence  
 
 
 # What makes a human?
@@ -38,6 +41,7 @@ Add Psychology and Philosophy to AI
 * Public private  
 * Forgetting, like elimination  
 
+How do we implement these human factors in Samantha?  
 
 # Transactional Effectiveness
 Natural language processing replaced with attitudes.
