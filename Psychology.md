@@ -12,7 +12,7 @@ The following models of personality have been put forward.
 * 1958 Berne: [[Transactional Analysis]].  Every interaction between humans is in fact a transaction, where goods and services pass between the parties.  
 * 1960: Marshall Rosenberg: [[Nonviolent Communication]] (NVC).  Lists of feelings and needs, and the recommendation that accurately communicating feelings and needs can results in greater happiness and harmony.  http://hagstrand.com/nvc/
 * 1994: Richard Hawkins: [[Map of Consciousness]] a list of feeling states on logarithmic scale from 0 to 1000. http://lab.hagstrand.com/consciousness_levels/hawkins.html
-* 1998: Hal Stone: Voice Dialog.  The psyche is made up of multiple selves.
+* 1998: Hal Stone: Voice Dialog.  The psyche is made up of multiple selves.  Voice Dialog is a therapeutic technique of identifying the selves and communicating with each one.
 
 ## Models with Tests
 Psychometric testing expresses an individual's personality as a list of traits and a numeric value for each trait.
