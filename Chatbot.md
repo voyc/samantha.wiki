@@ -11,6 +11,7 @@ graphic of two GUI's
 Natural Language Processing NLP (not to be confused with Neuro Linguistic Programming)  
 Speech Synthesis
 Speech Recognition  
+facial expression recognition and synthesis  
 living within an Instant Messaging, of Live Chat platform
 pattern matching of keywords
 
