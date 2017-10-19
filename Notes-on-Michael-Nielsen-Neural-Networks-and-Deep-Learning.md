@@ -20,9 +20,9 @@ One weight for each input: w<sub>1</sub>, w<sub>2</sub>, w<sub>3</sub>.
 One way to express this is 
 The equation is y = x₁w₁ + x₂w₂ + x₃w₃ 
 
-&nbsp;
+
 &nbsp;&nbsp;&nbsp;output = 0 if ∑ⱼxⱼwⱼ ≤ threshhold  
-&nbsp;&nbsp;&nbsp;output = 1 if ∑ⱼxⱼwⱼ > threshhold  
+      output = 1 if ∑ⱼxⱼwⱼ > threshhold  
 
 
 y = x₁w₁ + x₂w₂ + x₃w₃ 
