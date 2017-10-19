@@ -4,11 +4,14 @@ Touring Test, 1950
 ELIZA, published in 1966,  
 
 ## Form, Algorithms
+![chatbot ui 1](http://hagstrand.com/wikifiles/chatbot_ui_1.png)
+![chatbot ui 2](http://hagstrand.com/wikifiles/chatbot_ui_2.png)
+
 graphic of two GUI's  
 Natural Language Processing NLP (not to be confused with Neuro Linguistic Programming)  
 Speech Synthesis
 Speech Recognition  
-living within an Instant Messaging platform  
+living within an Instant Messaging, of Live Chat platform
 pattern matching of keywords
 
 ## Applications
