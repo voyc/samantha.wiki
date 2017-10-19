@@ -17,7 +17,15 @@ Inside the perceptron is a function, using weights and a threshhold.
 
 One weight for each input: w<sub>1</sub>, w<sub>2</sub>, w<sub>3</sub>.
 
-The equation is x<sub>1</sub>w<sub>1</sub> + x<sub>2</sub>w<sub>2</sub> + x<sub>3</sub>w<sub>3</sub>.
+One way to express this is 
+The equation is y = x₁w₁ + x₂w₂ + x₃w₃ 
+
+<blockquote>
+output = 0 if ∑ⱼxⱼwⱼ ≤ threshhold
+output = 1 if ∑ⱼxⱼwⱼ > threshhold
+</blockquote>
+
+y = x₁w₁ + x₂w₂ + x₃w₃ 
 
 
 Instead of threshhold, use bias as 0 - threshhold.
