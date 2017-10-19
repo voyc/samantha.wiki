@@ -98,4 +98,21 @@ Avatar
 Identity  
 
 differences in human and ai  
-hormones  chemistry  
+hormones  chemistry 
+
+Measurement as separate topic in psyche  
+A psychometric test comes with its own model  
+
+to allow for Radical improvement, also  Necessitates radical failure  
+Bell curve  
+Autism  
+Idiot savant  
+Genius  
+Outliers, 0 to 1  
+
+Stock protocols in language  
+Regional differences  
+Prejudices (beliefs)  
+
+non-verbal communication, body language and facial expressions  
+ 
