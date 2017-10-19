@@ -22,3 +22,5 @@ Expert Systems  (Diagnositics, for example)
 Personal Assistant  
 
 ## Tools
+There are APIs.
+There are javascript front-end source-code libraries.
