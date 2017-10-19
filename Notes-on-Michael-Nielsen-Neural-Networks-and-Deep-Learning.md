@@ -26,10 +26,16 @@ Compare the sum of weighted inputs to the threshhold to determine the output.
 output = 0 if ∑ⱼxⱼwⱼ ≤ threshhold  
 output = 1 if ∑ⱼxⱼwⱼ > threshhold  
 
-Using the language of matrix math, express the inputs and weights as vectors X and W, and the weighted sum as the dot product X ⋅ W.  
-Also, instead of threshhold, use bias b as 0 - threshhold.  
-
+Using the language of matrix math, express the inputs and weights as vectors X and W, and the weighted sum as the dot product.  
+∑ⱼxⱼwⱼ = X ⋅ W
+ 
+Also, instead of comparing to threshhold, change the name to bias and compare to 0.  
 output = 0 if X ⋅ W + b ≤ 0  
 output = 1 if X ⋅ W + b > 0  
 
+ƒ(x) = 1 if X ⋅ W + b > 0, else 0  
 
+Now tune the weights and bias until you get the results you want.  A higher bias makes it harder to get an output=1, and a lower bias makes it easier to get an output=1.
+Use this 
+[perceptron 1 spreadsheet](https://docs.google.com/a/hagstrand.com/spreadsheets/d/1EbkBAdOLGc13XdM4OT9vblJEh6Jq-THXIg9CwgrDZJA/edit?usp=sharing)
+to experiment.
