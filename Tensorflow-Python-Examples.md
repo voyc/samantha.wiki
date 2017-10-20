@@ -2,7 +2,8 @@
 
 
 # add two numbers
-<
+
+```
 # import tensorflow
 import tensorflow as tf
 
@@ -22,7 +23,7 @@ with tf.Session() as sess:
 
 # close session
 sess.close()
->
+```
 
 # Perceptron Neuron Nand Gate
 
