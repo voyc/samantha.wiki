@@ -116,3 +116,12 @@ Prejudices (beliefs)
 
 non-verbal communication, body language and facial expressions  
  
+Antipathy empathy psychopathy
+
+Hermann Minkowski 4d space time 1908
+
+conscious of its existence
+
+Sense of peace when quiet
+Sense of angst when doing nothing
+Stress as motivator
