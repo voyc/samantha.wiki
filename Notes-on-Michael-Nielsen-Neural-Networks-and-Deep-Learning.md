@@ -39,3 +39,17 @@ Now tune the weights and bias until you get the results you want.  A higher bias
 Use this 
 [perceptron 1 spreadsheet](https://docs.google.com/a/hagstrand.com/spreadsheets/d/1EbkBAdOLGc13XdM4OT9vblJEh6Jq-THXIg9CwgrDZJA/edit?usp=sharing)
 to experiment.
+
+# Sigmoid Neuron
+Just like a perceptron, the sigmoid neuron has inputs, x1,x2,…. But instead of being just 0 or 1, these inputs can also take on any values between 0 and 1. So, for instance, 0.638… is a valid input for a sigmoid neuron. Also just like a perceptron, the sigmoid neuron has weights for each input, w1,w2,…, and an overall bias, b. But the output is not 0 or 1. Instead, it's σ(w⋅x+b), where σ is called the sigmoid function.  
+
+Incidentally, σ is sometimes called the logistic function, and this new class of neurons called logistic neurons. It's useful to remember this terminology, since these terms are used by many people working with neural nets. However, we'll stick with the sigmoid terminology., and is defined by:
+
+σ(z) ≡ 1/1+e−z
+or 
+σ(z) ≡ 1/1+exp(−∑jwjxj−b)
+
+
+Sigmoid means resembling the greek letter sigma ς or the latin letter S.  
+Note: the greek letter sigma, uppercase Σ, lowercase σ or ς.
+
