@@ -10,6 +10,9 @@ There are three types of AI.
 1. Optimizer
 1. Classifier
 
+1828 Least Squares Method, Carl Frederich Gauss.
+1920 The word "regression" is first used, as in a statistic that "regresses toward a mean".
+
 # AGI and SAGI
 Is AGI self-aware by definition?
 
