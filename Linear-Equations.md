@@ -12,15 +12,14 @@ straight line
 y = ax + b
 
 parabola  
-y = x2
+y = x²
 
 polynomial  
-y = x2 + 2ax + b
+y = x² + 2ax + b
 
 quadratic  
 
 linear regression, multiple parameters  
-y = x1w1 + x2w2 + x3w3 + b
+y = x₁w₁ + x₂w₂ + x₃w₃ + b
 
-test <span style='color:red'>red</span> endtest  
 
