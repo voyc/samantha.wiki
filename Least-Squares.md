@@ -1,12 +1,15 @@
-The goal is to maximize the effectiveness of the model.
+A method used in regression analysis.
 
-A **residual** is the difference between the actual y and the y predicted by the model.
+The goal is to maximize the accuracy of the model, which is to minimize the error of the model.
 
-Squaring the residual converts to an absolute value.
+The **error**, or **residual**, of a single point, is the difference between the actual y and the y predicted by the model.
 
-Summing the squared value gives a scalar to represent the effectiveness of the model which we then seek to minimize.
+Squaring the error converts it to an absolute value.
 
-Error is also a term used.
+Summing the squared errors of all points gives a scalar to represent the total error of the model, which we then seek to minimize.
+
+Thus we attempt to find the least squared sum, or the "least squares".
 
 
-
+# References
+https://en.wikipedia.org/wiki/Least_squares  
