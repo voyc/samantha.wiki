@@ -10,6 +10,12 @@ Summing the squared errors of all points gives a scalar to represent the total e
 
 Thus we attempt to find the least squared sum, or the "least squares".
 
+Sum of Squared Residuals  
+S = ∑rᵢ² for i=1 to n  
+
+The residual is actual y minus the y predicted by the function of x and β, where β represents the specific model.  
+rᵢ = yᵢ − ƒ(xᵢ,β)  
+
 
 # References
 https://en.wikipedia.org/wiki/Least_squares  
