@@ -80,3 +80,7 @@ For fun or profit
 
 # References
 https://www.verywell.com/personality-perspectives-2795950  
+https://www.verywell.com/the-big-five-personality-dimensions-2795422  
+https://www.verywell.com/the-big-five-personality-dimensions-2795422  
+https://en.wikipedia.org/wiki/Big_Five_personality_traits  
+
