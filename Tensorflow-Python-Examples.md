@@ -96,7 +96,8 @@ while err > target and epoch < max_epochs:
 
 
 # References
-https://matplotlib.org/users/pyplot_tutorial.html
-https://matplotlib.org/mpl_toolkits/mplot3d/tutorial.html
-https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-learn-data-science-python-scratch-2/
+https://matplotlib.org/users/pyplot_tutorial.html  
+https://matplotlib.org/mpl_toolkits/mplot3d/tutorial.html  
+https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-learn-data-science-python-scratch-2/  
+https://www.tensorflow.org/get_started/get_started  
 
