@@ -78,3 +78,5 @@ lying, Torture, crime, theft,
 war  
 For fun or profit  
 
+# References
+https://www.verywell.com/personality-perspectives-2795950  
