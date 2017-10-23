@@ -24,9 +24,9 @@ y = x₁w₁ + x₂w₂ + x₃w₃ + b
 
 | equation | plot |
 | ------------- |:-------------:|
-| Straight Line  
-y = ax + b
-where a is the slope
+| Straight Line<br>  
+y = ax + b<br>
+where a is the slope<br>
 and b is the y-intercept | ![Straight Line](http://samantha.voyc.com/scripts/plots/Straight%20Line.png)  |
 | x | ![Parabola](http://samantha.voyc.com/scripts/plots/Parabola.png)  |
 | x | ![Polynomial 0 Degree](http://samantha.voyc.com/scripts/plots/Polynomial%200%20Degree.png)  |
