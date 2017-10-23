@@ -31,6 +31,7 @@ Splitting himself into a league
 
 # References
 ## Tutorials
+https://www.coursera.org/learn/machine-learning - Andrew Ng at Coursera  
 https://www.toptal.com/machine-learning/machine-learning-theory-an-introductory-primer - based on Ng's course  
 https://www.tensorflow.org/tutorials/ - from TensorFlow  
 https://github.com/ujjwalkarn/Machine-Learning-Tutorials - long list of resources  
