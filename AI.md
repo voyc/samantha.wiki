@@ -12,6 +12,7 @@ There are three types of AI.
 
 * 1828 [[Least Squares]], used by Carl Frederich Gauss to find orbits of comets and planets around the sun.  
 * 1920 The word "regression" is first used, as in a statistic that "regresses toward a mean".  
+* Oct 2017 AlphaGo Zero wins 100–0 against the previously published, champion-defeating AlphaGo. [Nature](https://www.nature.com/nature/journal/v550/n7676/full/nature24270.html)
 
 # AGI and SAGI
 Is AGI self-aware by definition?
