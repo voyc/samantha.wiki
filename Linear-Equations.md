@@ -3,7 +3,8 @@ https://www.maplesoft.com/support/help/maple/view.aspx?path=MathApps%2FEquationo
 
 solving linear equations  
 3 planes in one cube  
-https://en.wikipedia.org/wiki/System_of_linear_equations
+https://en.wikipedia.org/wiki/System_of_linear_equations  
+https://en.wikipedia.org/wiki/Linear_algebra  
 
 parametric equations  
 http://mathworld.wolfram.com/ParametricEquations.html
