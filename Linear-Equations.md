@@ -1,3 +1,11 @@
+solving linear equations  
+3 planes in one cube  
+https://en.wikipedia.org/wiki/System_of_linear_equations
+
+parametric equations  
+http://mathworld.wolfram.com/ParametricEquations.html
+
+
 S = ∑rᵢ²
 
 rᵢ = yᵢ − ƒ(xᵢ,β)
