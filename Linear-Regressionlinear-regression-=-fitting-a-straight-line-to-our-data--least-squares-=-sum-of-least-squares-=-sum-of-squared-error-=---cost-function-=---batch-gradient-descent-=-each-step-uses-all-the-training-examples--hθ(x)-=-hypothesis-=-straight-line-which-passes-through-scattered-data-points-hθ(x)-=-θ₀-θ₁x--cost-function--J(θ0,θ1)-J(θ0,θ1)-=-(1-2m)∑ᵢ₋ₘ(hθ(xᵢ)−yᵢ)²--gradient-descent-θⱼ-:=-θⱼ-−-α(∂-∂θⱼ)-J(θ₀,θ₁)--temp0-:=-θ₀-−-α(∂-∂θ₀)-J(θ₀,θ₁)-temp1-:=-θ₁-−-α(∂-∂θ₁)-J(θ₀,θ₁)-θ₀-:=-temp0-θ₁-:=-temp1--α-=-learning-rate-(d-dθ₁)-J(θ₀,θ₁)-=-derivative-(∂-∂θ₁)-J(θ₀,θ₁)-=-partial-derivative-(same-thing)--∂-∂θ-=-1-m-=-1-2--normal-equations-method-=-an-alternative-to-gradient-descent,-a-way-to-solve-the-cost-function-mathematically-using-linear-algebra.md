@@ -1,0 +1,30 @@
+linear regression = fitting a straight line to our data
+
+least squares = sum of least squares = sum of squared error = 
+
+cost function = 
+
+batch gradient descent = each step uses all the training examples
+
+hθ(x) = hypothesis = straight line which passes through scattered data points
+hθ(x) = θ₀+θ₁x
+
+cost function	
+J(θ0,θ1)
+J(θ0,θ1) = (1/2m)∑ᵢ₋ₘ(hθ(xᵢ)−yᵢ)²
+
+gradient descent
+θⱼ := θⱼ − α(∂/∂θⱼ) J(θ₀,θ₁)
+
+temp0 := θ₀ − α(∂/∂θ₀) J(θ₀,θ₁)
+temp1 := θ₁ − α(∂/∂θ₁) J(θ₀,θ₁)
+θ₀ := temp0
+θ₁ := temp1
+
+α = learning rate
+(d/dθ₁) J(θ₀,θ₁) = derivative
+(∂/∂θ₁) J(θ₀,θ₁) = partial derivative (same thing)
+
+∂/∂θ = 1/m = 1/2
+
+normal equations method = an alternative to gradient descent, a way to solve the cost function mathematically using linear algebra
