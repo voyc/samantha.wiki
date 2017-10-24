@@ -1,3 +1,6 @@
+equation of a plane  
+https://www.maplesoft.com/support/help/maple/view.aspx?path=MathApps%2FEquationofaPlane3Points
+
 solving linear equations  
 3 planes in one cube  
 https://en.wikipedia.org/wiki/System_of_linear_equations
