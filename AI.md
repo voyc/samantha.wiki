@@ -4,6 +4,11 @@ Here is the state of things in AI development as of October 2017.
 
 [[Math]] Background
 
+* define intelligence
+* define artificial intelligence
+* define machine learning, a program without specific programming by a human
+
+
 # Applications
 There are three types of AI.
 1. Predicter
