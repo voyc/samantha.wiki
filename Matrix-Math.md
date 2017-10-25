@@ -35,5 +35,9 @@ $$\sum_{i=1}^n X_i$$
     * scipy - scientific, including linear regression
 * Compare MATLAB and numpy https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html Big difference: for arrays and matrices, MATLAB uses 1-based index, numpy uses 0-based index 
 
+# Documentation
+*Online Equation Editor https://www.codecogs.com/latex/eqneditor.php generates LaTex code which can be cut and paste into markdown documents like jupyter notebooks, though not into the github wiki.
+*jupyter - notebook editor, replaces ipython notebook
+
 
 
