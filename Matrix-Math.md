@@ -22,15 +22,14 @@ linear algebra evidently includes linear regression and matrix math
 
 # References  
 ## Software packages for matrix math
-MATLAB - commercial expensive  
-Octave - free open source GNU, drop-in compatible with MATLAB  
-python packages
-* numpy - numerical
-* mapplotlib - plot 2D and 3D graphs
-* numpy.matlib - matrix math
-* scipy - scientific, including linear regression
-
-Compare MATLAB and numpy https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html  
+* MATLAB - commercial expensive  
+* Octave - free open source GNU, drop-in compatible with MATLAB  
+* python packages
+    * numpy - numerical
+    * mapplotlib - plot 2D and 3D graphs
+    * numpy.matlib - matrix math
+    * scipy - scientific, including linear regression
+* Compare MATLAB and numpy https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html  
 
 
 
