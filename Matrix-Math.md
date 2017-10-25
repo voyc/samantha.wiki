@@ -18,7 +18,9 @@ Multiplying a matrix times the identity matrix results in a matrix equal to the 
 linear algebra libraries - one for each language  
 Octave/MatLab can do linear regression and matrix math  
 
-linear algebra evidently includes linear regression and matrix math  
+linear algebra evidently includes linear regression and matrix math
+
+A  A<sup>T</sup>  
 
 # References  
 ## Software packages for matrix math
