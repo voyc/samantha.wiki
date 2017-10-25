@@ -22,8 +22,8 @@ linear algebra evidently includes linear regression and matrix math
 
 # References  
 ## Software packages for matrix math
-MATLAB - commercial expensive 
-Octave - free open source GNU, drop-in compatible with MATLAB
+MATLAB - commercial expensive  
+Octave - free open source GNU, drop-in compatible with MATLAB  
 python packages
 * numpy - numerical
 * mapplotlib - plot 2D and 3D graphs
