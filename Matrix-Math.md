@@ -29,7 +29,7 @@ linear algebra evidently includes linear regression and matrix math
     * mapplotlib - plot 2D and 3D graphs
     * numpy.matlib - matrix math
     * scipy - scientific, including linear regression
-* Compare MATLAB and numpy https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html  
+* Compare MATLAB and numpy https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html Big difference: MATLAB uses 1-based index, numpy uses 0-based index 
 
 
 
