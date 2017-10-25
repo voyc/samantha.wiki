@@ -22,7 +22,7 @@ linear algebra evidently includes linear regression and matrix math
 
 A  A<sup>T</sup>  
 
-$\sum_{i=1}^n X_i$
+$$\sum_{i=1}^n X_i$$
 
 # References  
 ## Software packages for matrix math
