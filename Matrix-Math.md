@@ -28,7 +28,8 @@ python packages
 * numpy - numerical
 * mapplotlib - plot 2D and 3D graphs
 * numpy.matlib - matrix math
-* scipy - scientific, including linear regression  
+* scipy - scientific, including linear regression
+
 Compare MATLAB and numpy https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html  
 
 
