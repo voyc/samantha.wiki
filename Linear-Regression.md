@@ -28,3 +28,8 @@ temp1 := θ₁ − α(∂/∂θ₁) J(θ₀,θ₁)
 ∂/∂θ = 1/m = 1/2  
 
 normal equations method = an alternative to gradient descent, a way to solve the cost function mathematically using linear algebra  
+
+| col 1 |  col 2 |
+| ...   | ...    |
+| 2     | A      |
+| 3     | B      |
