@@ -31,6 +31,6 @@ normal equations method = an alternative to gradient descent, a way to solve the
 
 
 | col 1 |  col 2 |
-| ---   | ---    |
+| ---   | ---:    |
 | 2     | A      |
 | 3     | B      |
