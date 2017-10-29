@@ -1,5 +1,5 @@
 # Resources to consume
-* <https://youtu.be/IHZwWFHWa-w>  3blue1brown youtube channel with numerous videos on math with animations  
+* <https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi>  3blue1brown youtube channel with numerous videos on math with animations  
     * Neural Net Deep Learning 1, ft hot chick  
     * Neural Net Deep Learning 2, done  
     * Neural Net Deep Learning 3, Back Propagation, not public yet  
@@ -272,4 +272,8 @@ this is the Octave command to calculate theta using normal equation
 \theta = pinv({X}'*X)*{X}'*y
 
 feature scaling is NOT necessary in normal equation method
+
+Sigmoid - old school, replaced by ReLU  
+ReLU  Rectified Linear Unit  function, straight horizontal line to a point then an angle up  
+source minute 17:00 of https://www.youtube.com/watch?v=aircAruvnKk  
 
