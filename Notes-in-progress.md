@@ -125,3 +125,145 @@ conscious of its existence
 Sense of peace when quiet
 Sense of angst when doing nothing
 Stress as motivator
+
+
+
+Yoshua Bengio, Head of Montreal Institute for Leaning Algorithms (MILA) 
+
+TensorFlow and Caffe
+
+Theano, python package for machine learning supported by Montreal Institute for Leaning Algorithms (MILA) from 2010 to 2017.  Eclipsed by TensorFlow and Caffe.
+
+Caffe, python package for machine learning supported by Berkeley AI Research (BAIR).
+
+Yangqing Jia (贾扬清), created Caffe at Berkeley, went to Google Brain and worked on TensorFlow, now at Facebook working on Caffe2 and ONNX.  [ONNX is the attempt by Facebook and Microsoft to keep themselves relevant under the onslaught of TensorFlow.]
+
+equation drawing with rmarkdown, latex http://www.statpower.net/Content/310/R%20Stuff/SampleMarkdown.html  
+
+python is installed here  
+C:\Users\John\AppData\Local\Programs\Python\Python36  
+
+
+In week 1, he uses the term "dimensional" incorrectly.
+In week 2, Andrew Ng uses the word "multivariant linear regression" incorrectly
+
+
+m = number of rows in the training data
+n = number of independent variables in each row
+
+independent variable - aka predictor, aka feature
+
+
+there is no such thing as a 4-dimensional vector
+a vector is a 1-dimensional matrix and a 1-dimensional tensor
+this vector has 4 thingies occuring in one dimension
+
+elements of an array
+member of a set
+
+vector in physics vs vector in matrix math
+
+vector = array = a list of things, members, elements, numbers
+
+with only two features, the cost function can be represented by a surface or contour
+
+feature scaling = normalization
+get every feature into 
+-1 < x < +1 or
+-3 < x < +3 or
+0 < x < +1  - this last is called normalization
+-.5 < 0 < +.5 this is called mean normalization, where the mean value is zero
+
+
+
+feature scaling improves the efficience of gradient descent
+demonstrated by the 2 variable case, where if one variable has a range of 1 to 2000 and the other variable has a range of 1 to 5,
+the resulting contour will be long and skinny
+and gradient descent works much better if the countour is zero.
+so the squared errors of each variable are roughly similar in scale to one another
+
+if feature scaling is not done to the data before hand
+it will be implicitly done by the weights
+so by feature scaling up front, we give more meaning to the resulting weights
+
+alpha = learning rate
+try .003, .03, .3, 3
+plot the curve of the cost function y, by number of iterations x
+in should be the kind of curve that is an asymptote (a parabola that never reaches the 0 origin on either axis)
+
+
+polynomial regression
+using a curve instead of a line, square, cubic, quadratic, etc
+same use of least squares and gradient descent
+feature scaling becomes important, because of squares and cubes in the equation, which increase the artificial weight of each feature
+
+
+what is the difference between regression and neural net?
+in a neural net, each neuron implements a regression analysis
+
+
+the normal equation
+in the beginning Andrew Ng uses the notation X_{ij}, and later X^{(i)}_j for an element in a matrix
+
+
+regression analysis
+	linear regression
+	non-linear regression
+	fitting data to a line or curve
+	least squares
+	normal equation
+	gradient descent
+
+	
+1809, Carl Frederich Gauss formalized the least squares method.  Many predecessors had worked through the 1700s refining the concept of minimizing the total error in observations vs predictions of planetary orbits.  The term "regression" was not used until the 1920s.
+1920, The word "regression" was first used to refer to the process of using the least squares method to fit data to a line or curve.
+
+
+
+https://en.wikipedia.org/wiki/Gallery_of_curves
+
+a parabola has two x,s for every y
+what about a curve that has two y's for every x?  the function f(x) would have two results for every x.  like a circle for example.
+how do you graph a circle?  x^2 + y^2 = 0
+
+
+if the data matches an algebraic curve
+non-linear data can sometimes be solved with either linear or nonlinear regression
+for the former, we fudge the data until it fits a straight line
+
+linear
+nonlinear
+curvilinear
+
+http://blog.minitab.com/blog/adventures-in-statistics-2/what-is-the-difference-between-linear-and-nonlinear-equations-in-regression-analysis
+http://blog.minitab.com/blog/adventures-in-statistics-2/curve-fitting-with-linear-and-nonlinear-regression
+https://en.wikipedia.org/wiki/Curvilinear_coordinates
+
+more curves
+https://www.ck12.org/book/CK-12-Precalculus-Concepts/section/2.10/
+
+
+
+---------------
+x = 5184
+range = max - min = 8836 - 4761 = 4075 
+mean = (7921+5184+8836+4761) / 4 = 6675.5
+smean = 
+scaled = 5184/(8836 - 4761) = 1.2721472392638036
+normalized = scaled-mean/range = 
+
+x - mean / range
+5184 - 6675.5 / 4075
+
+min 
+4761 / 4075
+8836 / 4075
+
+-----------
+
+
+this is the Octave command to calculate theta using normal equation
+\theta = pinv({X}'*X)*{X}'*y
+
+feature scaling is NOT necessary in normal equation method
+
