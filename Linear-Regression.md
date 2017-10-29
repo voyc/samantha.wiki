@@ -34,3 +34,11 @@ normal equations method = an alternative to gradient descent, a way to solve the
 | ---   | ---:    |
 | 2     | A      |
 | 3     | B      |
+
+
+# Use Calculus and Matrix Math to find the optimal theta
+
+
+![normal_equation \theta = \left ( X^TX \right )^{-1}X^Ty](http://samantha.voyc.com/docs/assets/images/equations/normal_equation.png)
+
+Source: Andrew Ng, Coursera Machine Language course
