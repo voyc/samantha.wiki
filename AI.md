@@ -15,8 +15,10 @@ There are three types of AI.
 1. Optimizer
 1. Classifier
 
+# Timeline
 * 1828 [[Least Squares]], used by Carl Frederich Gauss to find orbits of comets and planets around the sun.  
 * 1920 The word "regression" is first used, as in a statistic that "regresses toward a mean".  
+* 1970 - 1980s Multi-Layer Perceptron (MLP)  handwriting recognition of digits, 98% accuracy
 * Oct 2017 AlphaGo Zero wins 100–0 against the previously published, champion-defeating AlphaGo. [Nature](https://www.nature.com/nature/journal/v550/n7676/full/nature24270.html)
 
 # AGI and SAGI
