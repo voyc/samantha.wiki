@@ -8,6 +8,7 @@
     * <https://www.youtube.com/watch?v=bsuvM1jO-4w&feature=youtu.be>  youtube from RL bootcamp
 * <http://colah.github.io/>  Christopher Ohlah's blog, multiple articles, visualizations, article on NHIST
 * <https://distill.pub>  Distill Blog, co-edited by Christopher Ohlah
+* https://www.tensorflow.org/get_started/get_started  tensorflow getting started, 1/3 of the way thru the first tutorial
 
 # Notes from Jack's blog
 DeepMind invents Rainbow, a composite system developed by DeepMind that  
