@@ -41,4 +41,4 @@ normal equations method = an alternative to gradient descent, a way to solve the
 
 ![normal_equation \theta = \left ( X^TX \right )^{-1}X^Ty](http://samantha.voyc.com/docs/assets/images/equations/normal_equation.png)
 
-Source: Andrew Ng, Coursera Machine Language course
+Source: Andrew Ng, Coursera Machine Language course, week 2
