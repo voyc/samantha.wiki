@@ -1,8 +1,13 @@
 # Resources to consume
-* <https://youtu.be/IHZwWFHWa-w>  3blue1brown: Neural Net Deep Learning series 2 of 2, next video will be on back propagation, not public yet  
+* <https://youtu.be/IHZwWFHWa-w>  3blue1brown youtube channel with numerous videos on math with animations  
+    * Neural Net Deep Learning 1, ft hot chick  
+    * Neural Net Deep Learning 2, done  
+    * Neural Net Deep Learning 3, Back Propagation, not public yet  
 * <http://neuralnetworksanddeeplearning.com>  online html book  
 * <https://www.deepbootcamp.io/>  website on Google DeepMind bootcamp on Reinforcement Learning
     * <https://www.youtube.com/watch?v=bsuvM1jO-4w&feature=youtu.be>  youtube from RL bootcamp
+* <http://colah.github.io/>  Christopher Ohlah's blog, multiple articles, visualizations, article on NHIST
+* <https://distill.pub>  Distill Blog, co-edited by Christopher Ohlah
 
 # Notes from Jack's blog
 DeepMind invents Rainbow, a composite system developed by DeepMind that  
