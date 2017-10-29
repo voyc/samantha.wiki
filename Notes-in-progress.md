@@ -1,7 +1,7 @@
 # Resources to consume
-<https://youtu.be/IHZwWFHWa-w>  
-<http://neuralnetworksanddeeplearning.com>  
-<https://www.youtube.com/watch?v=bsuvM1jO-4w&feature=youtu.be>
+<https://youtu.be/IHZwWFHWa-w>  3blue1brown: Neural Net Deep Learning series 2 of 2, next video will be on back propagation, not public yet
+<http://neuralnetworksanddeeplearning.com>  online html book
+<https://www.youtube.com/watch?v=bsuvM1jO-4w&feature=youtu.be>  Google DeepMind bootcamp on Reinforcement Learning, several in the series
 
 # Notes from Jack's blog
 DeepMind invents Rainbow, a composite system developed by DeepMind that  
