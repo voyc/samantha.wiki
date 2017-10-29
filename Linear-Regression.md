@@ -37,7 +37,7 @@ normal equations method = an alternative to gradient descent, a way to solve the
 
 
 # Use Calculus and Matrix Math to find the optimal theta
-
+!normal_equation_data $X = \begin{bmatrix} 1 & 2104 & 5 & 1 & 45 \\  1 & 1416 & 3 & 2 & 40 \\  1 & 1534 & 3 & 2 & 30 \\  1 &  852 & 2 & 1 & 36 \end{bmatrix} y = \begin{bmatrix} 460\\  232\\  315\\  178 \end{bmatrix}]$ (http://samantha.voyc.com/docs/assets/images/equations/normal_equation_data.png)
 
 ![normal_equation \theta = \left ( X^TX \right )^{-1}X^Ty](http://samantha.voyc.com/docs/assets/images/equations/normal_equation.png)
 
