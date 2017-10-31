@@ -51,10 +51,10 @@ A  A<sup>T</sup>
 $$\sum_{i=1}^n X_i$$
 
 # Octave vs Python
-|operation | Octave | Python |
-|--- | :---: | :---: |
-|element-wise | w .* X | w * X |
-|dot product  | w * X  | dot(w,X) |
+|operation | Octave | Python | alternative Python |
+|--- | :---: | :---: | :---: |
+|element-wise | w .* X | w * X | multiply(w,X) |
+|dot product  | w * X  | dot(w,X) | matmul(w,X) |
 
 # References  
 ## Software packages for matrix math
