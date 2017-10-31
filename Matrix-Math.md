@@ -50,6 +50,13 @@ A  A<sup>T</sup>
 
 $$\sum_{i=1}^n X_i$$
 
+# Dot Product
+matrices must be size appropriate, for example:  
+4x3 times 3x1 => 4x1  
+2x5 times 5x3 => 2x3  
+
+num cols in first matrix must equal num rows in second matrix  
+
 # Octave vs Python
 |operation | Octave | Python |
 |--- | :---: | :---: |
