@@ -60,8 +60,8 @@ num cols in first matrix must equal num rows in second matrix
 # Octave vs Python
 |operation | Octave | Python |
 |--- | :---: | :---: |
-|element-wise | w .* X | w * X  or numpy.multiply(w,X) |
-|dot product  | w * X  | numpy.(w,X) or numpy.(w,X) |
+|element-wise | A .* B | np.multiply(A,B) |
+|dot product  | A * B  | A * B |
 |on size mismatch | error | data fudged to make it match |
 
 # References  
