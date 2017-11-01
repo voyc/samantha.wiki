@@ -1,28 +1,28 @@
-In MatLab/Octave
-array operations are element-wise
-matrix operations are not
-"Matrix operations follow the rules of linear algebra. By contrast, array operations execute element-by-element operations and support multidimensional arrays."
-"matrix and array operations are the same for addition and subtraction"
+In MatLab/Octave  
+array operations are element-wise  
+matrix operations are not  
+"Matrix operations follow the rules of linear algebra."  
+"By contrast, array operations execute element-by-element operations and support multidimensional arrays."  
+"...matrix and array operations are the same for addition and subtraction..."  
 
-s = 3 % Scalar size(1,1)
-v = [10 11 12] % Vector size (1,3)
-A = [1 2;3 4;5 6] % Matrix size(3,2)
-B = [7 8 9;10 11 12] % Matrix size 2,3)
+s = 3 % Scalar size(1,1)  
+v = [10 11 12] % Vector size (1,3)  
+A = [1 2;3 4;5 6] % Matrix size(3,2)  
+B = [7 8 9;10 11 12] % Matrix size 2,3)  
 
 % scalar-vector and scalar-matrix operations are always element-wise
-s+v == s.+v == [13,14,15]
-s*v == s.*v == [30,33,36]
-s+A == s.+A == [4 5][6 7][9 0]
-s*A == s.*A == [3 6][9 12][15 18]
+s+v == s.+v == [13,14,15]  
+s*v == s.*v == [30,33,36]  
+s+A == s.+A == [4 5][6 7][9 0]  
+s*A == s.*A == [3 6][9 12][15 18]  
 
-% vector times a matrix
-size
+% matrix-matrix element-wise multiplication  
+size must be identical, or one of the dimensions of one of the matrices must be one  
+3x4 times 3x4  ok  
+3x4 times 3x1  ok  (this case is treated as if the 1 col in the 2nd matrix is replicated 4 times)
+3x4 times 3x2  error  
 
-
-% matrix-matrix operations are NOT element-wise
-v*A
-
-dot product is like sum of element-wise multiplication ?? true?
+% matrix-matrix element-wise multiplication 
 
 
 Matrix Addition requires same dimensions
