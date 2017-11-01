@@ -57,12 +57,12 @@ matrices must be size appropriate, for example:
 
 num cols in first matrix must equal num rows in second matrix  
 
-# Octave vs Python
-|operation | Octave | Python |
-|--- | :---: | :---: |
-|element-wise | A .* B | np.multiply(A,B) |
-|dot product  | A * B  | A * B |
-|on size mismatch | error | data fudged to make it match |
+# Software Implementations
+|operation | Octave | Python | TensorFlow
+|--- | :---: | :---: | :---: |
+|element-wise | A .* B | np.multiply(A,B) | A * B
+|dot product  | A * B  | A * B | tf.matmul(A,B) }
+|on size mismatch | error | data fudged to make it match | |
 
 # References  
 ## Software packages for matrix math
