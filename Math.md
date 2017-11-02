@@ -8,11 +8,14 @@ differential calculus: rates of change and slopes of curves
 integral calculus: accumulation of quantities and the areas under and between curves  
 
 # Timeline
+* 10th century BCE, in China, ancient texts describe the use of _arrays_ to solve simultaneous equations, including the concept of determinants.  
 * 6th century BCE, in Greece, Pythagoras...
-* 4th century BCE, in India the Hindu numerals 1-9 and 0 are in use.
+* 4th century BCE, in India, the Hindu numerals 1-9 and 0 are in use.
 * 3rd century BCE, in Greece, Euclid and Archimedes...
-* 5th century CE, in India the decimal place system is in use.
-* 9th centery CE, Persian mathematician in Baghdad recognizes the utility of the Hindu numerals 1-9 and 0.  They were adopted by the Islamic world and from there spread to Europe to replace the Greek and Roman numeral systems.  
+* 5th century CE, in India, first use of decimal places.
+* 780-850 CE, in Bahgdad, the Hindu numerals spread to the Islamic world thanks to Persian mathematician al-Khwarizmi, who also coins the word _al-jabr_, or in english, _algebra_.
+* 1250 CE, in Europe, the Hindu numerals and decimal system arrived in the works of al-Khwarizmi, brought back from the holy lands by the crusaders, replacing the Greek and Roman numeral systems.
+* 1545-1850 CE, in Europe and Japan, _array_ methods have arrived from China, and the word _matrix_ is coined to replace the word _array_.
 
 # References
 Cheat Sheets: <http://tutorial.math.lamar.edu/>  
