@@ -1,4 +1,3 @@
-(setq markdown-css-paths '("http://samantha.voyc.com/docs/css/gitmd.css"))
 # Data Types
 Instead of using the words _number_ and _array_, matrix math uses these four specific terms.
 * #### scalar
@@ -58,31 +57,25 @@ Matrix C is 4x2, matrix D is 3x2.  2 != 3.  Error.  These two matrices cannot be
 
 #### Properties
 Matrix multiplication is:  
-* NOT commutative: $A*B \neq B*A$
-* NOT associative: $(A+B)+C == A+(B+C)$
-* NOT distributive: $A(B+C) == (A*B) + (A*C)$
+* NOT commutative: ![$A*B \neq B*A$](http://samantha.voyc.com/docs/images/equations/mmnotcommutative.png)
+* NOT associative: ![$(A+B)+C == A+(B+C)$](http://samantha.voyc.com/docs/images/equations/mmnotassociative.png)
+* NOT distributive: ![$A(B+C) == (A*B) + (A*C)$](http://samantha.voyc.com/docs/images/equations/mmnotdistributive.png)
 
 ## Matrix Transpose
 Transposing a matrix reverses its columns and rows.
 The transpose of a matrix is denoted with a superscript T.
 
-Create a 3x2 matrix. 
-$A = \begin{bmatrix}a & b\\ c & d\\e & f\end{bmatrix}$  
+Create a 3x2 matrix.  ![$A = \begin{bmatrix}a & b\\ c & d\\e & f\end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mma3x2.png)  
 
-Transpose it. 
-$A^T = \begin{bmatrix}a & b & c\\ d & e & f\end{bmatrix}$  
+Transpose it.  ![$A^T = \begin{bmatrix}a & b & c\\ d & e & f\end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmatranspose.png)  
 
-Row and column indexes are reversed. $A_{ij} = A^T_{ji}$  
+Row and column indexes are reversed.  ![$A_{ij} = A^T_{ji}$](http://samantha.voyc.com/docs/images/equations/mmndxreversed.png)  
 
 ## Identity Matrix
 The identity matrix contains all zeros except for a diagonal of ones.  
 Multiply a matrix times the identity matrix and you get the original matrix unchanged.  
 Only a square matrix has an identity matrix.  
-$I = \begin{bmatrix}
-1 & 0 & 0\\ 
-0 & 1 & 0\\ 
-0 & 0 & 1 
-\end{bmatrix}$
+![$I = \begin{bmatrix}1 & 0 & 0\\ 0 & 1 & 0\\ 0 & 0 & 1 \end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmidentity.png)
 
 # Matrix Inversion
 Only square matrices can be inverted.  
