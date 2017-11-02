@@ -60,7 +60,7 @@ Matrix multiplication is:
 * NOT distributive: $A(B+C) == (A*B) + (A*C)$
 
 ## Matrix Transpose
-Transposing a matrix reverses it's columns and rows.
+Transposing a matrix reverses its columns and rows.
 The transpose of a matrix is denoted with a superscript T.
 
 Create a 3x2 matrix. 
@@ -91,12 +91,12 @@ Multiplying a matrix times it's inverse results in the Identity matrix.
 # Software Implementations
 * MATLAB - commercial expensive  
 * Octave - MATLAB compatible, free open source GNU
-* python packages
+* Python packages
     * numpy - numerical
     * mapplotlib - plot 2D and 3D graphs
     * numpy.matlib - matrix math
     * scipy - scientific, including linear regression
-* tensorflow - latest and greatest, placed into open source by Google in November 2015
+* TensorFlow - latest and greatest, placed into open source by Google in November 2015
 
 |operation | Octave | Python | TensorFlow
 |--- | :---: | :---: | :---: |
@@ -104,6 +104,9 @@ Multiplying a matrix times it's inverse results in the Identity matrix.
 |dot product  | A * B  | A * B | tf.matmul(A,B) }
 |on size mismatch | error | data fudged to make it match | |
 |array index | 1 based | 0 based | 0 based |
+
+To support this wiki page, we have built a _matrix_math_ script in each of Python, Octave and TensorFlow executing the equations shown above.
+http://samantha.voyc.com/docs/scripts/
 
 # Hardware Implementation
 ## GPU
