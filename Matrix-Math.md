@@ -5,7 +5,7 @@ a single number  ![$a = 12$](http://samantha.voyc.com/docs/images/equations/mma1
 * #### vector
 a 1-dimensional list of numbers 
 ![$A = \begin{bmatrix}1 & 2 & 3 & 4 \end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmah4.png) or 
-![$B = \begin{bmatrix}5 \\ 9 \\ 6 \end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmav3.png)
+![$B = \begin{bmatrix}5 \\ 9 \\ 6 \end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmbv3.png)
 * #### matrix
 a 2-dimensional list of numbers 
 ![$B = \begin{bmatrix}12 & 6 \\ 9 & 2 \\ 6 & 7 \end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmb2x3.png)
