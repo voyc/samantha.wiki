@@ -94,6 +94,8 @@ In May 2017, Google announced availability of clusters of TPUs in the Google Com
 
 # References  
 * Compare MATLAB and numpy https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html
+* Matrix Math on wikipedia.  https://en.wikipedia.org/wiki/Matrix_(mathematics)
+* Nvidia on wikipedia.  https://en.wikipedia.org/wiki/nvidia  
 * TensorFlow on wikipedia.  https://en.wikipedia.org/wiki/TensorFlow  
 
 # Documentation
