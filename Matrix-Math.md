@@ -50,10 +50,10 @@ Another example:
 The number of columns in the first matrix must equal the number of rows in the second matrix.  
 The resulting matrix is the number of rows in the first matrix by the number of columns in the second matrix.  
 
-Example 1: $A*B$  
+Example 1: ![$A*B$](http://samantha.voyc.com/docs/images/equations/mmaxb.png)  
 Matrix A is 2x3, matrix B is 3x4.  3 == 3.  OK.  The resulting matrix will be 2x4.  
 
-Example 2: $C*D$  
+Example 2: ![$C*D$](http://samantha.voyc.com/docs/images/equations/mmcxd.png)  
 Matrix C is 4x2, matrix D is 3x2.  2 != 3.  Error.  These two matrices cannot be multiplied together. 
 
 #### Properties
