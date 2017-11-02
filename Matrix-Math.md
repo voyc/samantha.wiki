@@ -69,11 +69,14 @@ Matrix multiplication is:
 Transposing a matrix reverses its columns and rows.
 The transpose of a matrix is denoted with a superscript T.
 
-Create a 3x2 matrix.  ![$A = \begin{bmatrix}a & b\\ c & d\\e & f\end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mma3x2.png)  
+Create a 3x2 matrix.  
+![$A = \begin{bmatrix}a & b\\ c & d\\e & f\end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mma3x2.png)  
 
-Transpose it.  ![$A^T = \begin{bmatrix}a & b & c\\ d & e & f\end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmatranspose.png)  
+Transpose it.  
+![$A^T = \begin{bmatrix}a & b & c\\ d & e & f\end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmatranspose.png)  
 
-Row and column indexes are reversed.  ![$A_{ij} = A^T_{ji}$](http://samantha.voyc.com/docs/images/equations/mmndxreversed.png)  
+Row and column indexes are reversed.  
+![$A_{ij} = A^T_{ji}$](http://samantha.voyc.com/docs/images/equations/mmndxreversed.png)  
 
 ## Identity Matrix
 The identity matrix contains all zeros except for a diagonal of ones.  
