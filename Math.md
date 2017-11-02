@@ -7,6 +7,13 @@ linear algebra:
 differential calculus: rates of change and slopes of curves  
 integral calculus: accumulation of quantities and the areas under and between curves  
 
+# Timeline
+* 6th century BCE, in Greece, Pythagoras...
+* 4th century BCE, in India the Hindu numerals 1-9 and 0 are in use.
+* 3rd century BCE, in Greece, Euclid and Archimedes...
+* 5th century CE, in India the decimal place system is in use.
+* 9th centery CE, Persian mathematician in Baghdad recognizes the utility of the Hindu numerals 1-9 and 0.  They were adopted by the Islamic world and from there spread to Europe to replace the Greek and Roman numeral systems.  
+
 # References
 Cheat Sheets: <http://tutorial.math.lamar.edu/>  
 
