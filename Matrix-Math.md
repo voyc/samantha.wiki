@@ -21,30 +21,30 @@ Add, subtract, multiply and divide operations can be applied to two same-size ma
 The operations are executed element-by-element among corresponding cells.  
 
 #### Matrix times Matrix
-$\begin{bmatrix}1 & 2\\ 3 & 4\end{bmatrix} * \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} = \begin{bmatrix}5 & 14\\ 18 & 16\end{bmatrix}$
+![$\begin{bmatrix}1 & 2\\ 3 & 4\end{bmatrix} * \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} = \begin{bmatrix}5 & 14\\ 18 & 16\end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmelemmxm.png)
 
 #### Vector plus Matrix
 If the vector is the right size, it will be treated as if it were replicated into a same-size matrix.  
-$\begin{bmatrix}1 & 2\end{bmatrix} + \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} \Rightarrow \begin{bmatrix}1 & 2\\ 1 & 2\end{bmatrix} + \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} = \begin{bmatrix}6 & 9\\ 7 & 6\end{bmatrix}$
+![$\begin{bmatrix}1 & 2\end{bmatrix} + \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} \Rightarrow \begin{bmatrix}1 & 2\\ 1 & 2\end{bmatrix} + \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} = \begin{bmatrix}6 & 9\\ 7 & 6\end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmelemvxm.png)
 
 #### Scalar times Matrix
 A scalar can be treated as if it were replicated to fill a same-size matrix.  
-$2 * \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} \Rightarrow \begin{bmatrix}2 & 2\\ 2 & 2\end{bmatrix} * \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} = \begin{bmatrix}10 & 14\\ 12 & 8\end{bmatrix}$
+![$2 * \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} \Rightarrow \begin{bmatrix}2 & 2\\ 2 & 2\end{bmatrix} * \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} = \begin{bmatrix}10 & 14\\ 12 & 8\end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmelemsxm.png)
 
 #### Properties
 Because each element-wise operation takes place between two numbers, the element-wise matrix math operations have the same properties as their single-number counterparts.  
 Element-wise matrix operations are:
-* commutative: $a+b = b+a$
-* associative: $(a+b)+c == a+(b+c)$
-* distributive: $a(b+c) == (a*b) + (a*c)$
+* commutative: ![$a+b = b+a$](http://samantha.voyc.com/docs/images/equations/propcommutative.png)
+* associative: ![$(a+b)+c == a+(b+c)$](http://samantha.voyc.com/docs/images/equations/propassociative.png)
+* distributive: ![$a(b+c) == (a*b) + (a*c)$](http://samantha.voyc.com/docs/images/equations/propdistributive.png)
 
 # Matrix Multiplication
 Matrix Multiplication is completely different from element-wise math.  
 The rows of the first matrix are combined with the columns of the second matrix, like this example:  
-$\begin{bmatrix}5&7\\6&4\end{bmatrix}*\begin{bmatrix}2&1\\4&2\end{bmatrix}=\begin{bmatrix}(5*2)+(7*4)&(5*1)+(7*2)\\(6*2)+(4*4)&(6*1)+(4*2)\end{bmatrix}=\begin{bmatrix}38&19\\28&14\end{bmatrix}$
+![$\begin{bmatrix}5&7\\6&4\end{bmatrix}*\begin{bmatrix}2&1\\4&2\end{bmatrix}=\begin{bmatrix}(5*2)+(7*4)&(5*1)+(7*2)\\(6*2)+(4*4)&(6*1)+(4*2)\end{bmatrix}=\begin{bmatrix}38&19\\28&14\end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmmatmul1.png)
 
 Another example:  
-$\begin{bmatrix}5&7\\6&4\\3&2\end{bmatrix}*\begin{bmatrix}2&1&3&2\\4&2&1&5\end{bmatrix}=\begin{bmatrix}(5*2)+(7*4)&(5*1)+(7*2)&(5*3)+(7*1)&(5*2)+(7*5)\\(6*2)+(4*4)&(6*1)+(4*2)&(6*3)+(4*1)&(6*2)+(4*5)\\(3*2)+(2*4)&(3*1)+(2*2)&(3*3)+(2*1)&(3*2)+(2*5)\end{bmatrix}=\begin{bmatrix}38&19&22&45\\28&14&22&32\\14&7&11&16\end{bmatrix}$
+![$\begin{bmatrix}5&7\\6&4\\3&2\end{bmatrix}*\begin{bmatrix}2&1&3&2\\4&2&1&5\end{bmatrix}=\begin{bmatrix}(5*2)+(7*4)&(5*1)+(7*2)&(5*3)+(7*1)&(5*2)+(7*5)\\(6*2)+(4*4)&(6*1)+(4*2)&(6*3)+(4*1)&(6*2)+(4*5)\\(3*2)+(2*4)&(3*1)+(2*2)&(3*3)+(2*1)&(3*2)+(2*5)\end{bmatrix}=\begin{bmatrix}38&19&22&45\\28&14&22&32\\14&7&11&16\end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmmatmul2.png)
 
 #### Appropriately Sized
 The number of columns in the first matrix must equal the number of rows in the second matrix.  
