@@ -94,6 +94,7 @@ In May 2017, Google announced availability of clusters of TPUs in the Google Com
 
 # References  
 * Compare MATLAB and numpy https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html
+* TensorFlow on wikipedia.  https://en.wikipedia.org/wiki/TensorFlow  
 
 # Documentation
 * jupyter - notebook editor, replaces ipython notebook
