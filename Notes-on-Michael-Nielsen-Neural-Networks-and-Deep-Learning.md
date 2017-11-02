@@ -7,9 +7,11 @@
 Two types of artificial neuron: the perceptron and the sigmoid neuron.
 
 ## Perceptron
-![Perceptron](http://john.hagstrand.com/wikifiles/perceptron.png)
+The word _perceptron_ is used in two ways.  1) It identifies a type of neuron, the perceptron neuron.  2) It identifies a network of perceptron neurons, sometimes called a multi-layer perceptron.
 
-Perceptrons were developed in the 1950s and 1960s by the scientist Frank Rosenblatt.
+Both were invented by Frank Rosenblatt in the 1950s and 60s.  The first perceptron was a hardware device.  Frank was a neurologist and he modeled the perceptron on the first human neuron.
+
+![Perceptron](http://john.hagstrand.com/wikifiles/perceptron.png)
 
 Multiple inputs: x₁, x₂, x₃
 
