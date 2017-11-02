@@ -1,6 +1,7 @@
 Calculus (from Latin calculus, literally 'small pebble', used for counting and calculations, like on an abacus) is the mathematical study of continuous change.
 
-Calculus was invented by Isaac Newton and Gottfried Leibniz in 1665 to 1685.  Newton was working at Cambridge.  Leibniz was German and worked for periods in Paris, London, and Hanover.
+# Timeline
+1665-1685 in Europe.  Calculus was invented by Isaac Newton and Gottfried Leibniz.  Newton was working at Cambridge.  Leibniz was German and worked for periods in Paris, London, and Hanover.
 
 There are two branches of calculus:
 1. integral calculus: accumulation of quantities and the areas under and between curves
@@ -78,3 +79,23 @@ In analytic geometry, the study of graphs of functions, calculus is used to find
 Discrete Green's Theorem, which gives the relationship between a double integral of a function around a simple closed rectangular curve C and a linear combination of the antiderivative's values at corner points along the edge of the curve, allows fast calculation of sums of values in rectangular domains. For example, it can be used to efficiently calculate sums of rectangular domains in images, in order to rapidly extract features and detect object; another algorithm that could be used is the summed area table.
 
 In economics, calculus allows for the determination of maximal profit by providing a way to easily calculate both marginal cost and marginal revenue.
+
+# Notation
+The Liebniz notation for derivative is dy over dx.  Sometimes df over dx.
+
+Nowadays, the notation for partial derivative is 
+
+# Partial Derivative
+For a function with multiple variables, we do the derivative for only one variable, holding the others constant.
+
+Notation.  dy over dx is replaced with squiggle over squiggle x.  Or y or z, whichever variable we're allowing to move.
+
+"Partial derivative of blah with respect to x."
+
+# References
+* Khan Academy on How to calculate partial derivatives.  https://www.khanacademy.org/math/multivariable-calculus/multivariable-derivatives/partial-derivatives/v/partial-derivatives-introduction
+* Bill Stranger's video channel from MIT "Calculus Big Picture".
+
+
+
+
