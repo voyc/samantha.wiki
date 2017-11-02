@@ -1,14 +1,15 @@
-In MatLab/Octave  
-array operations are element-wise  
-matrix operations are not  
-"Matrix operations follow the rules of linear algebra."  
-"By contrast, array operations execute element-by-element operations and support multidimensional arrays."  
-"...matrix and array operations are the same for addition and subtraction..."  
+# Data Types
+Instead of using the words number and array, matrix math uses these four specific terms.
+* #### scalar
+a single number  $a = 12$
+* #### vector
+a 1-dimensional list of numbers $A = \begin{bmatrix}1 & 2 & 3 & 4 \end{bmatrix}$ or $B = \begin{bmatrix}5 \\ 9 \\ 6 \end{bmatrix}$
+* #### matrix
+a 2-dimensional list of numbers $B = \begin{bmatrix}12 & 6 \\ 9 & 2 \\ 6 & 7 \end{bmatrix}$
+* #### tensor
+a 3-or-more-dimensional list of numbers  
 
-s = 3 % Scalar size(1,1)  
-v = [10 11 12] % Vector size (1,3)  
-A = [1 2;3 4;5 6] % Matrix size(3,2)  
-B = [7 8 9;10 11 12] % Matrix size 2,3)  
+These terms are inclusive, so that a scalar is a vector, a matrix and a tensor; a vector is a matrix, a vector, and a tensor, and all of these terms are tensors of different sizes.
 
 % scalar-vector and scalar-matrix operations are always element-wise
 s+v == s.+v == [13,14,15]  
