@@ -12,6 +12,7 @@ The word _perceptron_ is used in two ways.  1) It identifies a type of neuron, t
 Both were invented by Frank Rosenblatt in the 1950s and 60s.  The first perceptron was a hardware device.  Frank was a neurologist and he modeled the perceptron on the first human neuron.
 
 ![Perceptron](http://john.hagstrand.com/wikifiles/perceptron.png)
+![Perceptron](http://samantha.voyc.com/docs/images/perceptron.png)
 
 Multiple inputs: x₁, x₂, x₃
 
@@ -44,6 +45,10 @@ Now tune the weights and bias until you get the results you want.  A higher bias
 Use this 
 [perceptron 1 spreadsheet](https://docs.google.com/a/hagstrand.com/spreadsheets/d/1EbkBAdOLGc13XdM4OT9vblJEh6Jq-THXIg9CwgrDZJA/edit?usp=sharing)
 to experiment.
+
+# Network of Perceptrons
+![Perceptron](http://samantha.voyc.com/docs/images/perceptronnetwork.png)
+
 
 # Sigmoid Neuron
 Just like a perceptron, the sigmoid neuron has inputs, x1,x2,…. But instead of being just 0 or 1, these inputs can also take on any values between 0 and 1. So, for instance, 0.638… is a valid input for a sigmoid neuron. Also just like a perceptron, the sigmoid neuron has weights for each input, w1,w2,…, and an overall bias, b. But the output is not 0 or 1. Instead, it's σ(w⋅x+b), where σ is called the sigmoid function.  
