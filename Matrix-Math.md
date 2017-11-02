@@ -1,5 +1,5 @@
 # Data Types
-Instead of using the words number and array, matrix math uses these four specific terms.
+Instead of using the words _number_ and _array_, matrix math uses these four specific terms.
 * #### scalar
 a single number  $a = 12$
 * #### vector
@@ -11,52 +11,75 @@ a 3-or-more-dimensional list of numbers
 
 These terms are inclusive, so that a scalar is a vector, a matrix and a tensor; a vector is a matrix, a vector, and a tensor, and all of these terms are tensors of different sizes.
 
-% scalar-vector and scalar-matrix operations are always element-wise
-s+v == s.+v == [13,14,15]  
-s*v == s.*v == [30,33,36]  
-s+A == s.+A == [4 5][6 7][9 0]  
-s*A == s.*A == [3 6][9 12][15 18]  
+# Element-wise Math
+#### Same-size Matrix
+Add, subtract, multiply and divide operations can be applied to two same-size matrices.  
+The operations are executed element-by-element among corresponding cells.  
 
-% matrix-matrix element-wise multiplication  
-size must be identical, or one of the dimensions of one of the matrices must be one  
-3x4 times 3x4  ok  
-3x4 times 3x1  ok  (this case is treated as if the 1 col in the 2nd matrix is replicated 4 times)
-3x4 times 3x2  error  
+#### Matrix times Matrix
+$\begin{bmatrix}1 & 2\\ 3 & 4\end{bmatrix} * \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} = \begin{bmatrix}5 & 14\\ 
+18 & 16\end{bmatrix}$
 
-% matrix-matrix element-wise multiplication 
+#### Vector plus Matrix
+If the vector is the right size, it will be replicated into the same-size matrix.  
+$\begin{bmatrix}1 & 2\end{bmatrix} + \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} \Rightarrow \begin{bmatrix}1 & 2\\ 1 & 2\end{bmatrix} + \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} = \begin{bmatrix}6 & 9\\ 7 & 6\end{bmatrix}$
 
+#### Scalar times Matrix
+A scalar can be replicated to fill a same-size matrix.  
+$2 * \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} \Rightarrow \begin{bmatrix}2 & 2\\ 2 & 2\end{bmatrix} * \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} = \begin{bmatrix}10 & 14\\ 12 & 8\end{bmatrix}$
 
-Matrix Addition requires same dimensions
+#### Properties
+Because each element-wise operation takes place between two numbers, the element-wise matrix math operations have the same properties as their single-number counterparts.  
+Element-wise matrix operations are:
+* commutative: $a+b = b+a$
+* associative: $(a+b)+c == a+(b+c)$
+* distributive: $a(b+c) == (a*b) + (a*c)$
 
-Scalar Multiplication
+# Matrix Multiplication
+Matrix Multiplication is completely different from element-wise math.  
+The rows of the first matrix are combined with the columns of the second matrix, like this example:  
+$\begin{bmatrix}5&7\\6&4\end{bmatrix}*\begin{bmatrix}2&1\\4&2\end{bmatrix}=\begin{bmatrix}(5*2)+(7*4)&(5*1)+(7*2)\\(6*2)+(4*4)&(6*1)+(4*2)\end{bmatrix}=\begin{bmatrix}38&19\\28&14\end{bmatrix}$
 
-Matrix-Vector multiplication
-	3x2  2x1  : 3x1    2 and 2 match
+Another example:  
+$\begin{bmatrix}5&7\\6&4\\3&2\end{bmatrix}*\begin{bmatrix}2&1&3&2\\4&2&1&5\end{bmatrix}=\begin{bmatrix}(5*2)+(7*4)&(5*1)+(7*2)&(5*3)+(7*1)&(5*2)+(7*5)\\(6*2)+(4*4)&(6*1)+(4*2)&(6*3)+(4*1)&(6*2)+(4*5)\\(3*2)+(2*4)&(3*1)+(2*2)&(3*3)+(2*1)&(3*2)+(2*5)\end{bmatrix}=\begin{bmatrix}38&19&22&45\\28&14&22&32\\14&7&11&16\end{bmatrix}$
 
+#### Appropriately Sized
+The number of columns in the first matrix must equal the number of rows in the second matrix.  
+The resulting matrix is the number of rows in the first matrix by the number of columns in the second matrix.  
 
-Matrix x Matrix multiplication is associative but NOT commutative
-	(AB)C = A(BC)  : associative
-	AB != BA   : not commutative
+Example 1: $A*B$  
+Matrix A is 2x3, matrix B is 3x4.  3 == 3.  OK.  The resulting matrix will be 2x4.  
 
-The identity matrix has ones on the diagonal, zeros elsewhere.
-Multiplying a matrix times the identity matrix results in a matrix equal to the original.
-	AI = IA = A   : an exception to the non-associative rule
+Example 2: $C*D$  
+Matrix C is 4x2, matrix D is 3x2.  2 != 3.  Error.  These two matrices cannot be multiplied together. 
 
-linear algebra libraries - one for each language  
-Octave/MatLab can do linear regression and matrix math  
+#### Properties
+Matrix multiplication is:  
+* NOT commutative: $A*B \neq B*A$
+* NOT associative: $(A+B)+C == A+(B+C)$
+* NOT distributive: $A(B+C) == (A*B) + (A*C)$
 
-linear algebra evidently includes linear regression and matrix math
+## Matrix Transpose
+Transposing a matrix reverses it's columns and rows.
+The transpose of a matrix is denoted with a superscript T.
 
-A  A<sup>T</sup>  
+Create a 3x2 matrix. 
+$A = \begin{bmatrix}a & b\\ c & d\\e & f\end{bmatrix}$  
 
-$$\sum_{i=1}^n X_i$$
+Transpose it. 
+$A^T = \begin{bmatrix}a & b & c\\ d & e & f\end{bmatrix}$  
 
-# Dot Product
-matrices must be size appropriate, for example:  
-4x3 times 3x1 => 4x1  
-2x5 times 5x3 => 2x3  
+Row and column indexes are reversed. $A_{ij} = A^T_{ji}$  
 
-num cols in first matrix must equal num rows in second matrix  
+## Identity Matrix
+The identity matrix contains all zeros except for a diagonal of ones.  
+Multiply a matrix times the identity matrix and you get the original matrix unchanged.  
+Only a square matrix has an identity matrix.  
+$I = \begin{bmatrix}
+1 & 0 & 0\\ 
+0 & 1 & 0\\ 
+0 & 0 & 1 
+\end{bmatrix}$
 
 # Matrix Inversion
 Only square matrices can be inverted.  
