@@ -1,3 +1,4 @@
+(setq markdown-css-paths '("http://samantha.voyc.com/docs/css/gitmd.css"))
 # Data Types
 Instead of using the words _number_ and _array_, matrix math uses these four specific terms.
 * #### scalar
