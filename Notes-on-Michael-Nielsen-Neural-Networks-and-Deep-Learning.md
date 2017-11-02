@@ -1,4 +1,7 @@
 
+# Timeline
+1960 Frank Rosenblatt invents the Perceptron neuron as a hardware device.
+
 # Artificial Neurons
 
 Two types of artificial neuron: the perceptron and the sigmoid neuron.
