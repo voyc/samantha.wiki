@@ -15,7 +15,7 @@ integral calculus: accumulation of quantities and the areas under and between cu
 * 5th century CE, in India, first use of decimal places.
 * 780-850 CE, in Bahgdad, the Hindu numerals spread to the Islamic world thanks to Persian mathematician al-Khwarizmi, who also coins the word _al-jabr_, or in english, _algebra_.
 * 1250 CE, in Europe, the Hindu numerals and decimal system arrived in the works of al-Khwarizmi, brought back from the holy lands by the crusaders, replacing the Greek and Roman numeral systems.
-* 1545-1850 CE, in Europe and Japan, _array_ methods have arrived from China, and the word _matrix_ is coined to replace the word _array_.
+* 1545-1850 CE, in Europe and Japan, _array_ methods arrive from China, and the word _matrix_ is coined to replace the word _array_.
 
 # References
 Cheat Sheets: <http://tutorial.math.lamar.edu/>  
