@@ -1,11 +1,14 @@
 # Data Types
 Instead of using the words _number_ and _array_, matrix math uses these four specific terms.
 * #### scalar
-a single number  $a = 12$
+a single number  ![$a = 12$](http://samantha.voyc.com/docs/images/equations/mma12.png) 
 * #### vector
-a 1-dimensional list of numbers $A = \begin{bmatrix}1 & 2 & 3 & 4 \end{bmatrix}$ or $B = \begin{bmatrix}5 \\ 9 \\ 6 \end{bmatrix}$
+a 1-dimensional list of numbers 
+![$A = \begin{bmatrix}1 & 2 & 3 & 4 \end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmah4.png) or 
+![$B = \begin{bmatrix}5 \\ 9 \\ 6 \end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmav3.png)
 * #### matrix
-a 2-dimensional list of numbers $B = \begin{bmatrix}12 & 6 \\ 9 & 2 \\ 6 & 7 \end{bmatrix}$
+a 2-dimensional list of numbers 
+![$B = \begin{bmatrix}12 & 6 \\ 9 & 2 \\ 6 & 7 \end{bmatrix}$](http://samantha.voyc.com/docs/images/equations/mmb2x3.png)
 * #### tensor
 a 3-or-more-dimensional list of numbers  
 
@@ -17,15 +20,14 @@ Add, subtract, multiply and divide operations can be applied to two same-size ma
 The operations are executed element-by-element among corresponding cells.  
 
 #### Matrix times Matrix
-$\begin{bmatrix}1 & 2\\ 3 & 4\end{bmatrix} * \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} = \begin{bmatrix}5 & 14\\ 
-18 & 16\end{bmatrix}$
+$\begin{bmatrix}1 & 2\\ 3 & 4\end{bmatrix} * \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} = \begin{bmatrix}5 & 14\\ 18 & 16\end{bmatrix}$
 
 #### Vector plus Matrix
-If the vector is the right size, it will be replicated into the same-size matrix.  
+If the vector is the right size, it will be treated as if it were replicated into a same-size matrix.  
 $\begin{bmatrix}1 & 2\end{bmatrix} + \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} \Rightarrow \begin{bmatrix}1 & 2\\ 1 & 2\end{bmatrix} + \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} = \begin{bmatrix}6 & 9\\ 7 & 6\end{bmatrix}$
 
 #### Scalar times Matrix
-A scalar can be replicated to fill a same-size matrix.  
+A scalar can be treated as if it were replicated to fill a same-size matrix.  
 $2 * \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} \Rightarrow \begin{bmatrix}2 & 2\\ 2 & 2\end{bmatrix} * \begin{bmatrix}5 & 7\\ 6 & 4\end{bmatrix} = \begin{bmatrix}10 & 14\\ 12 & 8\end{bmatrix}$
 
 #### Properties
