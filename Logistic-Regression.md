@@ -2,7 +2,7 @@ Similar to linear regression, except y is always either 1 or 0.
 
 Why the word "logistic"?
 
-
+The most widely used AI algorithm.
 
 # Timeline
 1958 USA, David Cox invents logistic regression.
@@ -21,6 +21,7 @@ A classification function is actually a type of prediction.
 |Pass or fail | What is the probability a given student will graduate |
 |Jail or freedom | What is the probability a psychology patient will commit a crime | 
 
+To solve a multi-class classification problem, it would have to be broken into separate binary classification problems.  For example, if you are predicting tomorrow's weather as sunny, cloudy, rain or snow, you must treat this as four different logistic regression problems: 1) sunny or not, 2) cloudy or not, 3) rain or not, 4) snow or not. 
 
 
 
