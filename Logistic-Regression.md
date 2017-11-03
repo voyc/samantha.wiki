@@ -24,7 +24,9 @@ A classification function is actually a type of prediction.
 To solve a multi-class classification problem, it would have to be broken into separate binary classification problems.  For example, if you are predicting tomorrow's weather as sunny, cloudy, rain or snow, you must treat this as four different logistic regression problems: 1) sunny or not, 2) cloudy or not, 3) rain or not, 4) snow or not. 
 
 
+# Sigmoid
 
+σ(z) ≡ 1/1+e−z or σ(z) ≡ 1/1+exp(−∑jwjxj−b)
 
 
 
