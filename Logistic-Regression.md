@@ -29,3 +29,6 @@ To solve a multi-class classification problem, it would have to be broken into s
 
 
 
+# References
+* Ng week 3
+
