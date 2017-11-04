@@ -42,7 +42,7 @@ Splitting himself into a league
 * 1920 The word "regression" is first used, as in a statistic that "regresses toward a mean".  
 * 1842: Charles Babbage invents the analytic engine, and Ada Lovelace writes poetically about it
 * 1940-1950. Issac Asimov’s: I Robot, introduces the laws of robotics which imbue AI with morality.
-* 1950.  Alan Turing introduces the _Turing Test_ to determine whether an AI is sentient.
+* 1950:  Alan Turing introduces the _Turing Test_ to determine whether an AI is sentient.
 * 1960: Marvin Minsky writes Steps Toward Artificial Intelligence
 * 1961: Jim Slagel at wrote a program that solves “symbolic integration” problems as part of the first expert system, SAINT (Symbolic Automatic INTegrator)
 * 1962: programs written to solve “geometric analogy” problems
