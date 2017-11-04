@@ -45,6 +45,9 @@ y = x₁w₁ + x₂w₂ + x₃w₃ + b
 | ------------- |:-------------:|
 | Straight Line<br>y = ax + b<br>where a is the slope<br>and b is the y-intercept | ![Straight Line](http://samantha.voyc.com/doc/image/plot/straight_line.png)  |
 | Parabola<br>a function with a second order nomial x² will have a parabolic shape, concave if positive, convex if negative | ![Parabola](http://samantha.voyc.com/doc/image/plot/parabola.png)  |
+
+| equation | plot |
+| ------------- |:-------------:|
 | x | ![Polynomial 0 Degree](http://samantha.voyc.com/doc/image/plot/polynomial_0_degree.png)  |
 | x | ![Polynomial 1 Degree 2](http://samantha.voyc.com/doc/image/plot/polynomial_1_degree_2.png)  |
 | x | ![Polynomial 1 Degree](http://samantha.voyc.com/doc/image/plot/polynomial_1_degree.png)  |
