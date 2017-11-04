@@ -57,15 +57,15 @@ She also lives in the world of computers and networks.
 Start on foot or land based
 Add water, then air, based on what - energy spent in tech development.
 
-# notes
-
-UI  
-chatbot  
+# UI  
+[[chatbot]]  
 pokerface  
 nlp  
 body language, facial expressions  
 polyglot, translation  
 brain implants  
+
+# notes
 
 feelings includes emotions plus intuitions  
 
