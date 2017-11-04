@@ -21,6 +21,9 @@ There are two primary AI algorithms:
 
 Machine Learning  
 Trial and Error (Gradient Descent)  
+Probability  
+Sampling  
+Stochastic  
 
 ## Algorithms
 back propagation  
