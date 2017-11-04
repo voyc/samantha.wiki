@@ -22,6 +22,12 @@
 * 1250 CE, in Europe, the Hindu numerals and decimal system arrived in the works of al-Khwarizmi, brought back from the holy lands by the crusaders, replacing the Greek and Roman numeral systems.
 * 1545-1850 CE, in Europe and Japan, _array_ methods arrive from China, and the word _matrix_ is coined to replace the word _array_.
 
+* Niels bohr, goes beyond Newton in subparticle and interplanetary physics.  
+
+* Hermann Minkowski 4d space time 1908
+
+
+
 # References
 Cheat Sheets: <http://tutorial.math.lamar.edu/>  
 
