@@ -35,6 +35,10 @@
 
 * Hermann Minkowski 4d space time 1908
 
+Pythagoras Euclid Archimedes  
+Classical Hellenic Hellenistic  
+Copernicus  
+
 
 
 # References
