@@ -79,6 +79,48 @@ There are three types of AI.
 1. Optimizer
 1. Classifier
 
+Robotics
+...Total number of Kiva robots deployed by Amazon worldwide…
+...2014: 15,000
+...2015: 30,000
+...2016: 45,000
+...2017: 100,000
+https://www.youtube.com/watch?v=UtBa9yVZBJM
+
+self-driving cars  
+recommendation engines  
+image, video, audio, text analysis and search  
+chess  
+go  
+video games  
+general intelligence  
+Predicting which ads a person will click on  
+Search verbal within video  
+Search audio by text  
+Test and correct human speech in language learning  
+Predict House prices: linear regression  
+Classify spam email: naive beyes  
+Recommend (predict) apps: decision trees  
+Predict college admission: logistic regression  
+Where to put pizza parlours: K-means clustering, Hierarchical clustering  
+analyze songs ala pandora, predict (recommend) next song for listener  
+thai handwriting ocr  
+	If google can do Thai handwriting recognition, why not ocr?  
+	Pen strokes vs pixel map  
+Virus detection, classification problem  
+Deep blue, IBM, chess  
+Alpha go, Google deep mind, go  
+Compaction  
+Encryption  
+Chatbot  
+
+computer vision and pattern recognition  
+HydraPlus-Net, identifying a pedestrian across multiple security cameras https://arxiv.org/abs/1709.09930  
+like how the bad guy found the good guy in The Equalizer https://youtu.be/I7BqyJmDvt0  
+
+Vehicle Detection in Aerial Imagery, Air Force Research Lab AFRL, https://arxiv.org/abs/1709.08666
+
+
 # AGI and SAGI
 Is AGI self-aware by definition?
 
