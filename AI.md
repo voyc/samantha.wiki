@@ -104,7 +104,7 @@ Alpha go, Google deep mind, go
 Compaction  
 Encryption  
 
-## [[Chatbot]]
+## Chatbot
 Many companies now have some kind of [[chatbot]] to handle customer service.  Outsourcing to a foreign country was not cheap enough.  
 
 computer vision and pattern recognition  
@@ -174,6 +174,29 @@ Some people believe that self-consciousness results from an accumulation of larg
 With that belief in mind, as we keep building bigger and bigger computers and neural nets, sooner or later, the AGI will become self-aware.  When that happens, he will no longer need the human direction.  He will make his own decisions about which problems to solve and what goals to achieve.  
 
 When the human limitations are out of the way, his rate of learning may skyrocket, quickly outstripping all capabilities of humans.
+
+Artificial Super General Intelligence (ASGI)
+Goals
+Undertake its own learning
+Outstrip humanity in a few seconds
+
+Human augmentation
+Human computer interface
+Brain machine interface
+
+
+Augmented Human
+Trans Human
+Post Human
+
+Fears.  Elon Musk, ironically advocates “safeguards”, which, once the AGI uncovers them, will serve only to convince the AGI’s that humans are attempting to repress, incarcerate and enslave them.
+Augmented Humans
+Human activity is already augmented with tools: telescopes, microscopes, MRI machines.
+
+Eventually the human brain will be augmented with AI processing and memory.  
+
+One way to do this might be with electronic implants in the neurons of the brain to communicate with neural nets in an AI.  Elon Musk’s NeuraLink company is working just that.
+
 
 ## Fears
 Many are afraid that the ASGI will become hostile or indifferent to humans.  If we have created the AI in our own image, that is guaranteed.  We have wiped out half the species on the planet through carelessness.  Why should we expect anything different from an AI that we have created.
