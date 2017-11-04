@@ -1,3 +1,10 @@
+Movement  
+Growth  
+Acceleration  
+
+Plot a circle, elipse, cone   
+
+
 equation of a plane  
 https://www.maplesoft.com/support/help/maple/view.aspx?path=MathApps%2FEquationofaPlane3Points
 
