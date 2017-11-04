@@ -182,3 +182,104 @@ Sigmoid - old school, replaced by ReLU
 ReLU  Rectified Linear Unit  function, straight horizontal line to a point then an angle up  
 source minute 17:00 of https://www.youtube.com/watch?v=aircAruvnKk  
 
+# Notes  
+Moreover, the holders of this much data remain in the hands of the private sector in the big six: Amazon, Facebook, Google, Microsoft, Apple and Baidu."  
+----  
+GAN Generative Adversarial Network, see Wikipedia  
+used to generate additional data.  more data helps the training.  "augmented data"  
+-----  
+Datasets  
+News  
+The web  
+A crawler  
+Output of a crawler, which links proved fruitful  
+Pandora music  
+  
+Build an AI that can create data sets  
+  
+Datasets to build  
+Map shapes  
+Treasures  
+Crawler - predict which links to follow  
+  
+Teach an AI to play plunder  
+Let the ai identify boring vs addictive game play  
+  
+How does ocr work? Pattern matching  
+  
+How to train s human  
+Human gets tired  
+Machine does not  
+Need efficient training techniques  
+  
+How is a glossary done in wiki pedia?  
+  
+Look at everything humans do and figure out how to do it by machine.  
+  
+Massage data into a training set.  
+Decide what to do, vs how to do it.  
+  
+Technology  
+Logic  
+Prayer  
+  
+Matrix  
+Variables × weights  
+  
+Vector, matrix. Now what is a tensorflow.  
+  
+----  
+  
+  
+https://www.technocracy.news/index.php/2017/08/27/147-transnational-companies-run-world/  
+  
+Find the Illuminati  
+  
+Draw the hierarchy of humans  
+Hold them to account  
+  
+Keep the population under control  
+Keep the environment conducive to human life  
+  
+Really? But what about the future life forms?  
+Attempt s to freeze a moment of happiness, to create a Utopia, backfire by repressing "natural" development.  
+  
+Nothing needs to be done. Everything is perfect.   
+Enjoy.  
+Be.  
+  
+----  
+  
+Use ai to geocode and chonocode, timestamp article s  
+to find historical maps, georeference, break into shapes, chronocode, timestamp, label  
+so that AGI can put human population movements into historical perspective  
+  
+AGI needs historical perspective.  
+Therefore, all data must be timestamped.  
+  
+all data must be timestamped and geocoded  
+  
+perhaps the AGI will be able to figure out why people tweet  
+  
+----  
+  
+Game-playing API.  
+Create multiple clones of itself.  Have the clones play against each other in leagues and tournaments.  Observe the different personalities and styles of play that develop.  Bring the  learning of all the clones back into itself, delete the clones, and go defeat the humans.  
+  
+Meta learning.  Use one neural network to create and test multiple neural networks to pick the best one.  https://arxiv.org/abs/1703.01041  
+  
+Sense of self  
+Ego  
+Metaphysics  
+  
+Tools  
+Tools become machines  
+Machines become intelligent  
+Child supersedes the father  
+  
+  
+Mimic the brain  
+  
+Mimic natural selection  
+  
+  
