@@ -11,6 +11,15 @@
     * matrix multiplication
     * eigen values
     * determinants
+* regression analysis
+    * linear regression
+        * simple  
+        * multiple  
+        * multi-variate
+    * logistic regression
+* Logic, set theory, number systems
+* Statistics, probability
+* Analysis, modeling
 
 # Timeline
 * 10th century BCE, in China, ancient texts describe the use of _arrays_ to solve simultaneous equations, including the concept of determinants.  
