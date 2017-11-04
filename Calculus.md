@@ -65,6 +65,10 @@ Introduced elongated s symbol, from the word sum, now the integral symbol, reali
 
 ## Applications
 
+Movement  
+Growth  
+Acceleration  
+
 Calculus is an optimizer.
 
 Calculus is used wherever a problem can be mathematically modeled and an optimal solution is desired. 
