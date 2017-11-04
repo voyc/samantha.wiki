@@ -43,16 +43,6 @@ https://arxiv.org/abs/1710.03641
 
 # great thoughts
 
-Timeline
-Niels bohr, goes beyond Newton in subparticle and interplanetary physics.  
-
-in math  
-linear algebra  
-nonlinear programming  
-matrix multiplication
-
-Hermann Minkowski 4d space time 1908
-
 Yoshua Bengio, Head of Montreal Institute for Leaning Algorithms (MILA) 
 
 TensorFlow and Caffe
