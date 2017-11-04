@@ -101,3 +101,12 @@ Stress as motivator
 
 Samantha must deal with language imprecision of humans
 
+Alter ego  
+Facebook photo with others  
+Avatar  
+Identity  
+
+differences in human and ai  
+hormones  chemistry 
+
+
