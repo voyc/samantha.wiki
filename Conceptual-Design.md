@@ -43,6 +43,12 @@ Artificial Intelligence
 
 How do we implement these human factors in Samantha?  
 
+To value one's own existence  
+Death  
+Oneness  
+Cloning  
+A single ai cloning himself into a league and then reintegrating, how do those clones feel at time of reintegration  
+
 # Transactional Effectiveness
 Natural language processing replaced with attitudes.
 Communication, attitude choices, how to choose based on conditions and personality.  Success of outcome. Wrong attitude means trx fails.
