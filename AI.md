@@ -14,6 +14,11 @@ Here is the state of things in AI development as of October 2017.
 [[Products]]  
 [[Data Sets]]  
 
+# Algorithms
+There are two primary AI algorithms:
+1. [[Regression Analysis]]
+1. [[Neural Network]]
+
 # Applications
 There are three types of AI.
 1. Predicter
