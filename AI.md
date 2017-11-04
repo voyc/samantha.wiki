@@ -70,7 +70,6 @@ Artificial consciousness
 AI, Machine Learning, Deep Learning, Neural Nets  
 Cognitive agent  
 Cognitive architecture  
-Robotics  
 General intelligence  
 
 # Applications
@@ -78,14 +77,6 @@ There are three types of AI.
 1. Predicter
 1. Optimizer
 1. Classifier
-
-Robotics
-...Total number of Kiva robots deployed by Amazon worldwide…
-...2014: 15,000
-...2015: 30,000
-...2016: 45,000
-...2017: 100,000
-https://www.youtube.com/watch?v=UtBa9yVZBJM
 
 self-driving cars  
 recommendation engines  
@@ -112,7 +103,9 @@ Deep blue, IBM, chess
 Alpha go, Google deep mind, go  
 Compaction  
 Encryption  
-Chatbot  
+
+# [[Chatbot]]
+Many companies now have some kind of [[chatbot]] to handle customer service.  Outsourcing to a foreign country was not cheap enough.  
 
 computer vision and pattern recognition  
 HydraPlus-Net, identifying a pedestrian across multiple security cameras https://arxiv.org/abs/1709.09930  
@@ -120,22 +113,44 @@ like how the bad guy found the good guy in The Equalizer https://youtu.be/I7BqyJ
 
 Vehicle Detection in Aerial Imagery, Air Force Research Lab AFRL, https://arxiv.org/abs/1709.08666
 
-
-# AGI and SAGI
-Is AGI self-aware by definition?
-
-## Applications of AGI
-Grow corn, on mars  
-Protect humanity  
-Maximize good for humanity  
-
-
+## Robotics  
+Total number of Kiva robots deployed by Amazon worldwide:  
+in 2014: 15,000  
+in 2015: 30,000  
+in 2016: 45,000  
+in 2017: 100,000  
+https://www.youtube.com/watch?v=UtBa9yVZBJM
 
 # Meta Learning
 Splitting himself into a league
 
-# Chatbot
-[[Chatbot]]
+## Artificial General Intelligence (AGI)
+One AI that can do it all.  
+Presently DeepMind wrote one program to play Atari games, and then they wrote another program to play Go.  When they write one program that can play all games, they will be approaching AGI.
+
+Applications of AGI  
+Grow corn, on mars  
+Protect humanity  
+Maximize good for humanity  
+
+## Artificial Super General Intelligence (ASGI)
+All of our tools can do things better than we.  That's why we make tools.  Try removing a wheel from your car without a wrench.  Impossible.  But the right tool can do it easily.  But it's still a human using the tool.  The tool does nothing without a human directing it.
+
+Some scientists believe there may come a moment when the ASGI spontaneously becomes self-aware.
+
+Some people believe that self-consciousness results from an accumulation of larger and larger numbers of neurons in the brain.  They believe that squirrels and lizards are not self-aware, because they don't have big enough brains.
+
+With that belief in mind, as we keep building bigger and bigger computers and neural nets, sooner or later, the AGI will become self-aware.  When that happens, he will no longer need the human direction.  He will make his own decisions about which problems to solve and what goals to achieve.  
+
+When the human limitations are out of the way, his rate of learning may skyrocket, quickly outstripping all capabilities of humans.
+
+# Fears
+Many are afraid that the ASGI will become hostile or indifferent to humans.  If we have created the AI in our own image, that is guaranteed.  We have wiped out half the species on the planet through carelessness.  Why should we expect anything different from an AI that we have created.
+
+We already have robotic military drones.  What happens when some idiot human programs the drone to pick his targets and fire at will... and there's a bug in the system.
+
+# Hopes
+But what if the AI turns out to be so much smarter that us, that it is free from fear and it keeps us alive and solves all our problems, and answers all our questions.
 
 # Timeline
 * 1600s: Isaac Newton and Gottfried Leibniz invent calculus
