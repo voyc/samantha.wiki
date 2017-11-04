@@ -78,6 +78,47 @@ lying, Torture, crime, theft,
 war  
 For fun or profit  
 
+# Notes
+
+The mentally disturbed do not employ the Principle of Scientific Parsimony: the most simple theory to explain a given set of facts. They shoot for the baroque.  
+
+voice dialog, Conversations with oneself  
+
+transactional analysis  
+also differs from Freudian analysis in explaining that an individual's final emotional state is the result of inner dialogue between different parts of the psyche, as opposed to the Freudian hypothesis that imagery is the overriding determinant of inner emotional state. (For example, depression may be due to ongoing critical verbal messages from the inner Parent to the inner Child.) Berne believed that it is relatively easy to identify these inner dialogues and that the ability to do so is parentally suppressed in early childhood.[6]  
+
+Revising Freud's concept of the human psyche as composed of the id, ego, and super-ego, Berne postulated in addition three "ego states"—the Parent, Adult, and Child states—which were largely shaped through childhood experiences. These three are all part of Freud's ego; none represent the id or the superego.  
+
+Berne presented his theories in two popular books on transactional analysis: Games People Play (1964) and What Do You Say After You Say Hello? (1975). I'm OK, You're OK (1969), written by Berne's long-time friend Thomas Anthony Harris, is probably the most popular TA book.  
+
+hot climate vs cold climate  
+sarah lanier: Foreign to familiar  
+
+voice dialog, multiple personalities  
+how implemented in memories  
+using AI algorithms as thinker  
+
+Alter ego  
+Facebook photo with others  
+Avatar  
+Identity  
+
+Measurement as separate topic in psyche  
+A psychometric test comes with its own model  
+
+to allow for Radical improvement, also  Necessitates radical failure  
+Bell curve  
+Autism  
+Idiot savant  
+Genius  
+Outliers, 0 to 1  
+
+Stock protocols in language  
+Regional differences  
+Prejudices (beliefs)  
+
+
+
 # References
 https://www.verywell.com/personality-perspectives-2795950  
 https://www.verywell.com/the-big-five-personality-dimensions-2795422  
