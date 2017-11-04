@@ -1,0 +1,35 @@
+## DeepMind
+Founded by Denis Hassibis in Britain in 2010, bought by Google in 2014.  
+Mission:  
+1. develop AGI  
+1. apply AGI to pressing social issues  
+300 researchers, based in kings cross London  
+Reinforcement learning, progress to a goal  
+Accomplishments
+* Created AlphaGo, the first AI to defeat a human at the game of Go  
+* Wavenet, human speech  
+* Cooling the Google data centers efficiently  
+* "Agent"  
+* Streams, medical info  
+
+## OpenAI
+founded by Elon Musk  
+dedicated to making state-of-the-art AI tools available as open-source  
+
+## NeuraLink
+founded by Elon Musk  
+working on a machine-brain interface, with electronic implants directly into the brain
+
+## Others
+drive.ai
+deeplearning.ai
+Coursera
+Stanford University
+Baidu, Inc.
+Google Brain (Deep Learning) project. Eclipsed and absorbed by DeepMind when it was acquired in 2014
+
+## Note
+Microsoft number of employees in AI research:  
+in 2016: ~5,000  
+in 2017: ~8,000  
+
