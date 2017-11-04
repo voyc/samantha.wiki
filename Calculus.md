@@ -59,6 +59,9 @@ Infinitesimal - an infinitely small number, often represented by dx and dy. dx/d
 
 Limits - small numbers represented by epsilon, delta.  Describe the value of a function at certain input in terms of its values at a nearby input.
 
+Liebniz  
+Introduced elongated s symbol, from the word sum, now the integral symbol, realizing  that the area under the curve us a summation, whereas the tangent of the curve is a difference.  
+
 
 ## Applications
 
@@ -94,7 +97,9 @@ Notation.  dy over dx is replaced with squiggle over squiggle x.  Or y or z, whi
 
 # References
 * Khan Academy on How to calculate partial derivatives.  https://www.khanacademy.org/math/multivariable-calculus/multivariable-derivatives/partial-derivatives/v/partial-derivatives-introduction
-* Bill Stranger's video channel from MIT "Calculus Big Picture".
+* Gilbert Strang video channel from MIT "Calculus Big Picture".
+
+* https://www.ck12.org/book/CK-12-Precalculus-Concepts/section/2.10/
 
 
 
