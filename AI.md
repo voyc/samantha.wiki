@@ -11,6 +11,7 @@ Here is the state of things in AI development as of October 2017.
 # Current State of AI
 [[Personalities]]  
 [[Institutions]]  
+[[Products]]  
 
 # Applications
 There are three types of AI.
