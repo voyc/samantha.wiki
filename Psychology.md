@@ -40,6 +40,14 @@ Desire and Fear
 Fear of death. Hal  
 Maslow’s Hierarchy, meeting needs, an unmet need is a pain.  
 When a need falls below zero pain increases, the organism is increasingly desperate to fill the need, more focus and energy spent, morality parameters overridden, willing to experience pain in other areas, to get the need met.  Sacrifice.
+Tension release  
+Completion  
+Satisfaction of desire  
+Vanquishing the for  
+  
+Numeric value of a state  
+Increasing attention to out of balance states  
+Mania  
 
 
 # Thinking
