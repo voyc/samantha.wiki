@@ -104,7 +104,7 @@ Alpha go, Google deep mind, go
 Compaction  
 Encryption  
 
-# [[Chatbot]]
+## [[Chatbot]]
 Many companies now have some kind of [[chatbot]] to handle customer service.  Outsourcing to a foreign country was not cheap enough.  
 
 computer vision and pattern recognition  
@@ -121,7 +121,7 @@ in 2016: 45,000
 in 2017: 100,000  
 https://www.youtube.com/watch?v=UtBa9yVZBJM
 
-# Meta Learning
+## Meta Learning
 Splitting himself into a league
 
 ## Artificial General Intelligence (AGI)
@@ -144,12 +144,12 @@ With that belief in mind, as we keep building bigger and bigger computers and ne
 
 When the human limitations are out of the way, his rate of learning may skyrocket, quickly outstripping all capabilities of humans.
 
-# Fears
+## Fears
 Many are afraid that the ASGI will become hostile or indifferent to humans.  If we have created the AI in our own image, that is guaranteed.  We have wiped out half the species on the planet through carelessness.  Why should we expect anything different from an AI that we have created.
 
 We already have robotic military drones.  What happens when some idiot human programs the drone to pick his targets and fire at will... and there's a bug in the system.
 
-# Hopes
+## Hopes
 But what if the AI turns out to be so much smarter that us, that it is free from fear and it keeps us alive and solves all our problems, and answers all our questions.
 
 # Timeline
