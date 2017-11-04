@@ -57,3 +57,47 @@ She also lives in the world of computers and networks.
 Start on foot or land based
 Add water, then air, based on what - energy spent in tech development.
 
+# notes
+
+UI  
+chatbot  
+pokerface  
+nlp  
+body language, facial expressions  
+polyglot, translation  
+brain implants  
+
+feelings includes emotions plus intuitions  
+
+entertainment - movies, films, friendship, social intercourse, books - how does samantha implement?  
+
+girls in the audience at a Michael Jackson concert  
+how does Samantha relate to this?  
+
+
+groups of drones operating in concert to lift a heavy thing  (AI sociology)  
+ability to clone herself into multiple copies, then bring them back together and assimilate  
+
+sociology, groups  
+samantha must work with groups, ie Google, Amazon
+and must know when she is dealing with an individual
+how that individual may or not have power within the organization
+to what extent does the group have feelings and tendencies
+model individuals and their corporations  
+
+Specifically: What to do (difference between human and AI)
+
+Conversations with oneself  
+
+non-verbal communication, body language and facial expressions  
+ 
+Antipathy empathy psychopathy
+
+conscious of its existence
+
+Sense of peace when quiet
+Sense of angst when doing nothing
+Stress as motivator
+
+Samantha must deal with language imprecision of humans
+
