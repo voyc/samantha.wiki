@@ -1,7 +1,4 @@
-Datasets publicly and freely available for training AI algorithms.
-
-# Handwriting
-NHIST - digits, 0-9.  60,000 images of hand-written digits.  
+Datasets publicly and freely available for training pattern-recognition algorithms.
 
 # Images
 
@@ -12,6 +9,9 @@ CIFAR-10 - 10000 small images, classified, by Alex Krizhevsky at Google
 Chest X-Rays - https://www.nih.gov/news-events/news-releases/nih-clinical-center-provides-one-largest-publicly-available-chest-x-ray-datasets-scientific-community
 
 ShapeNet - 3D models of realworld objects, https://www.shapenet.org/model-querier
+
+# Handwriting
+NHIST - digits, 0-9.  60,000 images of hand-written digits.  
 
 # Language Syntax
 WordNet - a lexical database for the English language, http://wordnet.princeton.edu/  
