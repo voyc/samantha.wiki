@@ -43,9 +43,6 @@ https://arxiv.org/abs/1710.03641
 
 # great thoughts
 
-Liebniz  
-Introduced elongated s symbol, from the word sum, now the integral symbol, realizing  that the area under the curve us a summation, whereas the tangent of the curve is a difference.  
-
 Timeline
 Niels bohr, goes beyond Newton in subparticle and interplanetary physics.  
 
@@ -204,9 +201,6 @@ curvilinear
 http://blog.minitab.com/blog/adventures-in-statistics-2/what-is-the-difference-between-linear-and-nonlinear-equations-in-regression-analysis
 http://blog.minitab.com/blog/adventures-in-statistics-2/curve-fitting-with-linear-and-nonlinear-regression
 https://en.wikipedia.org/wiki/Curvilinear_coordinates
-
-more curves
-https://www.ck12.org/book/CK-12-Precalculus-Concepts/section/2.10/
 
 
 
