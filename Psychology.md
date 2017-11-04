@@ -62,6 +62,7 @@ Life is a game.  Life is a struggle.
 
 ## Bogus beliefs
 
+Astrology, numerology, tarot, phrenology, entrails, tea leaves, oracle's, trance, seance, classification, prediction, Esp, sixth sense, intuition.  
 
 # Consciousness model
 Voice dialog, multiple personality, Dream
@@ -125,6 +126,11 @@ Outliers, 0 to 1
 Stock protocols in language  
 Regional differences  
 Prejudices (beliefs)  
+
+optimize happiness.  
+Data fitting.  
+Friend or foe, poison or nutrition.  
+Facial recognition  
 
 
 
