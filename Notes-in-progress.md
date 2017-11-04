@@ -43,6 +43,13 @@ https://arxiv.org/abs/1710.03641
 
 # great thoughts
 
+TensorFlow and Caffe
+
+Theano, python package for machine learning supported by Montreal Institute for Leaning Algorithms (MILA) from 2010 to 2017.  Eclipsed by TensorFlow and Caffe.
+
+Caffe, python package for machine learning supported by Berkeley AI Research (BAIR).
+
+
 Yoshua Bengio, Head of Montreal Institute for Leaning Algorithms (MILA) 
 
 Yangqing Jia (贾扬清), created Caffe at Berkeley, went to Google Brain and worked on TensorFlow, now at Facebook working on Caffe2 and ONNX.  [ONNX is the attempt by Facebook and Microsoft to keep themselves relevant under the onslaught of TensorFlow.]
