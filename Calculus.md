@@ -99,7 +99,7 @@ Notation.  dy over dx is replaced with squiggle over squiggle x.  Or y or z, whi
 * Khan Academy on How to calculate partial derivatives.  https://www.khanacademy.org/math/multivariable-calculus/multivariable-derivatives/partial-derivatives/v/partial-derivatives-introduction
 * Gilbert Strang video channel from MIT "Calculus Big Picture".
 
-* https://www.ck12.org/book/CK-12-Precalculus-Concepts/section/2.10/
+* https://www.ck12.org/book/CK-12-Precalculus-Concepts/section/2.10/  Horizontal Asymptote, functions with limits
 
 
 
