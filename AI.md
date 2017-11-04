@@ -9,7 +9,8 @@ Here is the state of things in AI development as of October 2017.
 * define machine learning, a program without specific programming by a human
 
 # Current State of AI
-[[Personalities]]
+[[Personalities]]  
+[[Institutions]]  
 
 # Applications
 There are three types of AI.
