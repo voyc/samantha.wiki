@@ -132,6 +132,10 @@ Jack Clark: import ai, newsletter
 
 Tim Urban: Wait But Why, blog
 
+##Courses
+Coursera  
+udacity  
+
 ## Science Fiction
 Ramez Naam: Nexus, series of three novels.
 
