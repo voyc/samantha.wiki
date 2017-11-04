@@ -19,6 +19,9 @@ There are two primary AI algorithms:
 1. [[Regression Analysis]]
 1. [[Neural Network]]
 
+Machine Learning  
+Trial and Error (Gradient Descent)  
+
 ## Algorithms
 back propagation  
 classification  
