@@ -20,13 +20,19 @@ dedicated to making state-of-the-art AI tools available as open-source
 founded by Elon Musk  
 working on a machine-brain interface, with electronic implants directly into the brain
 
+## Montreal Institute for Learning Algorithms (MILA)  
+University of Montreal  
+Yoshua Bengio, Director  
+Supported by Facebook, IBM, Google  
+
 ## Others
-drive.ai
-deeplearning.ai
-Coursera
-Stanford University
-Baidu, Inc.
-Google Brain (Deep Learning) project. Eclipsed and absorbed by DeepMind when it was acquired in 2014
+drive.ai  
+deeplearning.ai  
+Coursera  
+Stanford University  
+Baidu, Inc.  
+Google Brain (Deep Learning) project. Eclipsed and absorbed by DeepMind when it was acquired in 2014  
+
 
 ## Note
 Microsoft number of employees in AI research:  
