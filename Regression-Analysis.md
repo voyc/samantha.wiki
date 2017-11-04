@@ -1,3 +1,3 @@
-[[Linear Regression]]
-[[Logistic Regression]]
-[[Non-linear Regression]]
+[[Linear Regression]]  
+[[Logistic Regression]]  
+[[Non-linear Regression]]  
