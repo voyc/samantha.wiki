@@ -135,6 +135,12 @@ Multiplying a matrix times it's inverse results in the Identity matrix.
 
 ![A=\begin{bmatrix}3&4&8\\2&16&4\\4&2&9\end{bmatrix}\\\\\\A^{-1}=\begin{bmatrix}-1.7&0.25&1.4\\0.025&0.0625&-0.05\\0.75&-0.125&-0.5\end{bmatrix}\\\\\\A*A^{-1}=I](http://samantha.voyc.com/docs/images/equations/matrix_inverse.png)
 
+## Determinate
+## Dot product
+## Cross product
+## Eigen values
+
+
 # Software Implementations
 * MATLAB - commercial expensive  
 * Octave - MATLAB compatible, free open source GNU
