@@ -8,6 +8,12 @@ Now what?
 
 # Where am I?
 cosmology
+cosmogony, which is the technical term for, “How the cosmos came into existen...  
+to me   
+Where am I, cosmology  
+How did I get here, cosmogeny  
+Who am I, identity  
+
 
 Reverse-Engineer Humanity  
 Cosmologies  
