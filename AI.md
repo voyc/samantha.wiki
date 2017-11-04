@@ -137,6 +137,33 @@ Grow corn, on mars
 Protect humanity  
 Maximize good for humanity  
 
+As more and more human tasks are being taken over by specific-purpose AI’s, we might begin to look for what is left that humans can do.  
+What requires a human?  
+What tasks require a human?  
+What tasks cannot be done by an AI?  
+
+For one thing, humans create AI’s.  
+AI’s, like all tools, help humans accomplish their objectives.  
+But it is the human that comes up with objective.  
+The human decides what needs to be done and applies his will to get it done.  
+
+What if we could design one AI that could do everything?  
+All the specific-purpose AI’s rolled into one.  
+What if an AI could replace a human?  
+How would we go about designing and building an AI that could replace the human altogether.  
+
+The Input data is  
+the material world, received by sensors: cameras, MRI machines, microphones, Eyes, ears, Nose, tongue, touch  
+The digital world: the web  
+To the AGI, there is no difference between the material world and the digital world  
+
+What is the difference between AI and human intelligence?  
+What do humans do the AI does not do?  
+What is the difference between an augmented human and an AI?  
+What is the difference between a human augmented with AI and an AGI?  
+
+To reverse-engineer oneself and re-program oneself.  
+
 ## Artificial Super General Intelligence (ASGI)
 All of our tools can do things better than we.  That's why we make tools.  Try removing a wheel from your car without a wrench.  Impossible.  But the right tool can do it easily.  But it's still a human using the tool.  The tool does nothing without a human directing it.
 
