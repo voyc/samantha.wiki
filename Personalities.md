@@ -24,6 +24,10 @@ quote: "choosing deep learning as the best, because other systems, like support 
 
 ## Denis Hassabis, 
 founder and CEO of DeepMind, sold to Google in 
+
+## Yoshua Bengio
+Director, Montreal Institute for Learning Algorithms (MILA)  
+University of Montreal  
 	
 ## Others
 * Dandelion Mane, engineer at Google working on tensorboard, part of the tensorflow stack
