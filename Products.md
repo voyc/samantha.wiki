@@ -14,6 +14,8 @@ A new upgrade AlphaGoZero, defeats the old AlphaGo soundly
 # Services 
 ## Google Cloud Platform (GCP)
 offering paid services by the minute  
+Google Cloud Organization  
+## Universe, OpenAI
 
 but if you want to rent your own infrastructure you will typically be charged by the minute (Google) or hour (Amazon, Microsoft). 
 
@@ -24,32 +26,27 @@ software to turn games made via the Unity game engine into environments in which
 ## UE4
 _Unreal 4_ game engine used as simulation for vision training within Unity
 
-APIs, Tools
-Tensorflow
+# APIs, Tools, Frameworks
+## Tensorflow
 Tensorboard
-Google Cloud Organization
-Google Cloud Platform
-Universe, OpenAI
 
-Frameworks
-SciKit-learn, does logistic regression, k nearest neighbor, support vector machines, but does not do neural networks. Nor has gpu support
+## SciKit Learn
+Does logistic regression, k nearest neighbor, support vector machines.  
+Does Not do neural networks. Does NOT have gpu support.  
+(Use anaconda to install with dependencies.)  
 
-Tensorflow, more algorithms than SciKit-learn
+## Caffe
+first, 2013, but now passe
 
-Caffer, first, 2013, but now passe
+## Keras
+high-level, sits on top of tensorflow and theano  
 
-Keras, high-level, sits on top of tensorflow and theano.
+## tflearn
+high-level, sits on top of tensorflow  
+Opinion on the internet: "Use keras on top of theano, or, use tflearn on top of tensorflow.  
 
-Theano vs tensorflow. Top of the line.
-
-Use keras on top of theano.
-Or
-Use tflearn on top of tensorflow.
-
-Universe, product released by openai, uses tensorflow
-Deep blue, IBM, chess
-Alpha go, Google deep mind, go
-Scikit learn, use anaconda to install with dependencies
+## Universe
+product released by openai, uses tensorflow
 
 Google Cloud API’s
 Machine Learning Engine
