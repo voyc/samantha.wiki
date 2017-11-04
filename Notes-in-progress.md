@@ -42,25 +42,16 @@ a new multi-agent competitive environment, RoboSumo,
 https://arxiv.org/abs/1710.03641  
 
 # great thoughts
-math  
-matrix math  
-
-UI  
-chatbot  
-pokerface  
-nlp  
-body language, facial expressions  
-polyglot, translation  
-brain implants  
 
 Liebniz  
 Introduced elongated s symbol, from the word sum, now the integral symbol, realizing  that the area under the curve us a summation, whereas the tangent of the curve is a difference.  
 
+Timeline
 Niels bohr, goes beyond Newton in subparticle and interplanetary physics.  
 
 The mentally disturbed do not employ the Principle of Scientific Parsimony: the most simple theory to explain a given set of facts. They shoot for the baroque.  
 
-Conversations with oneself  
+voice dialog, Conversations with oneself  
 
 transactional analysis  
 also differs from Freudian analysis in explaining that an individual's final emotional state is the result of inner dialogue between different parts of the psyche, as opposed to the Freudian hypothesis that imagery is the overriding determinant of inner emotional state. (For example, depression may be due to ongoing critical verbal messages from the inner Parent to the inner Child.) Berne believed that it is relatively easy to identify these inner dialogues and that the ability to do so is parentally suppressed in early childhood.[6]  
@@ -69,30 +60,12 @@ Revising Freud's concept of the human psyche as composed of the id, ego, and sup
 
 Berne presented his theories in two popular books on transactional analysis: Games People Play (1964) and What Do You Say After You Say Hello? (1975). I'm OK, You're OK (1969), written by Berne's long-time friend Thomas Anthony Harris, is probably the most popular TA book.  
 
-Specifically: What to do (difference between human and AI)
-
 hot climate vs cold climate  
 sarah lanier: Foreign to familiar  
-
-sociology, groups  
-samantha must work with groups, ie Google, Amazon
-and must know when she is dealing with an individual
-how that individual may or not have power within the organization
-to what extent does the group have feelings and tendencies
-model individuals and their corporations  
-
-feelings includes emotions plus intuitions  
-
-entertainment - movies, films, friendship, social intercourse, books - how does samantha implement?  
 
 voice dialog, multiple personalities  
 how implemented in memories  
 using AI algorithms as thinker  
-
-girls in the audience at a Michael Jackson concert  
-how does Samantha relate to this?  
-
-groups of drones operating in concert to lift a heavy thing  (AI sociology)  
 
 in math  
 linear algebra  
@@ -121,19 +94,7 @@ Stock protocols in language
 Regional differences  
 Prejudices (beliefs)  
 
-non-verbal communication, body language and facial expressions  
- 
-Antipathy empathy psychopathy
-
 Hermann Minkowski 4d space time 1908
-
-conscious of its existence
-
-Sense of peace when quiet
-Sense of angst when doing nothing
-Stress as motivator
-
-
 
 Yoshua Bengio, Head of Montreal Institute for Leaning Algorithms (MILA) 
 
@@ -150,16 +111,14 @@ equation drawing with rmarkdown, latex http://www.statpower.net/Content/310/R%20
 python is installed here  
 C:\Users\John\AppData\Local\Programs\Python\Python36  
 
-
+language  imprecision  
 In week 1, he uses the term "dimensional" incorrectly.
 In week 2, Andrew Ng uses the word "multivariant linear regression" incorrectly
-
 
 m = number of rows in the training data
 n = number of independent variables in each row
 
 independent variable - aka predictor, aka feature
-
 
 there is no such thing as a 4-dimensional vector
 a vector is a 1-dimensional matrix and a 1-dimensional tensor
