@@ -28,7 +28,19 @@ _Unreal 4_ game engine used as simulation for vision training within Unity
 
 # APIs, Tools, Frameworks
 ## Tensorflow
-Tensorboard
+Express a numeric computation as a graph.  
+Data flow graph with nodes (aka vertices or points) and edges (aka lines or arcs).  
+Graph nodes are operations. (This is theoretical.  Sometimes a node represents a variable.)  
+Graph edges are tensors which flow between nodes.  (per Stanford lecture)  
+
+Types of graph nodes:  
+* Variable
+* Placeholder
+* Mathematical operations
+
+Tensorboard - a second product to visualize the graph  
+
+Internet opinion: TensorFlow is a _huge_ success for Google, having quickly become the default AI programming framework used by newbies, Googlers, and established teams outside of Google, to train and develop AI systems, and also creating a larger and larger set of software developers primed to use its many cloud services, which tend to require or gain additional performance boosts from using TensorFlow.
 
 ## SciKit Learn
 Does logistic regression, k nearest neighbor, support vector machines.  
@@ -36,7 +48,11 @@ Does Not do neural networks. Does NOT have gpu support.
 (Use anaconda to install with dependencies.)  
 
 ## Caffe
-first, 2013, but now passe
+The first, 2013, but now passe.
+
+## Theano
+Developed and managed by MILA.  
+Discontinued as of 28 Sep 2017, per Yoshua Bengio, Director MILA  https://groups.google.com/forum/#!topic/theano-users/7Poq8BZutbY  
 
 ## Keras
 high-level, sits on top of tensorflow and theano  
@@ -48,47 +64,25 @@ Opinion on the internet: "Use keras on top of theano, or, use tflearn on top of 
 ## Universe
 product released by openai, uses tensorflow
 
-Google Cloud API’s
-Machine Learning Engine
-Jobs
-Natural Language
-Speech
-Translation
-Vision
-Video Intelligence
+## Google Cloud API’s
+* Machine Learning Engine
+* Jobs
+* Natural Language
+* Speech
+* Translation
+* Vision
+* Video Intelligence
 
-ImageNet - dataset used by developers
-Kaggle, acquired by google cloud, builds datasets
+## Kaggle
+acquired by google cloud  
+builds datasets  
 
-Frameworks
-Because TF is a 'yuge' success for Google, having quickly become the default AI programming framework used by newbies, Googlers, and established teams outside of Google, to train and develop AI systems.
-also creating a larger and larger set of software developers primed to use its many cloud services, which tend to require or gain additional performance boosts from using TensorFlow (see: TPUs).
+## Proprietary Frameworks
 
-TensorFlow is the last word.
-To compete,
-Amazon and Apple, who have decided to pool development resources to build systems to let users easily translate AI applications written in MXNET (Amazon's framework) into CoreML, the framework APple demands developers use who want to bring AI services to MacOS, iOS, watchOS, and tvOS.
+* Amazon offers MXNET  
+* Apple offers CoreML, for MacOS, iOS, watchOS, and tvOS.
+* Microsoft offers CNTK  
+* Facebook offers PyTorch and Caffe2
 
-Facebook and Microsoft, who have created the Open Neural Network Exchange (ONNX) format, which "provides a shared model representation for interoperability and innovation in the AI framework ecosystem." At launch, it supports CNTK (Microsoft's AI framework), PyTorch (Facebook's AI framework), and Caffe2 (also developed by Facebook).
-
-TensorFlow
-Express a numeric computation as a graph.
-Data flow graph with nodes (aka vertices or points) and edges (aka lines or arcs).
-
-Graph nodes are operations. (This is theoretical.  Sometimes a node represents a variable.)
-Graph edges are tensors which flow between nodes.  (per Stanford lecture)
-
-Types of graph nodes:
-	Variable
-	Placeholder
-	Mathematical operations
-
-Theano discontinued as of 28 Sep 2017
-https://groups.google.com/forum/#!topic/theano-users/7Poq8BZutbY
-Per Yoshua Bengio, MILA
-Montreal Institute for Learning Algorithms
-University of Montreal
-Yoshua Bengio, Director
-Supported by Facebook, IBM, Google
-
-
-
+In an attempt to compete with TensorFlow, 
+Facebook and Microsoft announced the Open Neural Network Exchange (ONNX) format which support their products, and Amazon and Apple have announced they are working together toward interoperability between their products.
