@@ -1,13 +1,12 @@
 Welcome to the samantha wiki!
 
-Samantha is an AI that includes psychology and philosophy.
+Samantha is the philosopher AI.
 
 [[Requirements]]
 
 Background
 * [[AI]]
-* [[Psychology]]
-* [[Philosophy]]
+* [[Philosophy]], including [[Psychology]]
 
 [[Conceptual Design]]
 
