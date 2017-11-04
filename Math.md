@@ -1,11 +1,16 @@
 
-algebra: the study of generalizations of arithmetic operations  
-geometry: the study of shape  
-trigonometry:  
-linear algebra:  
-[[Calculus]]: the mathematical study of continuous change  
-differential calculus: rates of change and slopes of curves  
-integral calculus: accumulation of quantities and the areas under and between curves  
+* algebra: the study of generalizations of arithmetic operations  
+* geometry: the study of shape  
+* trigonometry:  
+* [[Calculus]]: the mathematical study of continuous change  
+* differential calculus: rates of change and slopes of curves  
+    * integral calculus: accumulation of quantities and the areas under and between curves  
+* nonlinear programming
+* linear algebra:  
+    * matrix math
+    * matrix multiplication
+    * eigen values
+    * determinants
 
 # Timeline
 * 10th century BCE, in China, ancient texts describe the use of _arrays_ to solve simultaneous equations, including the concept of determinants.  
