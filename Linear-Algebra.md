@@ -1,0 +1,3 @@
+# References
+* _Essence of Linear Algebra_, playlist of 15 videos by 3blue1brown: http://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab
+
