@@ -18,6 +18,50 @@ a 3-or-more-dimensional list of numbers
 
 These terms are inclusive, so that a scalar is a vector, a matrix and a tensor; a vector is a matrix, a vector, and a tensor, and all of these terms are tensors of different sizes.
 
+In statistical modeling, regression analysis is a set of statistical processes for estimating the relationships among variables.  
+  
+Simple linear regression  
+y = ax + b  
+  
+Multiple linear regression  
+  
+Multivariate linear regression  
+  
+---  
+  
+  
+vector = one-dimensional vector  
+matrix = rectangular (two-dimensional) array  
+  
+vector algebra  
+matrix algebra  
+  
+examples of tensor  
+	dot product  
+	cross product  
+	linear map  
+  
+tensor = multi-dimensional array  
+	relationship among vector, scalar, other tensor  
+	  
+scalor = tensor of rank zero, ie, no index  
+vector = tensor of rank one, ie, one index per component  
+tensor of rank two  
+tensor of rank three  
+  
+tensors = the facts of the universe  
+  
+tensor math (called tensor calculus or the absolute differential calculus)  
+  
+a tensor is a mathematical version of a relational database  
+  
+what about text and image data (non-numeric)?  
+a tensor is an array of numbers.  How do you reduce an image to a tensor?  How do you regress a text string to a tensor?  
+  
+  
+  
+
+
 # Element-wise Math
 #### Same-size Matrix
 Add, subtract, multiply and divide operations can be applied to two same-size matrices.  
