@@ -121,6 +121,10 @@ in 2016: 45,000
 in 2017: 100,000  
 https://www.youtube.com/watch?v=UtBa9yVZBJM
 
+Coordination and Cooperation Among Robots  
+Drone couple with Rhoomba https://arxiv.org/abs/1709.08831
+
+
 ## Meta Learning
 Splitting himself into a league
 
