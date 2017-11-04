@@ -115,7 +115,7 @@ http://samantha.voyc.com/docs/scripts/
 ## GPU
 Graphics processing drives a display screen which is a matrix of pixels, one color for each pixel, and therefore is a fit with matrix math.  A graphics processing unit (GPU) is a chip designed to with built-in matrix math capabilities.  Recently AI software has begun to take advantage of the GPU's matrix math capabilities.
 
-One of the largest manufacturer of GPU's is Nvidia with their GeForce line of products.
+The largest manufacturer of GPU's is Nvidia with their GeForce line of products.  Others include Intel, AMD, Qualcomm, Huawei Kirin, Google TPU, Wave Computing, and GraphCore, plus a slew of startups.
 
 ## TPU
 In May 2016, Google announced the tensor processing unit (TPU) a chip specially designed for matrix math using low 8-bit precision, and claimed a 10x improvement in performance per watt.
@@ -127,6 +127,7 @@ In May 2017, Google announced availability of clusters of TPUs in the Google Com
 * Matrix Math on wikipedia.  https://en.wikipedia.org/wiki/Matrix_(mathematics)
 * Nvidia on wikipedia.  https://en.wikipedia.org/wiki/nvidia  
 * TensorFlow on wikipedia.  https://en.wikipedia.org/wiki/TensorFlow  
+* GPU companies.  https://ark-invest.com/research/gpu-tpu-nvidia
 
 # Documentation
 * jupyter - notebook editor, replaces ipython notebook
