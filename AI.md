@@ -19,6 +19,57 @@ There are two primary AI algorithms:
 1. [[Regression Analysis]]
 1. [[Neural Network]]
 
+## Algorithms
+back propagation  
+classification  
+prediction  
+Convolutional neural network - used for image recognition  
+Radial basis function (RBF) - classification (handwriting recognition), interpolation (draw a smooth line connecting a few points, enlarge an image)  
+Matix math  
+Matrix multiplication  
+Non-linear function  
+Gradient descent  
+Least squares  
+Best fit of a line  
+Linear regression  
+Polynomial regression  
+Lines with curves, circles  
+Naive Bayes algorithm, detect email spam by attaching probability to features.  
+Decision tree based on data  
+Logistic regression, Splitting data into two groups, Draw line, minimize errors using gradient descent.  Instead of errors, use log-loss function  
+Support vector machine, use to best split the data instead of gradient descent  
+Logistic regression improved bt neural networks  
+Improved even more by support vector machines  
+K-means clustering  
+Hierarchical clustering  
+Generative model  
+Discriminative model  
+Genetic algorithm  
+K nearest neighbor algorithm  
+Features, mining features  
+Logistic regression  
+Random forest  
+Support vector machine  
+Bayesian classifier applies Bayes theorem using Feature vectors as inputs  
+As opposed to a signature classifier  
+Extra trees classifier  
+One-shot learning - it should be possible to learn from a single example  
+Meta learning - episodes, one NN helps another NN learn faster  
+Long short-term memory  (LSTM)
+
+## Buzzwords
+Supervised learning, start with examples of what you want the classifier to learn  
+Unsupervised learning  
+Deep learning  
+Machine learning  
+Artificial life, evolution  
+Artificial consciousness  
+AI, Machine Learning, Deep Learning, Neural Nets  
+Cognitive agent  
+Cognitive architecture  
+Robotics  
+General intelligence  
+
 # Applications
 There are three types of AI.
 1. Predicter
