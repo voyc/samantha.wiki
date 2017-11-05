@@ -15,7 +15,7 @@ For example, here are four (x,y) data points which appear roughly in the shape o
 
 How do we find the equation for the line that best fits these four points.  One way is trial and error.
 
-![four data points](http://samantha.voyc.com/doc/image/plot/four_data_points.png)
+![four data points](http://samantha.voyc.com/doc/image/plot/trial_and_error.png)
 
 
 # Least Squares
