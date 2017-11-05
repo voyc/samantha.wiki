@@ -1,24 +1,17 @@
-Linear Regression is 
-linear regression = fitting a straight line to our data
-line fitting
-
+Linear Regression is a type of [[Regression Analysis]] where we fit a set of data points to a straight line.
 
 There are two methods of line fitting: 
 1. Normal Equation
 2. Gradient Descent
 
-Both of these methods make use of the Least Squares algorithm
+Both of these methods make use of the [[Least Squares]] algorithm and extend it into a [[Cost Function]].
 
-## Least Squares
-
-least squares = sum of least squares = sum of squared error = 
-
-cost function =  
-
-Minimize the cost function.
+# Cost Function
 
 # Normal Equation
-Linear Algebra
+
+Using Linear Algebra, Calculus, and Matrix Math
+
 Use Calculus and Matrix Math to find the optimal theta
 ![normal_equation_data X = \begin{bmatrix} 1 & 2104 & 5 & 1 & 45 \\  1 & 1416 & 3 & 2 & 40 \\  1 & 1534 & 3 & 2 & 30 \\  1 &  852 & 2 & 1 & 36 \end{bmatrix} y = \begin{bmatrix} 460\\  232\\  315\\  178 \end{bmatrix}](http://samantha.voyc.com/docs/assets/images/equations/normal_equation_data.png)
 
