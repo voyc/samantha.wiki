@@ -63,29 +63,26 @@ Sum of Squared Errors = **∑(((θX) - y)²)**
 
 This equation is now generalized to use any number of input values, by expanding **θ** and **X**.
 
-# Cost Function
+Our goal is to find the optimal **θ**, the one that gives us the least squares.
 
-
-
-
-There are two methods of minimizing the cost function: 
+There are two methods of finding the optimal **θ**.
 1. Normal Equation
 2. Gradient Descent
 
-Both of these methods make use of the [[Least Squares]] algorithm and extend it into a [[Cost Function]].
-
-# Cost Function
-
 # Normal Equation
 
-Using Linear Algebra, Calculus, and Matrix Math
+Applying derivative calculus to minimize the Sum of Squared Errors, we come up with this formula.
 
 Use Calculus and Matrix Math to find the optimal theta
 ![normal_equation_data X = \begin{bmatrix} 1 & 2104 & 5 & 1 & 45 \\  1 & 1416 & 3 & 2 & 40 \\  1 & 1534 & 3 & 2 & 30 \\  1 &  852 & 2 & 1 & 36 \end{bmatrix} y = \begin{bmatrix} 460\\  232\\  315\\  178 \end{bmatrix}](http://samantha.voyc.com/docs/assets/images/equations/normal_equation_data.png)
 
 ![normal_equation \theta = \left ( X^TX \right )^{-1}X^Ty](http://samantha.voyc.com/docs/assets/images/equations/normal_equation.png)
 
-## Gradient Descent
+But that was much too easy, so let's continue on with the Gradient Descent method.
+
+# Gradient Descent
+
+### Cost Function
 
 batch gradient descent = each step uses all the training examples  
 
