@@ -43,7 +43,7 @@ The sum of the squared errors.
 ### Least Squares
 Now we have a single number to represent the accuracy of the predictor function.  We can calculate the _sum of the squared errors_ for different predictor functions, and the one with the smallest value, the _least squares_, is the best predictor.
 
-### Using Matrix Math
+### Sum of Squared Error, Vectorized
 
 Now let's set up to calculate the least squares for all of the data points in one go using [[Matrix Math]].
 
