@@ -45,9 +45,9 @@ Now we have a single number to represent the accuracy of the predictor function.
 
 We are still doing trial and error, and we need to be more rigorous still.
 
-### Matrix Math
+### Using Matrix Math
 
-Now let's set up to calculate the least squares for all of the data points in one go using [[matrix math]].
+Now let's set up to calculate the least squares for all of the data points in one go using [[Matrix Math]].
 
 Rewrite the predictor function like this.  
 **ƒ(X,θ) = θ₀x₀ + θ₁x₁**  
@@ -55,11 +55,13 @@ where **θ** is a vector containing the values for a and b (in reverse order),
 **X** is a matrix containing the x data points, prefixed with a column of ones, and  
 **y** is a vector containing the y data points, like this:  
 
-![least_squares \Theta=\begin{bmatrix}.8\\2\end{bmatrix}\hspace{30}x=\begin{bmatrix}1&1\\1&3\\1&6\\1&9\end{bmatrix}\hspace{30}y=\begin{bmatrix}4\\4\\7\\8\end{bmatrix} ](http://samantha.voyc.com/doc/image/equation/least_squares.png)
+![least_squares \Theta=\begin{bmatrix}2\\.8\end{bmatrix}\hspace{30}x=\begin{bmatrix}1&1\\1&3\\1&6\\1&9\end{bmatrix}\hspace{30}y=\begin{bmatrix}4\\4\\7\\8\end{bmatrix}](http://samantha.voyc.com/doc/image/equation/least_squares.png#1)
 
 Now the predictor function simplifies to **ƒ(X,θ) = θX** using element-wise matrix multiplication, and  
 
 Sum of Squared Errors = **∑(((θX) - y)²)**  
+
+This equation is now generalized to use any number of input values, by expanding **θ** and **X**.
 
 # Cost Function
 
