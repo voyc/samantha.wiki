@@ -4,8 +4,10 @@ For example, here are four (x,y) data points which appear roughly in the shape o
 
 | x | y | 
 |:---:|:---:|
-|1|1|
-|
+|1|4|
+|3|4|
+|6|7|
+|9|8|
 
 
 # Convert the Linear Equation into the Linear Function
