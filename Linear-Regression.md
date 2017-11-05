@@ -3,7 +3,7 @@ Regression Analysis
 # Mathematical Model
 The word _regression_ implies that the data points were originally lined up neatly.  As time progressed, they drifted off of the line in a random chaotic way.  Now we want to _regress_ the points back onto the line.
 
-Knowing the line, and knowing its equation, gives us a mathematical model we can use for understanding the data and making predictions about future data.
+Knowing the equation of the line gives us a mathematical model we can use for understanding the data and making predictions about future data.
 
 # Data Fitting
 _Data fitting_ is the process of finding the line that most closely fits the data.
