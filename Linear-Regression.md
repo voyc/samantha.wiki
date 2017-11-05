@@ -17,7 +17,7 @@ How do we find the equation for the line that best fits these four points.  One 
 
 ![four data points](http://samantha.voyc.com/doc/image/plot/trial_and_error.png)
 
-In this graph we have made three attempts, and we've gotten pretty close, but now we need to be more rigourous and more mathematically certain.
+In this graph we made three attempts, and that third line comes pretty close, but now we need to be more rigorous and more mathematically certain.
 
 # Least Squares
 ## Predictor Function
