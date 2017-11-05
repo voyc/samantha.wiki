@@ -57,7 +57,12 @@ where **θ** is a vector containing the values for a and b (in reverse order),
 
 Now the predictor function simplifies to **ƒ(X,θ) = θ<sup>T</sup>X** using element-wise matrix multiplication, and  
 
-Sum of Squared Errors = **∑(((θX) - y)²)**  
+Sum of Squared Errors = **∑(((θX) - y)²)**   
+
+In Octave:
+```
+Sum_of_Squared_Errors = sum(theta' .* x,2) 
+```
 
 This equation is now generalized to use any number of input values, by expanding **θ** and **X**.
 
