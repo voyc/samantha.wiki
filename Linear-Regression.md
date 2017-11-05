@@ -1,6 +1,33 @@
 Linear Regression is a type of [[Regression Analysis]] where we fit a set of data points to a straight line.
 
-There are two methods of line fitting: 
+For example, here are four (x,y) data points which appear roughly in the shape of a straight line.
+
+| x | y | 
+|:---:|:---:|
+|1|1|
+|
+
+
+# Convert the Linear Equation into the Linear Function
+The equation for a straight line is y = ax + b, where x and y are _cartesian coordinates_ on a 2D graph, x is the slope of the line, and b is the y-intercept.  That is, the line intercepts the y-axis at b.  
+
+We rewrite this equation as a function.
+
+f(x) = theta_0 ax + b
+
+\theta is a vector containing b and a.our factors a and b. 
+/theta = [b, a]
+
+Matrix X contains the x data points, prefixed with a column of ones
+
+X = [1 x1, 
+
+Vector y contains the y data points.
+y = 
+
+
+
+There are two methods of minimizing the cost function: 
 1. Normal Equation
 2. Gradient Descent
 
