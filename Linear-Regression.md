@@ -105,11 +105,10 @@ end loop
 
 The Cost Function is a variation on the Sum of Squared Errors formula.
 
-**J(θ) = (1/2m)∑(hθ(xᵢ)−yᵢ)²**  
-![cost_function J(\theta ) = \left ( \frac{1}{2m} \right )\sum \left ( h_\theta (x) - y)^2 \right )](http://samantha.voyc.com/doc/image/equation/cost_function.png)
+![cost_function J(\theta ) = \left ( \frac{1}{2m} \right )\sum \left ( h_\theta (x) - y)^2 \right )](http://samantha.voyc.com/doc/image/equation/cost_function.png)  
 where m = the number of data points
 
-In Octave, it looks like this
+In Octave, it looks like this:
 ```
 	J = (1/(2*m)) * sum((sum(theta' .* X,2) - y).^2);
 ```
