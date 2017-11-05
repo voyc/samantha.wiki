@@ -12,14 +12,19 @@ For example, here are four (x,y) data points which appear roughly in the shape o
 ![four data points](http://samantha.voyc.com/doc/image/plot/four_data_points.png)
 # Convert the Linear Equation into the Linear Function
 
-The equation for a straight line is y = ax + b, where x and y are _cartesian coordinates_ on a 2D graph, x is the slope of the line, and b is the y-intercept.  That is, the line intercepts the y-axis at b.  
+The equation for a straight line is **y = ax + b**, 
+where **x** and **y** are _cartesian coordinates_ on a 2D graph,  
+**x** is the slope of the line,  
+and **b** is the y-intercept.  That is, the line intercepts the y-axis at b.  
 
 We rewrite this equation as a function.
 
-f(x) = theta_0 ax + b
+**ƒ(X,θ) = θ₀x₀ + θx₁**
 
-\theta is a vector containing b and a.our factors a and b. 
-/theta = [b, a]
+where **θ** is a vector [b,a],  
+**X** is a matrix of the x values prefixed with a column of ones,  
+**y** is a vector of the y values.
+
 
 Matrix X contains the x data points, prefixed with a column of ones
 
