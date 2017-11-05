@@ -82,14 +82,12 @@ But that was much too easy, so let's continue on with the Gradient Descent metho
 
 # Gradient Descent
 
-We will continue with trial and error, trying different values of **θ**, until we find the optimal.  But we know we're using a computer, so we can afford to do a lot of trials, and so it's not so much trial and error, as repetitively and consistently change the value of **θ**.
+Gradient Descent is an algorithm for finding the optimal theta.
 
-### Hypothesis
-
-To emphasize the idea that we are no longer doing trial and error, but really using the scientific method, we will rename the predictor function to the _hypothesis_.  So **ƒ(X,θ)** becomes **h<sub>θ</sub>(x)**.
+We run the predictor function many times, each time with a different value of theta.  It is set up mathematically so that each iteration gets a little closer to the optimal theta.
 
 ### Iterative Steps
-As much as we like matrix math, for this process, we use a procedural loop.
+Here is the pseudo code for gradient descent.
 ```
 set number_of_iterations  
 set alpha α
@@ -101,11 +99,15 @@ For (1 to number_of_iterations)
 end loop  
 ```
 
+### Hypothesis
+
+We can rename the _predictor function_ to the _hypothesis_.  So **ƒ(X,θ)** becomes **h<sub>θ</sub>(X)**.  With each iteration, we test a new and improved hypothesis.
+
 ### Cost Function
 
-The Cost Function can be the same as the Sum of Squared Errors function.  Or it can be a modified in some way.
+The Cost Function is another name for the Sum of Squared Errors formula.  Or it can be a modified version of the Sum of Squared Errors formula.
 
-Andrew Ng multiplies the Squared Errors formula by 1/2m, where m is the number of data points.  He says it makes the math work out better.
+Andrew Ng multiplies the Squared Errors formula by 1/2m, where m is the number of data points.  He says this makes the math work out better.
 
 ![cost_function J(\theta ) = \left ( \frac{1}{2m} \right )\sum \left ( h_\theta (x) - y)^2 \right )](http://samantha.voyc.com/doc/image/equation/cost_function.png)  
 where m = the number of data points
@@ -118,6 +120,11 @@ In Octave, it looks like this:
 ### Gradient 
 
 Like the derivative, the gradient represents the slope of the tangent of the graph of the function. More precisely, the gradient points in the direction of the greatest rate of increase of the function, and its magnitude is the slope of the graph in that direction. 
+
+But the way Andrew Ng is doing it, it's not a derivative function, it's just a percentage of the error times the X factor.
+
+Also, the Andrew Ng course led me to believe that alpha is part of the gradient formula.  But it is not.  It is again taking a percentage of the gradient to apply to the new theta.
+
 
 **g(θ) = α(∂/∂θ) J(θ)** 
 α = learning rate  
