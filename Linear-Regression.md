@@ -78,24 +78,41 @@ But that was much too easy, so let's continue on with the Gradient Descent metho
 
 # Gradient Descent
 
+We will continue with trial and error, trying different values of **θ**, until we find the optimal.  But we know we're using a computer, so we can afford to do a lot of trials, and so it's not so much trial and error, as repetitively and consistently change the value of **θ**.
+
+### Hypothesis
+
+To emphasize the idea that we are no longer doing trial and error, but really using the scientific method, we will rename the predictor function to the _hypothesis_.  So **ƒ(X,θ)** becomes **h<sub>θ</sub>(x)**.
+
+### Iterative Steps
+As much as we like matrix math, for this process, we use a procedural loop.
+'''
+set number_of_iterations  
+set alpha **α**  
+set starting **θ**  
+For (1 to number of iterations)  
+    Calculate the cost function **J(θ)**  
+    Calculate the gradient **g(θ)**  
+    Subtract the gradient from **θ**  
+end loop  
+'''
+
 ### Cost Function
 
-batch gradient descent = each step uses all the training examples  
+We start with the Sum of Squared Errors formula, and apply a little calculus and come up with the cost function.
 
-hθ(x) = hypothesis = straight line which passes through scattered data points
-hθ(x) = θ₀+θ₁x  
+**J(θ) = (1/2m)∑ᵢ₋ₘ(hθ(xᵢ)−yᵢ)²**  
+m = the number of data points
 
-cost function	
-J(θ0,θ1)  
-J(θ0,θ1) = (1/2m)∑ᵢ₋ₘ(hθ(xᵢ)−yᵢ)²  
+### Gradient 
 
-gradient descent  
-θⱼ := θⱼ − α(∂/∂θⱼ) J(θ₀,θ₁)  
+**g(θ) = α(∂/∂θ) J(θ)** 
+α = learning rate  
+∂/∂θ = partial derivative of **J(θ)** with respect to **θ**
 
-temp0 := θ₀ − α(∂/∂θ₀) J(θ₀,θ₁)  
-temp1 := θ₁ − α(∂/∂θ₁) J(θ₀,θ₁)  
-θ₀ := temp0  
-θ₁ := temp1  
+Expanded, it looks like this:
+**g(θ) = α(∂/∂θ) (1/2m)∑ᵢ₋ₘ(hθ(xᵢ)−yᵢ)²**  
+
 
 α = learning rate  
 (d/dθ₁) J(θ₀,θ₁) = derivative  
@@ -103,13 +120,10 @@ temp1 := θ₁ − α(∂/∂θ₁) J(θ₀,θ₁)
 
 ∂/∂θ = 1/m = 1/2  
 
-normal equations method = an alternative to gradient descent, a way to solve the cost function mathematically using linear algebra  
+# Normalized Data
+# Variations
 
 
-| col 1 |  col 2 |
-| ---   | ---:    |
-| 2     | A      |
-| 3     | B      |
 
 # References
 * Source: Andrew Ng, Coursera Machine Language course, week 2
