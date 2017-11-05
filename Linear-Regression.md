@@ -9,7 +9,7 @@ For example, here are four (x,y) data points which appear roughly in the shape o
 |6|7|
 |9|8|
 
-![four data points](http://samantha.voyc.com/doc/image/plot/four_data_points.png)
+![four data points](http://samantha.voyc.com/doc/image/plot/four_data_points.png#1)
 # Convert the Linear Equation into the Linear Function
 The equation for a straight line is y = ax + b, where x and y are _cartesian coordinates_ on a 2D graph, x is the slope of the line, and b is the y-intercept.  That is, the line intercepts the y-axis at b.  
 
