@@ -40,11 +40,6 @@ Sum the squared error for all the data points.
 **∑(ƒ(xᵢ) - yᵢ)**  where **i** = 1 to the number of data points.
 The sum of the squared errors.
 
-### Least Squares
-Now we have a single number to represent the accuracy of the predictor function.  We can calculate the _sum of the squared errors_ for different predictor functions, and the one with the smallest value, the _least squares_, is the best predictor.
-
-### Sum of Squared Error, Vectorized
-
 Now let's set up to calculate the least squares for all of the data points in one go using [[Matrix Math]].
 
 Rewrite the predictor function like this.  
@@ -64,7 +59,10 @@ In Octave:
 Sum_of_Squared_Errors = sum(theta' .* x,2) 
 ```
 
-This equation is now generalized to use any number of input values, by expanding **θ** and **X**.
+This equation is generalized to use any number of input values, by expanding **θ** and **X**.
+
+### Least Squares
+Now we have a single number to represent the accuracy of the predictor function.  We can calculate the _sum of the squared errors_ for different predictor functions, and the one with the smallest value, the _least squares_, is the best predictor.
 
 ### Optimize
 Our goal is to find the optimal **θ**, the one that gives us the least squares.
