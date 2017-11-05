@@ -1,4 +1,4 @@
-Simple Linear Regression is a type of [[Regression Analysis]] where we fit a set of data points to a straight line.
+Linear Regression is a type of [[Regression Analysis]] where we fit a set of data points to a straight line.
 
 For example, here are four (x,y) data points which appear roughly in the shape of a straight line.
 
