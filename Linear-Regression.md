@@ -10,16 +10,47 @@ For example, here are four (x,y) data points which appear roughly in the shape o
 |9|8|
 
 ![four data points](http://samantha.voyc.com/doc/image/plot/four_data_points.png)
+
+# Trial and Error
+
+# Least Squares
+
+Write the linear equation as a function of x.
+**ƒ(x) = ax + b**  
+This is the predictor function.  **ƒ(x)** gives the predicted value of y.
+
+Compare the predicted value to the actual value of **y** by subtracting.
+**y - ƒ(x)**  
+This gives us the error of the predictor function for each data point.  The _error_ is also sometimes called the _residual_.
+
+Square the error to make it more intense.
+**(y - ƒ(x))²**  
+The squared error.  
+
+Sum the squared error for all the data points.
+**∑(yᵢ - ƒ(xᵢ)**  where **i** = 1 to the number of data points.
+The sum of the squared errors.
+
+Now we have a single number to represent the accuracy of the predictor function.  We can calculate the _sum of the squared errors_ for different predictor functions, and the one with the smallest value, the _least squares_, is the best predictor.
+
+To be more precise, we're not really comparing different functions.  We have one predictor function, and we are running it with different values of a and b.
+
+Put a and b into a vector 
+
+
+
+**(yᵢ - ƒ(xᵢ))²**  
+
 # Convert the Linear Equation into the Linear Function
 
-The equation for a straight line is **y = ax + b**, 
+The equation for a straight line is **y = ax + b**,  
 where **x** and **y** are _cartesian coordinates_ on a 2D graph,  
 **x** is the slope of the line,  
 and **b** is the y-intercept.  That is, the line intercepts the y-axis at b.  
 
 We rewrite this equation as a function.
 
-**ƒ(X,θ) = θ₀x₀ + θx₁**
+**ƒ(X,θ) = θ₀x₀ + θ₁x₁**
 
 where **θ** is a vector [b,a],  
 **X** is a matrix of the x values prefixed with a column of ones,  
