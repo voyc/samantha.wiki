@@ -47,19 +47,21 @@ We are still doing trial and error, and we need to be more rigorous still.
 
 # Matrix Math
 
+Now let's setup to calculate the least squares for all of the data points in one go using matrix math.
+
 Rewrite the predictor function like this.  
 **ƒ(X,θ) = θ₀x₀ + θ₁x₁**  
-where θ is a vector containing the values for a and b (in reverse order),  
-X is a matrix containing the x data points, prefixed with a column of ones, and  
-y is a vector containing the y data points.  
+where **θ is a vector containing the values for a and b (in reverse order),  
+**X** is a matrix containing the x data points, prefixed with a column of ones, and  
+**y** is a vector containing the y data points, like this:  
 
-Like this.
+![least_squares](http://samantha.voyc.com/doc/image/equation/least_squares.png)
 
 
 Now 
 **ƒ(X,θ) = θ*X**  element-wise matrix multiplication
 
-Sum of squared errors = **∑(((θ₀x₀ + θ₁x₁) - y)²)** = ∑(((θ*X) - y)²)**
+Sum of squared errors = **∑(((θ₀x₀ + θ₁x₁) - y)²)** = **∑(((θ*X) - y)²)**
 
 
 
