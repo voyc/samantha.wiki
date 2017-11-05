@@ -55,7 +55,7 @@ where **θ is a vector containing the values for a and b (in reverse order),
 **X** is a matrix containing the x data points, prefixed with a column of ones, and  
 **y** is a vector containing the y data points, like this:  
 
-![least_squares](http://samantha.voyc.com/doc/image/equation/least_squares.png)
+![least_squares \Theta=\begin{bmatrix}.8\\2\end{bmatrix}\hspace{30}x=\begin{bmatrix}1&1\\1&3\\1&6\\1&9\end{bmatrix}\hspace{30}y=\begin{bmatrix}4\\4\\7\\8\end{bmatrix} ](http://samantha.voyc.com/doc/image/equation/least_squares.png)
 
 
 Now 
