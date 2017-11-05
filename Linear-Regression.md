@@ -27,23 +27,52 @@ This is the predictor function.  **ƒ(x)** gives the predicted value of y.
 
 ### Error
 Compare the predicted value to the actual value of **y** by subtracting.
-**y - ƒ(x)**  
+**ƒ(x) - y**  
 This gives us the error of the predictor function for each data point.  The _error_ is also sometimes called the _residual_.
 
 ### Squared Error
 Square the error to make it more intense.
-**(y - ƒ(x))²**  
+**(ƒ(x) - y)²**  
 The squared error.  
 
 ### Sum of Squared Error
 Sum the squared error for all the data points.
-**∑(yᵢ - ƒ(xᵢ)**  where **i** = 1 to the number of data points.
+**∑(ƒ(xᵢ) - yᵢ)**  where **i** = 1 to the number of data points.
 The sum of the squared errors.
 
 ### Least Squares
 Now we have a single number to represent the accuracy of the predictor function.  We can calculate the _sum of the squared errors_ for different predictor functions, and the one with the smallest value, the _least squares_, is the best predictor.
 
-# New Topic
+We are still doing trial and error, and we need to be more rigorous still.
+
+# Matrix Math
+
+Rewrite the predictor function like this.  
+**ƒ(X,θ) = θ₀x₀ + θ₁x₁**  
+where θ is a vector containing the values for a and b (in reverse order),  
+X is a matrix containing the x data points, prefixed with a column of ones, and  
+y is a vector containing the y data points.  
+
+Like this.
+
+
+Now 
+**ƒ(X,θ) = θ*X**  element-wise matrix multiplication
+
+Sum of squared errors = **∑(((θ₀x₀ + θ₁x₁) - y)²)** = ∑(((θ*X) - y)²)**
+
+
+
+# Cost Function
+
+Sum of squared errors
+**∑(ƒ(xᵢ) - yᵢ)**
+
+**∑(θ₀x₀ + θ₁x₁ - yᵢ)**
+
+
+
+
 To be more precise, we're not really comparing different functions.  We have one predictor function, and we are running it with different values of a and b.
 
 Put a and b into a vector 
