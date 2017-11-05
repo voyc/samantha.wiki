@@ -77,5 +77,6 @@ normal equations method = an alternative to gradient descent, a way to solve the
 | 2     | A      |
 | 3     | B      |
 
-
-Source: Andrew Ng, Coursera Machine Language course, week 2
+# References
+* Source: Andrew Ng, Coursera Machine Language course, week 2
+* http://mathworld.wolfram.com/NormalEquation.html
