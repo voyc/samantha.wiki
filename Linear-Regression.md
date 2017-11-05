@@ -20,25 +20,30 @@ How do we find the equation for the line that best fits these four points.  One 
 In this graph we have made three attempts, and we've gotten pretty close, but now we need to be more rigourous and more mathematically certain.
 
 # Least Squares
-
+## Predictor Function
 Write the linear equation as a function of x.
 **ƒ(x) = ax + b**  
 This is the predictor function.  **ƒ(x)** gives the predicted value of y.
 
+## Error
 Compare the predicted value to the actual value of **y** by subtracting.
 **y - ƒ(x)**  
 This gives us the error of the predictor function for each data point.  The _error_ is also sometimes called the _residual_.
 
+## Squared Error
 Square the error to make it more intense.
 **(y - ƒ(x))²**  
 The squared error.  
 
+## Sum of Squared Error
 Sum the squared error for all the data points.
 **∑(yᵢ - ƒ(xᵢ)**  where **i** = 1 to the number of data points.
 The sum of the squared errors.
 
+## Least Squares
 Now we have a single number to represent the accuracy of the predictor function.  We can calculate the _sum of the squared errors_ for different predictor functions, and the one with the smallest value, the _least squares_, is the best predictor.
 
+# New Topic
 To be more precise, we're not really comparing different functions.  We have one predictor function, and we are running it with different values of a and b.
 
 Put a and b into a vector 
