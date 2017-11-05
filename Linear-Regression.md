@@ -1,4 +1,4 @@
-Linear Regression is a type of [[Regression Analysis]] where we fit a set of data points to a straight line.
+Simple Linear Regression is a type of [[Regression Analysis]] where we fit a set of data points to a straight line.
 
 For example, here are four (x,y) data points which appear roughly in the shape of a straight line.
 
@@ -63,6 +63,7 @@ Sum of Squared Errors = **∑(((θX) - y)²)**
 
 This equation is now generalized to use any number of input values, by expanding **θ** and **X**.
 
+### Optimize
 Our goal is to find the optimal **θ**, the one that gives us the least squares.
 
 There are two methods of finding the optimal **θ**.
@@ -71,10 +72,7 @@ There are two methods of finding the optimal **θ**.
 
 # Normal Equation
 
-Applying derivative calculus to minimize the Sum of Squared Errors, we come up with this formula.
-
-Use Calculus and Matrix Math to find the optimal theta
-![normal_equation_data X = \begin{bmatrix} 1 & 2104 & 5 & 1 & 45 \\  1 & 1416 & 3 & 2 & 40 \\  1 & 1534 & 3 & 2 & 30 \\  1 &  852 & 2 & 1 & 36 \end{bmatrix} y = \begin{bmatrix} 460\\  232\\  315\\  178 \end{bmatrix}](http://samantha.voyc.com/docs/assets/images/equations/normal_equation_data.png)
+Applying derivative [[Calculus]] to minimize the Sum of Squared Errors, we come up with this formula:
 
 ![normal_equation \theta = \left ( X^TX \right )^{-1}X^Ty](http://samantha.voyc.com/docs/assets/images/equations/normal_equation.png)
 
