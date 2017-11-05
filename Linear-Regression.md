@@ -53,7 +53,7 @@ where **θ** is a vector containing the values for a and b (in reverse order),
 **X** is a matrix containing the x data points, prefixed with a column of ones, and  
 **y** is a vector containing the y data points, like this:  
 
-![least_squares \Theta=\begin{bmatrix}2\\.8\end{bmatrix}\hspace{30}x=\begin{bmatrix}1&1\\1&3\\1&6\\1&9\end{bmatrix}\hspace{30}y=\begin{bmatrix}4\\4\\7\\8\end{bmatrix}](http://samantha.voyc.com/doc/image/equation/least_squares.png)
+![least_squares \Theta=\begin{bmatrix}2\\.8\end{bmatrix}\hspace{30}x=\begin{bmatrix}1&1\\1&3\\1&6\\1&9\end{bmatrix}\hspace{30}y=\begin{bmatrix}4\\4\\7\\8\end{bmatrix}](http://samantha.voyc.com/doc/image/equation/least_squares#1.png)
 
 Now the predictor function simplifies to **ƒ(X,θ) = θ<sup>T</sup>X** using element-wise matrix multiplication, and  
 
