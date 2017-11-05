@@ -103,7 +103,9 @@ end loop
 
 ### Cost Function
 
-The Cost Function is a variation on the Sum of Squared Errors formula.
+The Cost Function can be the same as the Sum of Squared Errors function.  Or it can be a modified in some way.
+
+Andrew Ng multiplies the Squared Errors formula by 1/2m, where m is the number of data points.  He says it makes the math work out better.
 
 ![cost_function J(\theta ) = \left ( \frac{1}{2m} \right )\sum \left ( h_\theta (x) - y)^2 \right )](http://samantha.voyc.com/doc/image/equation/cost_function.png)  
 where m = the number of data points
@@ -114,6 +116,8 @@ In Octave, it looks like this:
 ```
 
 ### Gradient 
+
+Like the derivative, the gradient represents the slope of the tangent of the graph of the function. More precisely, the gradient points in the direction of the greatest rate of increase of the function, and its magnitude is the slope of the graph in that direction. 
 
 **g(θ) = α(∂/∂θ) J(θ)** 
 α = learning rate  
@@ -128,6 +132,13 @@ Expanded, it looks like this:
 (∂/∂θ₁) J(θ₀,θ₁) = partial derivative (same thing)  
 
 ∂/∂θ = 1/m = 1/2  
+
+In Octave
+```
+	gradient =  alpha * (1/(2*m)) * sum(((sum(theta' .* X,2) - y).*2) .* X);
+```
+
+learning
 
 # Normalized Data
 # Variations
