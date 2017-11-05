@@ -10,6 +10,7 @@ Terminology:
 * If the data fits a curve, we call it _curve fitting_ and we say it is a _non-linear model_.
 * If we want to confuse ourselves further, we refer to the curve as a _curved line_ and we say we have a _curvilinear_ model.  [[Language Alert!]]
 
+# Types of Regression Analysis
 We have different types of regression analysis depending on the type of model.
 * [[Linear Regression]] for a straight line.
 * [[Non-linear Regression]] for a curve.
@@ -19,6 +20,9 @@ But sometimes we can use use linear regression for a curve.
 There are also some specialty techniques for uniquely shaped data.
 * [[Logistic Regression]] where the data falls into two classes: yes or no  
 
+# Algorithms
 All regression techniques make use of the idea of [[Least Squares]].  
 
+# Notes
 If at first the data points do not appear to fit any line, it is sometimes possible to transform the data points mathematically until they do fall into a line or curve.
+
