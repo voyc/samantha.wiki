@@ -45,66 +45,24 @@ Now we have a single number to represent the accuracy of the predictor function.
 
 We are still doing trial and error, and we need to be more rigorous still.
 
-# Matrix Math
+### Matrix Math
 
-Now let's setup to calculate the least squares for all of the data points in one go using matrix math.
+Now let's set up to calculate the least squares for all of the data points in one go using [[matrix math]].
 
 Rewrite the predictor function like this.  
 **ƒ(X,θ) = θ₀x₀ + θ₁x₁**  
-where **θ is a vector containing the values for a and b (in reverse order),  
+where **θ** is a vector containing the values for a and b (in reverse order),  
 **X** is a matrix containing the x data points, prefixed with a column of ones, and  
 **y** is a vector containing the y data points, like this:  
 
 ![least_squares \Theta=\begin{bmatrix}.8\\2\end{bmatrix}\hspace{30}x=\begin{bmatrix}1&1\\1&3\\1&6\\1&9\end{bmatrix}\hspace{30}y=\begin{bmatrix}4\\4\\7\\8\end{bmatrix} ](http://samantha.voyc.com/doc/image/equation/least_squares.png)
 
+Now the predictor function simplifies to **ƒ(X,θ) = θX** using element-wise matrix multiplication, and  
 
-Now 
-**ƒ(X,θ) = θ*X**  element-wise matrix multiplication
-
-Sum of squared errors = **∑(((θ₀x₀ + θ₁x₁) - y)²)** = **∑(((θ*X) - y)²)**
-
-
+Sum of Squared Errors = **∑(((θX) - y)²)**  
 
 # Cost Function
 
-Sum of squared errors
-**∑(ƒ(xᵢ) - yᵢ)**
-
-**∑(θ₀x₀ + θ₁x₁ - yᵢ)**
-
-
-
-
-To be more precise, we're not really comparing different functions.  We have one predictor function, and we are running it with different values of a and b.
-
-Put a and b into a vector 
-
-
-
-**(yᵢ - ƒ(xᵢ))²**  
-
-# Convert the Linear Equation into the Linear Function
-
-The equation for a straight line is **y = ax + b**,  
-where **x** and **y** are _cartesian coordinates_ on a 2D graph,  
-**x** is the slope of the line,  
-and **b** is the y-intercept.  That is, the line intercepts the y-axis at b.  
-
-We rewrite this equation as a function.
-
-**ƒ(X,θ) = θ₀x₀ + θ₁x₁**
-
-where **θ** is a vector [b,a],  
-**X** is a matrix of the x values prefixed with a column of ones,  
-**y** is a vector of the y values.
-
-
-Matrix X contains the x data points, prefixed with a column of ones
-
-X = [1 x1, 
-
-Vector y contains the y data points.
-y = 
 
 
 
