@@ -86,7 +86,7 @@ To emphasize the idea that we are no longer doing trial and error, but really us
 
 ### Iterative Steps
 As much as we like matrix math, for this process, we use a procedural loop.
-'''
+```
 set number_of_iterations  
 set alpha **α**  
 set starting **θ**  
@@ -95,7 +95,7 @@ For (1 to number of iterations)
     Calculate the gradient **g(θ)**  
     Subtract the gradient from **θ**  
 end loop  
-'''
+```
 
 ### Cost Function
 
@@ -103,6 +103,11 @@ We start with the Sum of Squared Errors formula, and apply a little calculus and
 
 **J(θ) = (1/2m)∑ᵢ₋ₘ(hθ(xᵢ)−yᵢ)²**  
 m = the number of data points
+
+In Octave, it looks like this
+```
+	J = (1/(2*m)) * sum((sum(theta' .* X,2) - y).^2);
+```
 
 ### Gradient 
 
