@@ -40,6 +40,7 @@ Sum the squared error for all the data points.
 **∑(ƒ(xᵢ) - yᵢ)**  where **i** = 1 to the number of data points.
 The sum of the squared errors.
 
+### Vectorized
 Now let's set up to calculate the least squares for all of the data points in one go using [[Matrix Math]].
 
 Rewrite the predictor function like this.  
