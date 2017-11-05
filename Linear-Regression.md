@@ -92,21 +92,22 @@ To emphasize the idea that we are no longer doing trial and error, but really us
 As much as we like matrix math, for this process, we use a procedural loop.
 ```
 set number_of_iterations  
-set alpha **α**  
-set starting **θ**  
-For (1 to number of iterations)  
-    Calculate the cost function **J(θ)**  
-    Calculate the gradient **g(θ)**  
-    Subtract the gradient from **θ**  
+set alpha α
+set starting θ
+For (1 to number_of_iterations)  
+    Calculate the cost function J(θ)
+    Calculate the gradient g(θ) 
+    Subtract the gradient from θ  
 end loop  
 ```
 
 ### Cost Function
 
-We start with the Sum of Squared Errors formula, and apply a little calculus and come up with the cost function.
+The Cost Function is a variation on the Sum of Squared Errors formula.
 
-**J(θ) = (1/2m)∑ᵢ₋ₘ(hθ(xᵢ)−yᵢ)²**  
-m = the number of data points
+**J(θ) = (1/2m)∑(hθ(xᵢ)−yᵢ)²**  
+![cost_function J(\theta ) = \left ( \frac{1}{2m} \right )\sum \left ( h_\theta (x) - y)^2 \right )](http://samantha.voyc.com/doc/image/equation/cost_function.png)
+where m = the number of data points
 
 In Octave, it looks like this
 ```
