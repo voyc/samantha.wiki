@@ -2,8 +2,9 @@ Most of these items were gathered from [[Jack Clark]]'s [_Import AI_](https://ja
 
 2017 Oct 23:
 
-[Geoffrey Hinton](voyc/samantha/personalities/#geoffrey-hinton)
-[[Matrix Math]]
+[Geoffrey Hinton](voyc/samantha/wiki/Personalities#Geoffrey-Hinton)  
+[[Personalities#Geoffrey-Hinton]]  
+[[Matrix Math]]  
 
 2017 Oct 16: [[DeepMind]] invents [[Rainbow]], a composite system developed by DeepMind that  
 "cobbles together several recent RL techniques", like [[A3C]], [[Prioritized Experience Replay]], [[Dueling Networks]], [[Distributional RL]], and so on.  ...[good results] on the [[benchmark]] suite of 57 Atari 2600 games from the Arcade Learning Environment (Bellemare et al. 2013), both in terms of data efficiency and of final performance...  [[Atari 2600 benchmark]], [[Meta Learning]]
