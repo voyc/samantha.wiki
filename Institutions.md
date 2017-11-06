@@ -40,3 +40,7 @@ Microsoft number of employees in AI research:
 in 2016: ~5,000  
 in 2017: ~8,000  
 
+# Conferences
+## 6th International Conference on Learning Representations (ICLR 2018)  
+April 30 - May 3, 2018  
+Vancouver, CA  
