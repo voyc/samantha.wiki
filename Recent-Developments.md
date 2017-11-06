@@ -2,7 +2,7 @@ Most of these items were gathered from [[Jack Clark]]'s [_Import AI_](https://ja
 
 2017 Oct 23:
 
-[[Geoffrey Hinton]]
+[Geoffrey Hinton](voyc/samantha/personalities/#geoffrey-hinton)
 [[Matrix Math]]
 
 2017 Oct 16: [[DeepMind]] invents [[Rainbow]], a composite system developed by DeepMind that  
