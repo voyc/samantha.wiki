@@ -1,6 +1,10 @@
-Most of these items were gathered from [Jack Clark](Personalities#jack-clark)'s [_Import AI_](https://jack-clark.net/about/) newsletter.
+Most of these items are gathered from [Jack Clark](Personalities#jack-clark)'s [_Import AI_](https://jack-clark.net/about/) newsletter.
 
+2017 Oct 30: [[Meta Learning Shared Hierarchies]], an algorithm is able to efficiently learn to navigate mazes by switching between various sub-components, while traditional methods would typically struggle due to the lengthy timesteps required to learn to solve the environment.  [[meta learning]]
+https://arxiv.org/abs/1710.09767
 
+2017 Oct 30: The [[House3D]] [[dataset]] will be announced at ICLR 2018.  It consists of 45,622 human-designed scenes of houses, with an average of 8.9 rooms and 1.3 floors per scene.  Can be used to train household robots, or room-navigating [[agents]].
+https://openreview.net/forum?id=rkaT3zWCZ&noteId=rkaT3zWCZ
 
 2017 Oct 30:  "Deep learning-based [[memory systems]] are currently hard to train and of dubious utility.  One candidate memory system is the [[Neural Turing Machine]] ([[NTM]]), which was introduced by DeepMind in a research paper in 2014. NTMs can let networks - in certain, quite limited tasks - perform tasks with less training and higher accuracy than other systems. Successors, like the [[Neural GPU]], extended the capabilities of the NTM to work on harder tasks, like being able to multiply numbers. Then it was further extended with the [[Evolvable Neural Turing Machine]].  Now, researchers in Denmark have proposed the [[HyperENTM]], which uses evolution techniques to figure out how to wire together the memory interface, and connect to an [[external memory]] component."
 https://arxiv.org/abs/1710.04748
