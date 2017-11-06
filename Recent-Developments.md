@@ -3,6 +3,7 @@ Most of these items were gathered from [[Jack Clark]]'s [_Import AI_](https://ja
 2017 Oct 23:
 
 [Geoffrey Hinton](voyc/samantha/wiki/Personalities#Geoffrey-Hinton)  
+[Geoffrey Hinton](Personalities#Geoffrey-Hinton)  
 [[Personalities#Geoffrey-Hinton]]  
 [[Matrix Math]]  
 
