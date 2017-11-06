@@ -1,4 +1,4 @@
-Most of these items were gathered from [Jack Clark](Personalities#Jack-Clark)'s [_Import AI_](https://jack-clark.net/about/) newsletter.
+Most of these items were gathered from [Jack Clark](Personalities#jack-clark)'s [_Import AI_](https://jack-clark.net/about/) newsletter.
 
 2017 Oct 23:
 
