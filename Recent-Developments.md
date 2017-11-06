@@ -1,7 +1,7 @@
 Most of these items were gathered from [[Jack Clark]]'s [_Import AI_](https://jack-clark.net/about/) newsletter.
 
-2017 Oct 16: DeepMind invents Rainbow, a composite system developed by DeepMind that  
-"cobbles together several recent RL techniques" [[Meta Learning]]?, like [[A3C]], [[Prioritized Experience Replay]], [[Dueling Networks]], [[Distributional RL]], and so on.  ...[good results] on the [[benchmark]] suite of 57 Atari 2600 games from the Arcade Learning Environment (Bellemare et al. 2013), both in terms of data efficiency and of final performance...  [[Atari 2600 benchmark]]
+2017 Oct 16: [[DeepMind]] invents [[Rainbow]], a composite system developed by DeepMind that  
+"cobbles together several recent RL techniques", like [[A3C]], [[Prioritized Experience Replay]], [[Dueling Networks]], [[Distributional RL]], and so on.  ...[good results] on the [[benchmark]] suite of 57 Atari 2600 games from the Arcade Learning Environment (Bellemare et al. 2013), both in terms of data efficiency and of final performance...  [[Atari 2600 benchmark]] [[Meta Learning]]
 https://arxiv.org/abs/1710.02298
 
 2017 Oct 16: "One of the more popular tropes within AI research is that of the [[paperclip maximizer]] - the worry that if we build a super-intelligent AI and give it overly simple objectives (eg, make paper clips), it will seek to achieve those objectives to the detriment of everything else."  Here is webgame to do just that.
