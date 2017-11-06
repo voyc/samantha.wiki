@@ -1,6 +1,11 @@
 Most of these items were gathered from [Jack Clark](Personalities#jack-clark)'s [_Import AI_](https://jack-clark.net/about/) newsletter.
 
-2017 Oct 23:
+
+
+2017 Oct 23:  Google releases [[Atomic Video Actions]] [[AVA]] video [[dataset]] for action recognition, ie, tagging videos.  ~57,000 distinct video clips, tagged with ~210,000 labels such as "hitting", "martial arts", "shovel", "digging", "lift a person", "play with kids", "hug", and "kiss".
+https://research.googleblog.com/2017/10/announcing-ava-finely-labeled-video.html
+
+2017 Oct 23:  New version of AlphaGo, named AlphaGo Zero, way better than previous versions, learns via self-play only.  https://deepmind.com/blog/alphago-zero-learning-scratch/
 
 2017 Oct 16: [[DeepMind]] invents [[Rainbow]], a composite system developed by DeepMind that  
 "cobbles together several recent RL techniques", like [[A3C]], [[Prioritized Experience Replay]], [[Dueling Networks]], [[Distributional RL]], and so on.  ...[good results] on the [[benchmark]] suite of 57 Atari 2600 games from the Arcade Learning Environment (Bellemare et al. 2013), both in terms of data efficiency and of final performance...  [[Atari 2600 benchmark]], [[Meta Learning]]
