@@ -1,4 +1,4 @@
-Most of these items were gathered from Jack Clark's ![_Import AI_](https://jack-clark.net/about/) newsletter.
+Most of these items were gathered from Jack Clark's ![Import AI](https://jack-clark.net/about/) newsletter.
 
 2017 October: DeepMind invents Rainbow, a composite system developed by DeepMind that  
 "cobbles together several recent RL techniques" [[Meta Learning]]?, like  
