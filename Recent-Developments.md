@@ -1,5 +1,7 @@
 Most of these items were gathered from [Jack Clark](Personalities#jack-clark)'s [_Import AI_](https://jack-clark.net/about/) newsletter.
 
+FAIR
+
 2017 Oct 30:  "Deep learning-based [[memory systems]] are currently hard to train and of dubious utility.  One candidate memory system is the [[Neural Turing Machine]] ([[NTM]]), which was introduced by DeepMind in a research paper in 2014. NTMs can let networks - in certain, quite limited tasks - perform tasks with less training and higher accuracy than other systems. Successors, like the [[Neural GPU]], extended the capabilities of the NTM to work on harder tasks, like being able to multiply numbers. Then it was further extended with the [[Evolvable Neural Turing Machine]].  Now, researchers in Denmark have proposed the [[HyperENTM]], which uses evolution techniques to figure out how to wire together the memory interface, and connect to an [[external memory]] component."
 https://arxiv.org/abs/1710.04748
 
