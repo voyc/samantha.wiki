@@ -32,6 +32,7 @@ Coursera
 Stanford University  
 Baidu, Inc.  
 Google Brain (Deep Learning) project. Eclipsed and absorbed by DeepMind when it was acquired in 2014  
+Facebook AI Research (FAIR)  
 
 
 ## Note
