@@ -29,6 +29,11 @@ founder and CEO of DeepMind, sold to Google in
 Director, Montreal Institute for Learning Algorithms (MILA)  
 University of Montreal  
 	
+## Schmidhuber
+
+## Lecun.
+
+
 ## Others
 * Dandelion Mane, engineer at Google working on tensorboard, part of the tensorflow stack
 *  Josh tennembaum, mit
