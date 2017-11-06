@@ -1,6 +1,8 @@
 Most of these items were gathered from [Jack Clark](Personalities#jack-clark)'s [_Import AI_](https://jack-clark.net/about/) newsletter.
 
-
+2017 Oct 23: Geoffrey Hinton released a paper revealing new ideas in his "Capsules" theory, which he has been working on with collaborators at [[Google Brain]] in Toronto.  
+Video from 2014: https://www.youtube.com/watch?v=rTawFwUvnLE  
+Recently released paper: https://arxiv.org/abs/1710.09829  
 
 2017 Oct 23:  Google releases [[Atomic Video Actions]] [[AVA]] video [[dataset]] for action recognition, ie, tagging videos.  Contains 57,000 distinct video clips, tagged with 80 labels including "hitting", "martial arts", "shovel", "digging", "lift a person", "play with kids", "hug", and "kiss".  Compares favorably to other benchmarking [[datasets]], e.g., [[UCF101]], [[ActivityNet]], [[DeepMind]]’s [[Kinetics]], [Joint-annotated Human Motion Database (JHMDB)](http://jhmdb.is.tue.mpg.de/).
 https://research.googleblog.com/2017/10/announcing-ava-finely-labeled-video.html
