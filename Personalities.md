@@ -31,8 +31,12 @@ University of Montreal
 	
 ## Schmidhuber
 
-## Lecun.
+## Lecun
 
+## Jack Clark
+Works at [OpenAI](Institutions#OpenAI).  Writes the [_Import AI_](https://jack-clark.net/about/) newsletter.
+
+## Alan Turing
 
 ## Others
 * Dandelion Mane, engineer at Google working on tensorboard, part of the tensorflow stack
