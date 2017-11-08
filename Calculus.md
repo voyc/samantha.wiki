@@ -42,11 +42,7 @@ Here is a similar animation on youtube.  https://www.youtube.com/watch?v=jGJdd0k
 
 ### Notation
 
-![derivative_notation \textup{when }y = f(x)\newline\newline\textup{slope } = \frac{\textup{change in x}} {\textup{change in y}} = \frac{dx}{dy} = \frac{\Delta x}{\Delta y} = f'(x)](http://samantha.voyc.com/doc/image/equation/derivative_notation)
-
-when y = f(x) the derivative represents the slope at point x.
-
-slope = change in x over shown as 
+![derivative_notation \textup{when }y = f(x)\newline\newline\textup{slope } = \frac{\textup{change in x}} {\textup{change in y}} = \frac{dx}{dy} = \frac{\Delta x}{\Delta y} = f'(x)](http://samantha.voyc.com/doc/image/equation/derivative_notation.png)
 
 The "dx over dy" notation was invented by Gottfried Leibniz.  
 
