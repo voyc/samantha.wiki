@@ -1,7 +1,8 @@
-Calculus (from Latin calculus, literally 'small pebble', used for counting and calculations, like on an abacus) is the mathematical study of continuous change.
-
 # Timeline
 1665-1685 in Europe.  Calculus was invented by Isaac Newton and Gottfried Leibniz.  Newton was working at Cambridge.  Leibniz was German and worked for periods in Paris, London, and Hanover.
+
+# Overview
+Calculus (from Latin calculus, literally 'small pebble', used for counting and calculations, like on an abacus) is the mathematical study of continuous change.
 
 There are two branches of calculus:
 1. integral calculus: accumulation of quantities and the areas under and between curves
@@ -9,7 +10,7 @@ There are two branches of calculus:
 
 These two branches are related to each other by the fundamental theorem of calculus.  Both branches make use of the fundamental notions of convergence of infinite sequences and infinite series to a well-defined limit. 
 
-## Fundamental theorem of calculus
+### Fundamental theorem of calculus
 Differentiation is the reverse of integration.  
 If an integral function is known, it's differential equation can be derived.  
 And vice-versa, if a differential function is known, it's integral function can be found.
@@ -19,7 +20,7 @@ And vice-versa, if a differential function is known, it's integral function can 
 | Differentiate  | Differential  | Difference | slope of the curve | rate of change | dx/dy |
 | Integrate      | Integral      | Summation  | area under a curve | total change   | ∫     |
 
-## Differential Calculus
+# Differential Calculus
 The study of the definition, properties, and applications of the derivative of a function. 
 
 ### Terminology
