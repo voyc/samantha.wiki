@@ -8,17 +8,20 @@ There are two branches of calculus:
 1. integral calculus - accumulation of quantities and the areas under and between curves
 2. differential calculus - rates of change and slopes of curves
 
-These two branches are related to each other by the fundamental theorem of calculus.  Both branches make use of the fundamental notions of convergence of infinite sequences and infinite series to a well-defined limit. 
-
-### Fundamental theorem of calculus
-Differentiation is the reverse of integration.  
-If an integral function is known, it's differential equation can be derived.  
-And vice-versa.
-
 | verb           | noun          | synonum    | graph              | measure        | symbol|
 |---             |---            |---         |---                 | ---            |---    |
 | Differentiate  | Differential  | Difference | slope of the curve | rate of change | dx/dy |
 | Integrate      | Integral      | Summation  | area under a curve | total change   | ∫     |
+
+"Both branches make use of the fundamental notions of convergence of infinite sequences and infinite series to a well-defined limit."  
+
+### Fundamental theorem of calculus
+These two branches are related to each other by the fundamental theorem of calculus, which states:
+
+_Differentiation is the reverse of integration_.  
+
+Therefore, if an integral function is known, it's differential equation can be derived.  
+And vice-versa.
 
 # Differential Calculus
 The study of the definition, properties, and applications of the derivative of a function. 
