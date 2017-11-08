@@ -13,7 +13,7 @@ These two branches are related to each other by the fundamental theorem of calcu
 ### Fundamental theorem of calculus
 Differentiation is the reverse of integration.  
 If an integral function is known, it's differential equation can be derived.  
-And vice-versa, if a differential function is known, it's integral function can be found.
+And vice-versa.
 
 | verb           | noun          | synonum    | graph              | measure        | symbol|
 |---             |---            |---         |---                 | ---            |---    |
