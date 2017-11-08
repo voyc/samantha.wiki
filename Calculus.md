@@ -52,11 +52,11 @@ The "dx over dy" notation was invented by Gottfried Leibniz around 1700.  The "f
 
 ### Definition
 
-y is a function of x.  ** y = ƒ(x)**
-Therefore, an (x,y) point on a graph can also be written as **(x,ƒ(x))**.  
+y is a function of x.  **y = ƒ(x)**  
+Therefore, an (x,y) point on a graph can also be written as (x,ƒ(x)).  
 The graph below shows two points (x,ƒ(x)) and ((x+h),ƒ(x+h)).  
 
-![derivative_definition_1](http://samantha.voyc.com/doc/image/plot/derivative_definition.png)
+![derivative_definition](http://samantha.voyc.com/doc/image/plot/derivative_definition.png)
 
 Given the two points **(x,ƒ(x))** and **((x+h),ƒ(x+h))**, the slope of the secant line between the two points is 
 
