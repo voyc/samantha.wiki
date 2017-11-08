@@ -52,14 +52,15 @@ y is a function of x.  ** y = ƒ(x)**
 Therefore, an (x,y) point on a graph can also be written as **(x,ƒ(x))**.  
 The graph below shows two points (x,ƒ(x)) and ((x+h),ƒ(x+h)).  
 
-![derivative_definition](http://samantha.voyc.com/doc/image/plot/derivative_definition.png)
+![derivative_definition_1](http://samantha.voyc.com/doc/image/plot/derivative_definition.png)
 
 Given the two points **(x,ƒ(x))** and **((x+h),ƒ(x+h))**, the slope of the secant line between the two points is 
 
 [derivative_definition_1 \frac{\Delta f(x)}{\Delta x} = \frac{f(x+h)-f(x)}{(x+h)-(x)} = \frac{f(x+h)-f(x)}{h}](http://samantha.voyc.com/doc/image/equation/derivative_definition_1.png).
 
-Then the slope at point **(x,ƒ(x))** is given by the equation above where **h** approaches zero.
+Then the slope at point **(x,ƒ(x))** is given by the equation above where **h** approaches zero, or  
 
+[derivative_definition_1 \frac{\Delta f(x)}{\Delta x} = \frac{f(x+h)-f(x)}{(x+h)-(x)} = \frac{f(x+h)-f(x)}{h}](http://samantha.voyc.com/doc/image/equation/derivative_definition_2.png).
 
 
 ### How to Calculate the Derivative
