@@ -44,9 +44,36 @@ Here is a similar animation on youtube.  https://www.youtube.com/watch?v=jGJdd0k
 
 ![derivative_notation \textup{when }y = f(x)\newline\newline\textup{slope } = \frac{\textup{change in x}} {\textup{change in y}} = \frac{dx}{dy} = \frac{\Delta x}{\Delta y} = f'(x)](http://samantha.voyc.com/doc/image/equation/derivative_notation.png)
 
-The "dx over dy" notation was invented by Gottfried Leibniz.  
+The "dx over dy" notation was invented by Gottfried Leibniz around 1700.  The "f prime" notation was by Lagrange. 
+
+### Definition
+
+y is a function of x.  ** y = ƒ(x)**
+Therefore, an (x,y) point on a graph can also be written as **(x,ƒ(x))**.  
+The graph below shows two points (x,ƒ(x)) and ((x+h),ƒ(x+h)).  
+
+![derivative_definition](http://samantha.voyc.com/doc/image/plot/derivative_definition.png)
+
+Given the two points **(x,ƒ(x))** and **((x+h),ƒ(x+h))**, the slope of the secant line between the two points is 
+
+[derivative_definition_1 \frac{\Delta f(x)}{\Delta x} = \frac{f(x+h)-f(x)}{(x+h)-(x)} = \frac{f(x+h)-f(x)}{h}](http://samantha.voyc.com/doc/image/equation/derivative_definition_1.png).
+
+Then the slope at point **(x,ƒ(x))** is given by the equation above where **h** approaches zero.
+
+
 
 ### How to Calculate the Derivative
+
+
+
+
+
+
+
+
+
+The linear function is the slope.  f(x) = ax + b, then f'(x) = a.
+
 
 f is the original function, and f-prime is its derivative.
 if f(x) = x2 is the squaring function, 
@@ -55,6 +82,7 @@ then f′(x) = 2x is its derivative, the doubling function.
 Differential equation is derived from the original function.
 The original function is input to the differential function.
 
+Many popular equations and their differentials can be found in the [[Gallery of Derivations]].
 
 ## Integral Calculus   
 
