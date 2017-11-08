@@ -5,8 +5,8 @@
 Calculus (from Latin calculus, literally 'small pebble', used for counting and calculations, like on an abacus) is the mathematical study of continuous change.
 
 There are two branches of calculus:
-1. integral calculus: accumulation of quantities and the areas under and between curves
-2. differential calculus: rates of change and slopes of curves
+1. integral calculus - accumulation of quantities and the areas under and between curves
+2. differential calculus - rates of change and slopes of curves
 
 These two branches are related to each other by the fundamental theorem of calculus.  Both branches make use of the fundamental notions of convergence of infinite sequences and infinite series to a well-defined limit. 
 
