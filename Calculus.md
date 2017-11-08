@@ -87,7 +87,7 @@ then f′(x) = 2x is its derivative, the doubling function.
 Differential equation is derived from the original function.
 The original function is input to the differential function.
 
-Many popular equations and their differentials can be found in the [[Gallery of Derivations]].
+Many popular equations and their differentials can be found in the [[Gallery of Derivatives]].
 
 ## Integral Calculus   
 
