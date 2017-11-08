@@ -22,23 +22,35 @@ And vice-versa, if a differential function is known, it's integral function can 
 ## Differential Calculus
 The study of the definition, properties, and applications of the derivative of a function. 
 
+### Terminology
 Derive is the geometry term.  
 Differentiate is the calculus term.  
 They mean the same thing.
 
-Derivative - in geometry, the slope of the tangent line of the function at the point of tangency.  
-Derive - to find the derivative function.  
-to derive (geometry) == to differentiate (calculus) == to find the derivative
-Derivation (geometry == Differentiation (calculus) == the process of finding the derivative
+to derive (geometry) == to differentiate (calculus) == to find the derivative  
+Derivation (geometry) == Differentiation (calculus) == the process of finding the derivative  
+Derivative (geometry) == differential equation (calculus).  
 Differential equations are equations involving derivatives.  
 
+### Tangency
+The derivative is, in geometry, the slope of the tangent line of the function at the point of tangency.  
+
 Here is an animation of the tangent line along a curved line.
-https://www.youtube.com/watch?v=jGJdd0kzZDM
-
-
-
 ![animated tangent along a curved line](https://upload.wikimedia.org/wikipedia/commons/2/2d/Tangent_function_animation.gif)
 
+Here is a similar animation on youtube.  https://www.youtube.com/watch?v=jGJdd0kzZDM
+
+### Notation
+
+![derivative_notation \textup{when }y = f(x)\newline\newline\textup{slope } = \frac{\textup{change in x}} {\textup{change in y}} = \frac{dx}{dy} = \frac{\Delta x}{\Delta y} = f'(x)](http://samantha.voyc.com/doc/image/equation/derivative_notation)
+
+when y = f(x) the derivative represents the slope at point x.
+
+slope = change in x over shown as 
+
+The "dx over dy" notation was invented by Gottfried Leibniz.  
+
+### How to Calculate the Derivative
 
 f is the original function, and f-prime is its derivative.
 if f(x) = x2 is the squaring function, 
@@ -47,9 +59,6 @@ then f′(x) = 2x is its derivative, the doubling function.
 Differential equation is derived from the original function.
 The original function is input to the differential function.
 
-
-ƒ(x)
-ƒ(x)
 
 ## Integral Calculus   
 
