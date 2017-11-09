@@ -72,6 +72,10 @@ Then the slope at point **(x,ƒ(x))** is given by the equation above where **h**
 #### Power Rule
 ![power_rule \textup{if }f(x) = x^r \hspace{45pt}  \textup{ then }f\prime (x) = rx^{r-1}](http://samantha.voyc.com/doc/image/equation/power_rule.png)
 
+So for example 
+if **ƒ(x) = x²** then **ƒ′(x) = 2x¹**  
+and if **ƒ(x) = x³** then **ƒ′(x) = 3x²**  
+and if **ƒ(x) = 2x⁴** then **ƒ′(x) = 8x³**  
 
 
 The linear function is the slope.  f(x) = ax + b, then f'(x) = a.
