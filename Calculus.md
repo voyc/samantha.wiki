@@ -70,7 +70,7 @@ Then the slope at point **(x,ƒ(x))** is given by the equation above where **h**
 ### How to Calculate the Derivative
 
 #### Power Rule
-![power_rule \textup{if }f(x) = x^r \hspace{45pt}  \textup{ then }f\prime (x) = rx^{r-1}]((http://samantha.voyc.com/doc/image/equation/power_rule.png)
+![power_rule \textup{if }f(x) = x^r \hspace{45pt}  \textup{ then }f\prime (x) = rx^{r-1}](http://samantha.voyc.com/doc/image/equation/power_rule.png)
 
 
 
