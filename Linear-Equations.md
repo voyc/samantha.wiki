@@ -62,7 +62,3 @@ y = x₁w₁ + x₂w₂ + x₃w₃ + b
 | x | ![Quadratic 1](http://samantha.voyc.com/doc/image/plot/quadratic_1.png)  |
 | x | ![Quadratic 2](http://samantha.voyc.com/doc/image/plot/quadratic_2.png)  |
 | x | ![Quadratic 3](http://samantha.voyc.com/doc/image/plot/quadratic_3.png)  |
-| x | ![Squared and Derivative](http://samantha.voyc.com/doc/image/plot/squared_and_derivative.png)  |
-| x | ![Cubed and Derivative](http://samantha.voyc.com/doc/image/plot/cubed_and_derivative.png)  |
-| x | ![Sine, Derivative, and Second Derivative](http://samantha.voyc.com/doc/image/plot/sine_derivative_and_second_derivative.png)  |
-
