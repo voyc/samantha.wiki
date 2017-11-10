@@ -90,6 +90,42 @@ The original function is input to the differential function.
 
 Many popular equations and their differentials can be found in the [[Gallery of Derivatives]].
 
+### Applications
+Distance and speed  
+Height and slope  
+Df/dx  
+Dy/dx  
+
+The straight line distance is 40 miles per hour 80 Mi after 2 hours.  
+
+Height of a person overtime the rate of growth over time the rate of change  
+
+Wealth net worth vs saving or spending
+
+Example 1.  Speed is constant.  The first equation was at the function of s equals St then the derivative equals s, that was the straight-line example.
+
+Example 2.  Acceleration is constant.  When the slope is a straight line going up to the right that's a constant acceleration and so the integral will be a parabola and the equation of the derivative is a * t and the equation of the integral is 1/2 a t squared, which is the area of the triangle under the slope line.
+
+
+Now the three big functions the first one is the power rule x ^ n the derivative is nx ^ n -1
+
+The second one is the sine of x and the derivative is the cosine of x and the second derivative is the minus sign of x
+
+And the third one is e ^ x and the derivative is the same equation e ^ x and Gil Strang says this is the big equation of calculus it's a miracle he
+
+The derivative allows you to find the minimum and the maximum points of the speed.
+
+The second derivative tells you the bend of the first line weather it's concave or convex. At points where the bend changes the second derivative crosses the Y origin and this point is called the inflection point.
+
+At a maximum the slope is 0 and the curve is bending down Words which means convex and the second derivative will be positive and at a minimum the slope again is zero and the band is upwards and the second derivative is negative or Versa or vice versa I'm not sure
+
+A quadratic equation x cubed minus x squared has a local minimum and a local maximum. The derivative is 3 x squared minus 2X. The second derivative is 6 x -2 a straight line. Cubic quadratic linear.
+Constant zero.
+
+Compounding interest is an example of exponential growth
+	
+
+
 ## Integral Calculus   
 
 Limit - 
