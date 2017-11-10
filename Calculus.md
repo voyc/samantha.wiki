@@ -74,6 +74,8 @@ Many popular equations and their differentials can be found in the [[Gallery of 
 
 ![derivative_definition_1 \frac{\Delta f(x)}{\Delta x} = \frac{f(x+h)-f(x)}{(x+h)-(x)} = \frac{f(x+h)-f(x)}{h}](http://samantha.voyc.com/doc/image/equation/derivative_definition_2.png).
 
+https://www.wyzant.com/resources/lessons/math/calculus/differentiation
+
 #### Power Rule
 ![power_rule \textup{if }f(x) = x^r \hspace{45pt}  \textup{ then }f\prime (x) = rx^{r-1}](http://samantha.voyc.com/doc/image/equation/power_rule.png)
 
