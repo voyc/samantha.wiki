@@ -25,6 +25,11 @@ University of Montreal
 Yoshua Bengio, Director  
 Supported by Facebook, IBM, Google  
 
+## Kaggle
+A competition platform including datasets and tools.  
+https://www.kaggle.com
+
+
 ## Others
 drive.ai  
 deeplearning.ai  
