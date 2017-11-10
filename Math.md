@@ -30,14 +30,26 @@
 * 780-850 CE, in Bahgdad, the Hindu numerals spread to the Islamic world thanks to Persian mathematician al-Khwarizmi, who also coins the word _al-jabr_, or in english, _algebra_.
 * 1250 CE, in Europe, the Hindu numerals and decimal system arrived in the works of al-Khwarizmi, brought back from the holy lands by the crusaders, replacing the Greek and Roman numeral systems.
 * 1545-1850 CE, in Europe and Japan, _array_ methods arrive from China, and the word _matrix_ is coined to replace the word _array_.
-
+* 1700 Isaac Newton, Gottfried Leibnez, Euler, another guy, in Europe, invented calculus among other things.
 * Niels bohr, goes beyond Newton in subparticle and interplanetary physics.  
-
 * Hermann Minkowski 4d space time 1908
 
 Pythagoras Euclid Archimedes  
 Classical Hellenic Hellenistic  
 Copernicus  
+
+# Miscellaneous Topics
+
+### Euler's Number 
+
+### Euler's Formula
+
+### Power Function
+
+### Exponentiation
+
+### Exponential Function
+
 
 
 
