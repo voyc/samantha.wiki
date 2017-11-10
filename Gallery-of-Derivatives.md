@@ -10,7 +10,8 @@ When the rate of change is constant, the derivative is a horizontal line, and th
 When the rate of change is increasing at a constant rate, the derivative is a straight line angled up, and the integral is a parabola.  For example, an object falling at at 32 feet-per-second squared, drops 32 feet in the first second, another 64 feet in the second second, and so on.
 ![Constant Acceleration](http://samantha.voyc.com/doc/image/plot/constant_acceleration.png)  
 
-## 
+## Sine
+The derivative of the sine is the cosine, and the derivative of the cosine is the negative sine.
 ![Sine, Derivative, and Second Derivative](http://samantha.voyc.com/doc/image/plot/sine_derivative_and_second_derivative.png#1)  
 
 
