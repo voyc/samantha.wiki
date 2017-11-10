@@ -3,12 +3,12 @@ Calculus involves pairs of functions:
 1. the derivative gives the rate of change.
 
 ## Constant Rate of Change
-When the rate of change is constant, the derivative is a horizontal line, and the integral is a straight line angled up and to the right.  For example, a car driving at a constant speed of 30 kph covers, covers distance uniformly over time - 30 km in 1 hr, 60 km in 2 hrs, etc.
-![Constant Movement](http://samantha.voyc.com/doc/image/plot/constant_movement.png)  
+When the rate of change is constant, the derivative is a horizontal line, and the integral is a straight line angled up and to the right.  For example, a car driving at a constant speed of 30 kph covers distance uniformly over time - 30 km in 1 hr, 60 km in 2 hrs, etc.
+![Constant Rate of Change](http://samantha.voyc.com/doc/image/plot/constant_rate_of_change.png)  
 
 ## Constant Acceleration
 When the rate of change is increasing at a constant rate, the derivative is a straight line angled up, and the integral is a parabola.  For example, an object falling at at 32 feet-per-second squared, drops 32 feet in the first second, another 64 feet in the second second, and so on.
-![Constant Rate of Change](http://samantha.voyc.com/doc/image/plot/constant_rate_of_change.png)  
+![Constant Acceleration](http://samantha.voyc.com/doc/image/plot/constant_accelleration.png)  
 
 ## 
 ![Sine, Derivative, and Second Derivative](http://samantha.voyc.com/doc/image/plot/sine_derivative_and_second_derivative.png#1)  
