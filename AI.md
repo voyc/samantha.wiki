@@ -26,6 +26,17 @@ Sampling
 Stochastic  
 
 ## Algorithms
+
+The state-of-the-art as of 2017 appears to be the [[Neural Net]], particularly [[Deep Learning]].  A neural network is a network of neurons where each neuron implements a linear regression model.  Outputs of one neuron go into the input of another neuron.  A deep network can contain thousands of neurons networked in hundreds of layers.
+
+The actual working day algorithms were reported in a 2017 Survey by Kaggle as follows:
+1. logistic regression
+1. decision trees
+1. random forests
+1. neural networks
+1. bayesian techniques
+
+### Table of Algorithms
 back propagation  
 classification  
 prediction  
