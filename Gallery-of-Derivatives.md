@@ -21,7 +21,12 @@ The derivative of the exponential function is itself.  An example of exponential
 ## Polynomial
 A quadratic equation x cubed minus x squared has a local minimum and a local maximum. The derivative is 3 x squared minus 2X. The second derivative is 6 x -2 a straight line. Cubic quadratic linear.
 Constant zero.
-![Polynomial](http://samantha.voyc.com/doc/image/plot/polynomial.png)  
+
+|||
+|---|---|
+|![Polynomial](http://samantha.voyc.com/doc/image/plot/polynomial.png)  |The polynomial has a local minimum and a local maximum.|
+|![Polynomial](http://samantha.voyc.com/doc/image/plot/polynomial_derivative.png)  |The derivative shows us where to find the minimum and maximum - at the points where the derivative line crosses the origin.|
+|![Polynomial](http://samantha.voyc.com/doc/image/plot/polynomial_second_derivative.png)  |The second derivative tells us whether an optimum point is minimum or maximum.  Where the second derivative is negative (y<0), the polynomial line is convex, and an optimum point in that section must be a maximum.  Where the second derivative is positive (y>0), the polynomial line is concave, and an optimum point in that section must be a minimum.  The point where the second derivative crosses the x axis (y=0), the polynomial line is changing direction from _concave_ to _convex_ and is called the _inflection point_.|
 
 
 
