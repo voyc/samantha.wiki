@@ -103,9 +103,9 @@ Dy/dx
 
 The straight line distance is 40 miles per hour 80 Mi after 2 hours.  
 
-Height of a person overtime the rate of growth over time the rate of change  
+Height of a person overtime the rate of growth over time the rate of change.  
 
-Wealth net worth vs saving or spending
+Wealth net worth vs saving or spending.
 
 Example 1.  Speed is constant.  The first equation was at the function of s equals St then the derivative equals s, that was the straight-line example.
 
