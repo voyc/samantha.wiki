@@ -1,5 +1,17 @@
 Most of these items are gathered from [Jack Clark](Personalities#jack-clark)'s [_Import AI_](https://jack-clark.net/about/) newsletter.
 
+2017 Nov 6:  A paper from DeepMind on [[neural architecture search (NAS)]] techniques using fractal math.
+https://arxiv.org/abs/1711.00436
+
+2017 Nov 6: An article from Google Brain on automated design of neural nets. [[meta learning]]  
+https://research.googleblog.com/2017/11/automl-for-large-scale-image.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+blogspot/gJZg+(Official+Google+Research+Blog)
+
+2017 Nov 6: A paper from DeepMind on biases in semantic learning.  "The agent learns words more quickly if the range of words to which it is exposed is limited at first and expanded gradually as its vocabulary develops."
+https://arxiv.org/abs/1710.09867
+
+2017 Nov 6: Uber AI releases a programming language Pyro to open source. 
+https://eng.uber.com/pyro/
+
 2017 Oct 30: [[Meta Learning Shared Hierarchies]], an algorithm is able to efficiently learn to navigate mazes by switching between various sub-components, while traditional methods would typically struggle due to the lengthy timesteps required to learn to solve the environment.  [[meta learning]]
 https://arxiv.org/abs/1710.09767
 
