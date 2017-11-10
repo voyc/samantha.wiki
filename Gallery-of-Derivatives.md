@@ -15,7 +15,7 @@ The derivative of the sine is the cosine, and the derivative of the cosine is th
 ![Sine, Derivative, and Second Derivative](http://samantha.voyc.com/doc/image/plot/sine_derivative_and_second_derivative.png#2)  
 
 ## Exponential Function
-The derivative of the exponential function is itself.
+The derivative of the exponential function is itself.  An example of exponential growth is compound interest of a savings account.  
 ![Exponent Equals its own Derivative](http://samantha.voyc.com/doc/image/plot/exponent_equals_its_own_derivative.png)  
 
 
