@@ -96,7 +96,7 @@ Differential equation is derived from the original function.
 The original function is input to the differential function.
 
 #### Chain Rule
-
+http://tutorial.math.lamar.edu/Classes/CalcI/ChainRule.aspx
 ### Applications
 Distance and speed  
 Height and slope  
