@@ -20,6 +20,6 @@ WordNet - a lexical database for the English language, http://wordnet.princeton.
 AISHELL-1 - Mandarin, 400 speakers
 
 # Lists
-[[Kaggle]] hosts hundreds of downloadable datasets  
+[[Institutions#kaggle]] hosts hundreds of downloadable datasets  
 https://www.kaggle.com/datasets  
 
