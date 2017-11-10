@@ -18,5 +18,10 @@ The derivative of the sine is the cosine, and the derivative of the cosine is th
 The derivative of the exponential function is itself.  An example of exponential growth is compound interest of a savings account.  
 ![Exponent Equals its own Derivative](http://samantha.voyc.com/doc/image/plot/exponent_equals_its_own_derivative.png)  
 
+## Polynomial
+A quadratic equation x cubed minus x squared has a local minimum and a local maximum. The derivative is 3 x squared minus 2X. The second derivative is 6 x -2 a straight line. Cubic quadratic linear.
+Constant zero.
+![Polynomial](http://samantha.voyc.com/doc/image/plot/polynomial.png)  
+
 
 
