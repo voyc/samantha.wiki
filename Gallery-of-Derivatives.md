@@ -14,4 +14,9 @@ When the rate of change is increasing at a constant rate, the derivative is a st
 The derivative of the sine is the cosine, and the derivative of the cosine is the negative sine.
 ![Sine, Derivative, and Second Derivative](http://samantha.voyc.com/doc/image/plot/sine_derivative_and_second_derivative.png#2)  
 
+## Exponential Function
+The derivative of the exponential function is itself.
+![Exponent Equals its own Derivative](http://samantha.voyc.com/doc/image/plot/exponent_equals_its_own_derivative.png)  
+
+
 
