@@ -19,8 +19,9 @@ The derivative of the exponential function is itself.  An example of exponential
 ![Exponent Equals its own Derivative](http://samantha.voyc.com/doc/image/plot/exponent_equals_its_own_derivative.png)  
 
 ## Polynomial
-A quadratic equation x cubed minus x squared has a local minimum and a local maximum. The derivative is 3 x squared minus 2X. The second derivative is 6 x -2 a straight line. Cubic quadratic linear.
-Constant zero.
+The derivative shows us the local optima, and the second derivative gives us the bend.
+
+For a cubic equation, the derivative is quadratic, the second derivative is linear, the third derivative is constant, and all higher-order derivatives are zero.
 
 |||
 |---|---|
