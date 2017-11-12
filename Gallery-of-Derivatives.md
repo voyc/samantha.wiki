@@ -1,3 +1,5 @@
+MOVED
+
 Calculus involves pairs of functions: 
 1. the integral gives the total change, and 
 1. the derivative gives the rate of change.
