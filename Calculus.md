@@ -1,3 +1,5 @@
+MOVED
+
 # Timeline
 1665-1685 in Europe.  Calculus was invented by Isaac Newton and Gottfried Leibniz.  Newton was working at Cambridge.  Leibniz was German and worked for periods in Paris, London, and Hanover.
 
