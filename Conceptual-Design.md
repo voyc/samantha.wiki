@@ -1,4 +1,5 @@
-#Conceptual Design
+# Conceptual Design
+
 Thinking, perception, action.  
 Perception, thinking, action.  Repeating in a loop.
 Perceive, think, act.  Repeat.
