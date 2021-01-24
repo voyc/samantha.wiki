@@ -48,7 +48,7 @@ Step 1. Parse document into letters and words.
 FreeOCR, based on Tesseract OCR, originally developed by HP in England in the 1980s, made open-source in 2005, now maintained by Google.  Online version at free-ocr.com  
 
 ## Find the Illuminati 
-https:_www.technocracy.news/index.php/2017/08/27/147-transnational-companies-run-world/
+https://www.technocracy.news/index.php/2017/08/27/147-transnational-companies-run-world/
 
 ## Well- behaved ai 
 Respect boundaries of other ai's.
